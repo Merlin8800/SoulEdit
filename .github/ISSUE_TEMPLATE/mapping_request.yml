@@ -1,0 +1,32 @@
+name: BP mapping or geometry request
+description: Submit a confirmed missing or incorrect Soulmask object mapping
+title: "[Mapping]: "
+labels: [mapping]
+body:
+  - type: input
+    id: bp
+    attributes:
+      label: Exact BP class
+      placeholder: BP_JianZhu_...
+    validations:
+      required: true
+  - type: input
+    id: display
+    attributes:
+      label: In-game English name
+  - type: textarea
+    id: context
+    attributes:
+      label: Map, DLC, ownership, and function
+    validations:
+      required: true
+  - type: textarea
+    id: geometry
+    attributes:
+      label: Dimensions, anchor, and rotation
+      description: Include measurements and screenshots when relevant.
+  - type: textarea
+    id: fixture
+    attributes:
+      label: Test fixture
+      description: Attach a minimized, sanitized INI when redistribution is appropriate.

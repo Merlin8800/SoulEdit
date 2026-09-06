@@ -1,0 +1,1998 @@
+{
+  "format_version": 1,
+  "tier_order": [
+    "Thatch",
+    "Wood",
+    "Stone",
+    "Carvestone",
+    "Blackstone",
+    "Nightstone",
+    "Sandstone"
+  ],
+  "tiers": {
+    "Blackstone": {
+      "barrier": {
+        "class_name": "BP_JianZhu_ChengQiang_4",
+        "display_name": "Blackstone Barrier",
+        "index": "356"
+      },
+      "barrier pillar": {
+        "class_name": "BP_JianZhu_ChengQiang_FengHuoTai_4",
+        "display_name": "Blackstone Barrier Beacon",
+        "index": "427"
+      },
+      "door": {
+        "class_name": "BP_JianZhu_DanMen_4",
+        "display_name": "Blackstone Door",
+        "index": "262"
+      },
+      "door frame": {
+        "class_name": "BP_JianZhu_MenKuang_4",
+        "display_name": "Blackstone Door Frame",
+        "index": "271"
+      },
+      "double door": {
+        "class_name": "BP_JianZhu_ShuangMen_4",
+        "display_name": "Blackstone Double Door",
+        "index": "277"
+      },
+      "double door frame": {
+        "class_name": "BP_JianZhu_ShuangMenKuang_4",
+        "display_name": "Blackstone Double Door Frame",
+        "index": "278"
+      },
+      "fence": {
+        "class_name": "BP_JianZhu_LanGan_4",
+        "display_name": "Blackstone Fence",
+        "index": "263"
+      },
+      "flooring": {
+        "class_name": "BP_JianZhu_DiBan_4",
+        "display_name": "Blackstone Flooring",
+        "index": "258"
+      },
+      "foundation": {
+        "class_name": "BP_JianZhu_DiJi_4",
+        "display_name": "Blackstone Foundation",
+        "index": "257"
+      },
+      "gable roof": {
+        "class_name": "BP_JianZhu_SanJiaoXieWuDing_4",
+        "display_name": "Blackstone Gable Roof",
+        "index": "323"
+      },
+      "gate": {
+        "class_name": "BP_JianZhu_ChengMen_4",
+        "display_name": "Blackstone Gate",
+        "index": "355"
+      },
+      "gate frame": {
+        "class_name": "BP_JianZhu_ChengQiangMenKuang_4",
+        "display_name": "Blackstone Gate Frame",
+        "index": "357"
+      },
+      "half height gable roof": {
+        "class_name": "BP_JianZhu_SanJiaoXieWuDing26_4",
+        "display_name": "Blackstone Half-height Gable Roof",
+        "index": "325"
+      },
+      "half height inverted gable roof": {
+        "class_name": "BP_JianZhu_DaoZhiSanJiaoXieWuDing26_4",
+        "display_name": "Blackstone Half-height Inverted Gable Roof",
+        "index": "329"
+      },
+      "half height inverted left sloping wall": {
+        "class_name": "BP_JianZhu_DaoZhiXieQiangZuo26_4",
+        "display_name": "Blackstone Half-height Inverted Left-sloping Wall",
+        "index": "491"
+      },
+      "half height inverted right sloping wall": {
+        "class_name": "BP_JianZhu_DaoZhiXieQiang26_4",
+        "display_name": "Blackstone Half-height Inverted Right-sloping Wall",
+        "index": "407"
+      },
+      "half height left sloping wall": {
+        "class_name": "BP_JianZhu_XieQiangZuo26_4",
+        "display_name": "Blackstone Half-height Left-sloping Wall",
+        "index": "488"
+      },
+      "half height pillar": {
+        "class_name": "BP_JianZhu_BanGaoLiZhu_4",
+        "display_name": "Blackstone Half-Height Pillar",
+        "index": "410"
+      },
+      "half height pitched roof": {
+        "class_name": "BP_JianZhu_XieWuDing26_4",
+        "display_name": "Blackstone Half-height Pitched Roof",
+        "index": "280"
+      },
+      "half height quadrilateral pointed roof": {
+        "class_name": "BP_JianZhu_PeakRoof26_4",
+        "display_name": "Blackstone Half-height Quadrilateral Pointed Roof",
+        "index": "630"
+      },
+      "half height recessed roof": {
+        "class_name": "BP_JianZhu_NeiAoWuDing26_4",
+        "display_name": "Blackstone Half-height Recessed Roof",
+        "index": "273"
+      },
+      "half height right sloping wall": {
+        "class_name": "BP_JianZhu_XieQiang26_4",
+        "display_name": "Blackstone Half-height Right-sloping Wall",
+        "index": "284"
+      },
+      "half height roof": {
+        "class_name": "BP_JianZhu_WuDing26_4",
+        "display_name": "Blackstone Half-height Roof",
+        "index": "285"
+      },
+      "half height roof corner": {
+        "class_name": "BP_JianZhu_WuDingJiao26_4",
+        "display_name": "Blackstone Half-height Roof Corner",
+        "index": "282"
+      },
+      "half height stair angle": {
+        "class_name": "BP_JianZhu_LouTiJiao26_4",
+        "display_name": "Blackstone Half-height Stair Angle",
+        "index": "268"
+      },
+      "half height stair guardrail": {
+        "class_name": "BP_JianZhu_LouTiLanGan26_4",
+        "display_name": "Blackstone Half-height Stair Guardrail",
+        "index": "270"
+      },
+      "half height stairs": {
+        "class_name": "BP_JianZhu_LouTi26_4",
+        "display_name": "Blackstone Half-height Stairs",
+        "index": "266"
+      },
+      "half wall": {
+        "class_name": "BP_JianZhu_BanQiang_4",
+        "display_name": "Blackstone Half Wall",
+        "index": "260"
+      },
+      "inverted gable roof": {
+        "class_name": "BP_JianZhu_DaoZhiSanJiaoXieWuDing_4",
+        "display_name": "Blackstone Inverted Gable Roof",
+        "index": "327"
+      },
+      "inverted left sloping wall": {
+        "class_name": "BP_JianZhu_DaoZhiXieQiangZuo_4",
+        "display_name": "Blackstone Inverted Left-sloping Wall",
+        "index": "485"
+      },
+      "inverted right sloping wall": {
+        "class_name": "BP_JianZhu_DaoZhiXieQiang_4",
+        "display_name": "Blackstone Inverted Right-sloping Wall",
+        "index": "403"
+      },
+      "left revolving stairs": {
+        "class_name": "BP_JianZhu_ZuoXuanLouTi_4",
+        "display_name": "Blackstone Left-revolving Stairs",
+        "index": "368"
+      },
+      "left sloping wall": {
+        "class_name": "BP_JianZhu_XieQiangZuo_4",
+        "display_name": "Blackstone Left-sloping Wall",
+        "index": "482"
+      },
+      "left turning stairs": {
+        "class_name": "BP_JianZhu_StairU_L_4",
+        "display_name": "Blackstone Left-revolving Stairs",
+        "index": "680"
+      },
+      "pillar": {
+        "class_name": "BP_JianZhu_LiZhu_4",
+        "display_name": "Blackstone Pillar",
+        "index": "264"
+      },
+      "pitched roof": {
+        "class_name": "BP_JianZhu_XieWuDing_4",
+        "display_name": "Blackstone Pitched Roof",
+        "index": "286"
+      },
+      "quadrilateral pointed roof": {
+        "class_name": "BP_JianZhu_PeakRoof_4",
+        "display_name": "Blackstone Quadrilateral Pointed Roof",
+        "index": "625"
+      },
+      "recessed roof": {
+        "class_name": "BP_JianZhu_NeiAoWuDing_4",
+        "display_name": "Blackstone Recessed Roof",
+        "index": "272"
+      },
+      "right revolving stairs": {
+        "class_name": "BP_JianZhu_YouXuanLouTi_4",
+        "display_name": "Blackstone Right-revolving Stairs",
+        "index": "369"
+      },
+      "right sloping wall": {
+        "class_name": "BP_JianZhu_XieQiang_4",
+        "display_name": "Blackstone Right-sloping Wall",
+        "index": "283"
+      },
+      "right turning stairs": {
+        "class_name": "BP_JianZhu_StairU_R_4",
+        "display_name": "Blackstone Right-revolving Stairs",
+        "index": "684"
+      },
+      "roof": {
+        "class_name": "BP_JianZhu_WuDing_4",
+        "display_name": "Blackstone Roof",
+        "index": "279"
+      },
+      "roof corner": {
+        "class_name": "BP_JianZhu_WuDingJiao_4",
+        "display_name": "Blackstone Roof Corner",
+        "index": "281"
+      },
+      "stair": {
+        "class_name": "BP_JianZhu_LouTi_4",
+        "display_name": "Blackstone Stairs",
+        "index": "265"
+      },
+      "stair angle": {
+        "class_name": "BP_JianZhu_LouTiJiao_4",
+        "display_name": "Blackstone Stair Angle",
+        "index": "267"
+      },
+      "stair guardrail": {
+        "class_name": "BP_JianZhu_LouTiLanGan_4",
+        "display_name": "Blackstone Stair Guardrail",
+        "index": "269"
+      },
+      "triangular flooring": {
+        "class_name": "BP_JianZhu_SanJiaoDiBan_4",
+        "display_name": "Blackstone Triangular Flooring",
+        "index": "275"
+      },
+      "triangular foundation": {
+        "class_name": "BP_JianZhu_SanJiaoDiJi_4",
+        "display_name": "Blackstone Triangular Foundation",
+        "index": "276"
+      },
+      "valve trap": {
+        "class_name": "BP_XianJingShuangMen_3",
+        "display_name": "Blackstone Valve Trap",
+        "index": "366"
+      },
+      "wall": {
+        "class_name": "BP_JianZhu_Qiang_4",
+        "display_name": "Blackstone Wall",
+        "index": "274"
+      },
+      "window": {
+        "class_name": "BP_JianZhu_ChuangHuDuiKai_4",
+        "display_name": "Blackstone Bifold Windows",
+        "index": "261"
+      },
+      "window wall": {
+        "class_name": "BP_JianZhu_ChuangQiang_4",
+        "display_name": "Blackstone Window Wall",
+        "index": "259"
+      }
+    },
+    "Carvestone": {
+      "barrier": {
+        "class_name": "BP_JianZhu_ChengQiang_Aztec",
+        "display_name": "Carvestone Barrier Beacon",
+        "index": "1051"
+      },
+      "barrier pillar": {
+        "class_name": "BP_JianZhu_ChengQiang_FengHuoTai_Aztec",
+        "display_name": "Carvestone City Wall",
+        "index": "1052"
+      },
+      "decoration roof": {
+        "class_name": "BP_JianZhu_WuDing_a_Aztec",
+        "convert_as": "roof",
+        "display_name": "Carvestone Decoration Roof",
+        "index": "1092"
+      },
+      "door": {
+        "class_name": "BP_JianZhu_DanMen_Aztec",
+        "display_name": "Carvestone Door",
+        "index": "1057"
+      },
+      "door frame": {
+        "class_name": "BP_JianZhu_MenKuang_Aztec",
+        "display_name": "Carvestone Single Door Frame",
+        "index": "1074"
+      },
+      "double door": {
+        "class_name": "BP_JianZhu_ShuangMen_Aztec",
+        "display_name": "Carvestone Double Door",
+        "index": "1086"
+      },
+      "double door frame wall": {
+        "class_name": "BP_JianZhu_ShuangMenQiang_Aztec",
+        "convert_as": "double door frame",
+        "display_name": "Carvestone Double Door Frame Wall",
+        "index": "1087"
+      },
+      "fence": {
+        "class_name": "BP_JianZhu_LanGan_Aztec",
+        "display_name": "Carvestone Fence",
+        "index": "1066"
+      },
+      "flooring": {
+        "class_name": "BP_JianZhu_DiBan_Aztec",
+        "display_name": "Carvestone Flooring",
+        "index": "1064"
+      },
+      "foundation": {
+        "class_name": "BP_JianZhu_DiJi_Aztec",
+        "display_name": "Carvestone Foundation",
+        "index": "1065"
+      },
+      "gable roof": {
+        "class_name": "BP_JianZhu_SanJiaoXieWuDing_Aztec",
+        "display_name": "Carvestone Gable Roof",
+        "index": "1085"
+      },
+      "gate": {
+        "class_name": "BP_JianZhu_ChengMen_Aztec",
+        "display_name": "Carvestone Gate",
+        "index": "1050"
+      },
+      "gate frame": {
+        "class_name": "BP_JianZhu_ChengQiangMenKuang_Aztec",
+        "display_name": "Carvestone Gate Frame",
+        "index": "1053"
+      },
+      "half height decoration roof": {
+        "class_name": "BP_JianZhu_WuDing26_a_Aztec",
+        "convert_as": "half height roof",
+        "display_name": "Carvestone Half-Height Decoration Roof",
+        "index": "1090"
+      },
+      "half height gable roof": {
+        "class_name": "BP_JianZhu_SanJiaoXieWuDing26_Aztec",
+        "display_name": "Carvestone Half-height Gable Roof",
+        "index": "1084"
+      },
+      "half height inverted gable roof": {
+        "class_name": "BP_JianZhu_DaoZhiSanJiaoXieWuDing26_Aztec",
+        "display_name": "Carvestone Half-height Inverted Gable Roof",
+        "index": "1058"
+      },
+      "half height left sloping wall": {
+        "class_name": "BP_JianZhu_XieQiangZuo26_Aztec",
+        "display_name": "Carvestone Half-height Left-sloping Wall",
+        "index": "1098"
+      },
+      "half height pillar": {
+        "class_name": "BP_JianZhu_BanGaoLiZhu_Aztec",
+        "display_name": "Carvestone Half-Height Pillar",
+        "index": "1048"
+      },
+      "half height pitched roof": {
+        "class_name": "BP_JianZhu_XieWuDing26_Aztec",
+        "display_name": "Carvestone Half-height Pitched Roof",
+        "index": "1100"
+      },
+      "half height quadrilateral pointed roof": {
+        "class_name": "BP_JianZhu_PeakRoof26_Aztec",
+        "display_name": "Carvestone Half-height Quadrilateral Pointed Roof",
+        "index": "1077"
+      },
+      "half height recessed roof": {
+        "class_name": "BP_JianZhu_NeiAoWuDing26_Aztec",
+        "display_name": "Carvestone Half-height Recessed Roof",
+        "index": "1075"
+      },
+      "half height right sloping wall": {
+        "class_name": "BP_JianZhu_XieQiang26_Aztec",
+        "display_name": "Carvestone Half-height Right-sloping Wall",
+        "index": "1096"
+      },
+      "half height roof": {
+        "class_name": "BP_JianZhu_WuDing26_b_Aztec",
+        "display_name": "Carvestone Half-height Roof",
+        "index": "1091"
+      },
+      "half height roof corner": {
+        "class_name": "BP_JianZhu_WuDingJiao26_Aztec",
+        "display_name": "Carvestone Half-height Roof Corner",
+        "index": "1094"
+      },
+      "half height stair angle": {
+        "class_name": "BP_JianZhu_LouTiJiao26_Aztec",
+        "display_name": "Carvestone Half-height Stair Corner",
+        "index": "1070"
+      },
+      "half height stair guardrail": {
+        "class_name": "BP_JianZhu_LouTiLanGan26_Aztec",
+        "display_name": "Carvestone Half-height Stair Guardrail",
+        "index": "1072"
+      },
+      "half height stairs": {
+        "class_name": "BP_JianZhu_LouTi26_Aztec",
+        "display_name": "Carvestone Half-height Stairs",
+        "index": "1068"
+      },
+      "half wall": {
+        "class_name": "BP_JianZhu_BanQiang_Aztec",
+        "display_name": "Carvestone Half Wall",
+        "index": "1049"
+      },
+      "inverted gable roof": {
+        "class_name": "BP_JianZhu_DaoZhiSanJiaoXieWuDing_Aztec",
+        "display_name": "Carvestone Inverted Gable Roof",
+        "index": "1059"
+      },
+      "inverted half height left sloping wall": {
+        "class_name": "BP_JianZhu_DaoZhiXieQiangZuo26_Aztec",
+        "convert_as": "half height inverted left sloping wall",
+        "display_name": "Carvestone Inverted Half-height Left-sloping Wall",
+        "index": "1062"
+      },
+      "inverted half height right sloping wall": {
+        "class_name": "BP_JianZhu_DaoZhiXieQiang26_Aztec",
+        "convert_as": "half height inverted right sloping wall",
+        "display_name": "Carvestone Inverted Half-height Right-sloping Wall",
+        "index": "1060"
+      },
+      "inverted left sloping wall": {
+        "class_name": "BP_JianZhu_DaoZhiXieQiangZuo_a_Aztec",
+        "display_name": "Carvestone Inverted Left-sloping Brick Wall",
+        "index": "1063"
+      },
+      "inverted right sloping wall": {
+        "class_name": "BP_JianZhu_DaoZhiXieQiang_a_Aztec",
+        "display_name": "Carvestone Inverted Right-sloping Brick Wall",
+        "index": "1061"
+      },
+      "lattice wall": {
+        "class_name": "BP_JianZhu_Qiang_b_Aztec",
+        "convert_as": "wall",
+        "display_name": "Carvestone Lattice Wall",
+        "index": "1081"
+      },
+      "left revolving stairs": {
+        "class_name": "BP_JianZhu_ZuoXuanLouTi_Aztec",
+        "display_name": "Carvestone Left-revolving Stairs",
+        "index": "1103"
+      },
+      "left sloping wall": {
+        "class_name": "BP_JianZhu_XieQiangZuo_a_Aztec",
+        "display_name": "Carvestone Left-sloping Brick Wall",
+        "index": "1099"
+      },
+      "left turning stairs": {
+        "class_name": "BP_JianZhu_StairU_L_Aztec",
+        "display_name": "Carvestone Left-turning Stairs",
+        "index": "1088"
+      },
+      "pillar": {
+        "class_name": "BP_JianZhu_LiZhu_Aztec",
+        "display_name": "Carvestone Pillar",
+        "index": "1067"
+      },
+      "pillar bottom": {
+        "class_name": "BP_JianZhu_Pillar_Aztec",
+        "display_name": "Carvestone Pillar - Bottom",
+        "index": "1079"
+      },
+      "pitched roof": {
+        "class_name": "BP_JianZhu_XieWuDing_a_Aztec",
+        "display_name": "Carvestone Pitched Brick Roof",
+        "index": "1101"
+      },
+      "quadrilateral pointed roof": {
+        "class_name": "BP_JianZhu_PeakRoof_Aztec",
+        "display_name": "Carvestone Quadrilateral Pointed Roof",
+        "index": "1078"
+      },
+      "recessed roof": {
+        "class_name": "BP_JianZhu_NeiAoWuDing_Aztec",
+        "display_name": "Carvestone Recessed Roof",
+        "index": "1076"
+      },
+      "right revolving stairs": {
+        "class_name": "BP_JianZhu_YouXuanLouTi_Aztec",
+        "display_name": "Carvestone Right-revolving Stairs",
+        "index": "1102"
+      },
+      "right sloping wall": {
+        "class_name": "BP_JianZhu_XieQiang_a_Aztec",
+        "display_name": "Carvestone Right-Sloping Brick Wall",
+        "index": "1097"
+      },
+      "right turning stairs": {
+        "class_name": "BP_JianZhu_StairU_R_Aztec",
+        "display_name": "Carvestone Right-turning Stairs",
+        "index": "1089"
+      },
+      "roof": {
+        "class_name": "BP_JianZhu_WuDing_b_Aztec",
+        "display_name": "Carvestone Roof",
+        "index": "1093"
+      },
+      "roof corner": {
+        "class_name": "BP_JianZhu_WuDingJiao_Aztec",
+        "display_name": "Carvestone Roof Corner",
+        "index": "1095"
+      },
+      "single door frame wall": {
+        "class_name": "BP_JianZhu_DankaimenQiang_Aztec",
+        "convert_as": "door frame",
+        "display_name": "Carvestone Single Door Frame Wall",
+        "index": "1056"
+      },
+      "stair": {
+        "class_name": "BP_JianZhu_LouTi_Aztec",
+        "display_name": "Carvestone Stairs",
+        "index": "1069"
+      },
+      "stair angle": {
+        "class_name": "BP_JianZhu_LouTiJiao_Aztec",
+        "display_name": "Carvestone Stair Corner",
+        "index": "1071"
+      },
+      "stair guardrail": {
+        "class_name": "BP_JianZhu_LouTiLanGan_Aztec",
+        "display_name": "Carvestone Stair Guardrail",
+        "index": "1073"
+      },
+      "triangular flooring": {
+        "class_name": "BP_JianZhu_SanJiaoDiBan_Aztec",
+        "display_name": "Carvestone Triangular Flooring",
+        "index": "1082"
+      },
+      "triangular foundation": {
+        "class_name": "BP_JianZhu_SanJiaoDiJi_Aztec",
+        "display_name": "Carvestone Triangular Foundation",
+        "index": "1083"
+      },
+      "wall": {
+        "class_name": "BP_JianZhu_Qiang_a_Aztec",
+        "display_name": "Carvestone Wall",
+        "index": "1080"
+      },
+      "window": {
+        "class_name": "BP_JianZhu_ChuangHuDuiKai_Aztec",
+        "display_name": "Carvestone Bifold Window",
+        "index": "1054"
+      },
+      "window wall": {
+        "class_name": "BP_JianZhu_ChuangQiang_Aztec",
+        "display_name": "Carvestone Window Wall",
+        "index": "1055"
+      }
+    },
+    "Nightstone": {
+      "door": {
+        "class_name": "BP_JianZhu_DanMen_4_1",
+        "display_name": "Nightstone Door",
+        "index": "499"
+      },
+      "door frame": {
+        "class_name": "BP_JianZhu_MenKuang_4_1",
+        "display_name": "Nightstone Door Frame",
+        "index": "516"
+      },
+      "double door": {
+        "class_name": "BP_JianZhu_ShuangMen_4_1",
+        "display_name": "Nightstone Double Door",
+        "index": "524"
+      },
+      "double door frame": {
+        "class_name": "BP_JianZhu_ShuangMenKuang_4_1",
+        "display_name": "Nightstone Double Door Frame",
+        "index": "525"
+      },
+      "fence": {
+        "class_name": "BP_JianZhu_LanGan_4_1",
+        "display_name": "Nightstone Fence",
+        "index": "508"
+      },
+      "flooring": {
+        "class_name": "BP_JianZhu_DiBan_4_1",
+        "display_name": "Nightstone Flooring",
+        "index": "506"
+      },
+      "foundation": {
+        "class_name": "BP_JianZhu_DiJi_4_1",
+        "display_name": "Nightstone Foundation",
+        "index": "507"
+      },
+      "gable roof": {
+        "class_name": "BP_JianZhu_SanJiaoXieWuDing_4_1",
+        "display_name": "Nightstone Gable Roof",
+        "index": "523"
+      },
+      "half height gable roof": {
+        "class_name": "BP_JianZhu_SanJiaoXieWuDing26_4_1",
+        "display_name": "Nightstone Half-height Gable Roof",
+        "index": "522"
+      },
+      "half height inverted gable roof": {
+        "class_name": "BP_JianZhu_DaoZhiSanJiaoXieWuDing26_4_1",
+        "display_name": "Nightstone Half-height Inverted Gable Roof",
+        "index": "500"
+      },
+      "half height inverted left sloping wall": {
+        "class_name": "BP_JianZhu_DaoZhiXieQiangZuo26_4_1",
+        "display_name": "Nightstone Half-height Inverted Left-sloping Wall",
+        "index": "504"
+      },
+      "half height inverted right sloping wall": {
+        "class_name": "BP_JianZhu_DaoZhiXieQiang26_4_1",
+        "display_name": "Nightstone Half-height Inverted Right-sloping Wall",
+        "index": "502"
+      },
+      "half height left sloping wall": {
+        "class_name": "BP_JianZhu_XieQiangZuo26_4_1",
+        "display_name": "Nightstone Half-height Left-sloping Wall",
+        "index": "532"
+      },
+      "half height pillar": {
+        "class_name": "BP_JianZhu_BanGaoLiZhu_4_1",
+        "display_name": "Nightstone Half-Height Pillar",
+        "index": "495"
+      },
+      "half height pitched roof": {
+        "class_name": "BP_JianZhu_XieWuDing26_4_1",
+        "display_name": "Nightstone Half-height Pitched Roof",
+        "index": "534"
+      },
+      "half height quadrilateral pointed roof": {
+        "class_name": "BP_JianZhu_PeakRoof26_4_1",
+        "display_name": "Nightstone Half-height Quadrilateral Pointed Roof",
+        "index": "631"
+      },
+      "half height recessed roof": {
+        "class_name": "BP_JianZhu_NeiAoWuDing26_4_1",
+        "display_name": "Nightstone Half-height Recessed Roof",
+        "index": "517"
+      },
+      "half height right sloping wall": {
+        "class_name": "BP_JianZhu_XieQiang26_4_1",
+        "display_name": "Nightstone Half-height Right-sloping Wall",
+        "index": "530"
+      },
+      "half height roof": {
+        "class_name": "BP_JianZhu_WuDing26_4_1",
+        "display_name": "Nightstone Half-height Roof",
+        "index": "526"
+      },
+      "half height roof corner": {
+        "class_name": "BP_JianZhu_WuDingJiao26_4_1",
+        "display_name": "Nightstone Half-height Roof Corner",
+        "index": "528"
+      },
+      "half height stair angle": {
+        "class_name": "BP_JianZhu_LouTiJiao26_4_1",
+        "display_name": "Nightstone Half-height Stair Angle",
+        "index": "512"
+      },
+      "half height stair guardrail": {
+        "class_name": "BP_JianZhu_LouTiLanGan26_4_1",
+        "display_name": "Nightstone Half-height Stair Guardrail",
+        "index": "514"
+      },
+      "half height stairs": {
+        "class_name": "BP_JianZhu_LouTi26_4_1",
+        "display_name": "Nightstone Half-height Stairs",
+        "index": "510"
+      },
+      "half wall": {
+        "class_name": "BP_JianZhu_BanQiang_4_1",
+        "display_name": "Nightstone Half Wall",
+        "index": "496"
+      },
+      "inverted gable roof": {
+        "class_name": "BP_JianZhu_DaoZhiSanJiaoXieWuDing_4_1",
+        "display_name": "Nightstone Inverted Gable Roof",
+        "index": "501"
+      },
+      "inverted left sloping wall": {
+        "class_name": "BP_JianZhu_DaoZhiXieQiangZuo_4_1",
+        "display_name": "Nightstone Inverted Left-sloping Wall",
+        "index": "505"
+      },
+      "inverted right sloping wall": {
+        "class_name": "BP_JianZhu_DaoZhiXieQiang_4_1",
+        "display_name": "Nightstone Inverted Right-sloping Wall",
+        "index": "503"
+      },
+      "left revolving stairs": {
+        "class_name": "BP_JianZhu_ZuoXuanLouTi_4_1",
+        "display_name": "Nightstone Left-revolving Stairs",
+        "index": "537"
+      },
+      "left sloping wall": {
+        "class_name": "BP_JianZhu_XieQiangZuo_4_1",
+        "display_name": "Nightstone Left-sloping Wall",
+        "index": "533"
+      },
+      "left turning stairs": {
+        "class_name": "BP_JianZhu_StairU_L_4_1",
+        "display_name": "Nightstone Left-revolving Stairs",
+        "index": "681"
+      },
+      "pillar": {
+        "class_name": "BP_JianZhu_LiZhu_4_1",
+        "display_name": "Nightstone Pillar",
+        "index": "509"
+      },
+      "pitched roof": {
+        "class_name": "BP_JianZhu_XieWuDing_4_1",
+        "display_name": "Nightstone Pitched Roof",
+        "index": "535"
+      },
+      "quadrilateral pointed roof": {
+        "class_name": "BP_JianZhu_PeakRoof_4_1",
+        "display_name": "Nightstone Quadrilateral Pointed Roof",
+        "index": "626"
+      },
+      "recessed roof": {
+        "class_name": "BP_JianZhu_NeiAoWuDing_4_1",
+        "display_name": "Nightstone Recessed Roof",
+        "index": "518"
+      },
+      "right revolving stairs": {
+        "class_name": "BP_JianZhu_YouXuanLouTi_4_1",
+        "display_name": "Nightstone Right-revolving Stairs",
+        "index": "536"
+      },
+      "right sloping wall": {
+        "class_name": "BP_JianZhu_XieQiang_4_1",
+        "display_name": "Nightstone Right-sloping Wall",
+        "index": "531"
+      },
+      "right turning stairs": {
+        "class_name": "BP_JianZhu_StairU_R_4_1",
+        "display_name": "Nightstone Right-revolving Stairs",
+        "index": "685"
+      },
+      "roof": {
+        "class_name": "BP_JianZhu_WuDing_4_1",
+        "display_name": "Nightstone Roof",
+        "index": "527"
+      },
+      "roof corner": {
+        "class_name": "BP_JianZhu_WuDingJiao_4_1",
+        "display_name": "Nightstone Roof Corner",
+        "index": "529"
+      },
+      "stair": {
+        "class_name": "BP_JianZhu_LouTi_4_1",
+        "display_name": "Nightstone Stair",
+        "index": "511"
+      },
+      "stair angle": {
+        "class_name": "BP_JianZhu_LouTiJiao_4_1",
+        "display_name": "Nightstone Stair Angle",
+        "index": "513"
+      },
+      "stair guardrail": {
+        "class_name": "BP_JianZhu_LouTiLanGan_4_1",
+        "display_name": "Nightstone Stair Guardrail",
+        "index": "515"
+      },
+      "triangular flooring": {
+        "class_name": "BP_JianZhu_SanJiaoDiBan_4_1",
+        "display_name": "Nightstone Triangular Flooring",
+        "index": "520"
+      },
+      "triangular foundation": {
+        "class_name": "BP_JianZhu_SanJiaoDiJi_4_1",
+        "display_name": "Nightstone Triangular Foundation",
+        "index": "521"
+      },
+      "valve trap": {
+        "class_name": "BP_XianJingShuangMen_3_2",
+        "display_name": "Nightstone Valve Trap",
+        "index": "367"
+      },
+      "wall": {
+        "class_name": "BP_JianZhu_Qiang_4_1",
+        "display_name": "Nightstone Wall",
+        "index": "519"
+      },
+      "window": {
+        "class_name": "BP_JianZhu_ChuangHuDuiKai_4_1",
+        "display_name": "Nightstone Bifold Windows",
+        "index": "497"
+      },
+      "window wall": {
+        "class_name": "BP_JianZhu_ChuangQiang_4_1",
+        "display_name": "Nightstone Window Wall",
+        "index": "498"
+      }
+    },
+    "Sandstone": {
+      "alternate half height stair guardrail": {
+        "class_name": "BP_JianZhu_LouTiLanGan26_2_Sand",
+        "convert_as": "half height stair guardrail",
+        "display_name": "Sandstone Half-Height Stair Guardrail",
+        "index": "868"
+      },
+      "alternate stair guardrail": {
+        "class_name": "BP_JianZhu_LouTiLanGan_2_Sand",
+        "convert_as": "stair guardrail",
+        "display_name": "Sandstone Stair Guardrail",
+        "index": "870"
+      },
+      "barrier": {
+        "class_name": "BP_JianZhu_ChengQiang_Sand",
+        "display_name": "Sandstone Barrier",
+        "index": "841"
+      },
+      "barrier pillar": {
+        "class_name": "BP_JianZhu_ChengQiang_FengHuoTai_Sand",
+        "display_name": "Sandstone Barrier Beacon",
+        "index": "840"
+      },
+      "brick wall": {
+        "class_name": "BP_JianZhu_Qiang_a_Sand",
+        "convert_as": "wall",
+        "display_name": "Sandstone Brick Wall",
+        "index": "877"
+      },
+      "decoration flooring": {
+        "class_name": "BP_JianZhu_DiBan2_Sand",
+        "convert_as": "flooring",
+        "display_name": "Sandstone Decoration Flooring",
+        "index": "916"
+      },
+      "decoration roof": {
+        "class_name": "BP_JianZhu_RoofDecorate_Sand",
+        "display_name": "Sandstone Decoration Roof",
+        "index": "919"
+      },
+      "decoration roof corner": {
+        "class_name": "BP_JianZhu_RoofDecorateCorner_Sand",
+        "display_name": "Sandstone Decoration Roof Corner",
+        "index": "921"
+      },
+      "decoration valve trap": {
+        "class_name": "BP_XianJingShuangMen_Sand_b",
+        "convert_as": "valve trap",
+        "display_name": "Sandstone Decoration Valve Trap",
+        "index": "1109"
+      },
+      "decoration wall": {
+        "class_name": "BP_JianZhu_Qiang_c_Sand",
+        "convert_as": "wall",
+        "display_name": "Sandstone Decoration Wall",
+        "index": "879"
+      },
+      "door": {
+        "class_name": "BP_JianZhu_DanMen_Sand",
+        "display_name": "Sandstone Door",
+        "index": "846"
+      },
+      "double door": {
+        "class_name": "BP_JianZhu_ShuangMen_Sand",
+        "display_name": "Sandstone Double Door",
+        "index": "885"
+      },
+      "double door frame": {
+        "class_name": "BP_JianZhu_MenKuang_Sand",
+        "display_name": "Sandstone Double Door Frame",
+        "index": "871"
+      },
+      "double door frame wall": {
+        "class_name": "BP_JianZhu_ShuangMenQiang_Sand",
+        "convert_as": "double door frame",
+        "display_name": "Sandstone Double Door Frame Wall",
+        "index": "886"
+      },
+      "fence": {
+        "class_name": "BP_JianZhu_LanGan_Sand",
+        "display_name": "Sandstone Fence",
+        "index": "861"
+      },
+      "flooring": {
+        "class_name": "BP_JianZhu_DiBan_Sand",
+        "display_name": "Sandstone Flooring",
+        "index": "859"
+      },
+      "foundation": {
+        "class_name": "BP_JianZhu_DiJi_Sand",
+        "display_name": "Sandstone Foundation",
+        "index": "860"
+      },
+      "gable roof": {
+        "class_name": "BP_JianZhu_SanJiaoXieWuDing_Sand",
+        "display_name": "Sandstone Gable Roof",
+        "index": "884"
+      },
+      "gate": {
+        "class_name": "BP_JianZhu_ChengMen_Sand",
+        "display_name": "Sandstone Gate",
+        "index": "839"
+      },
+      "gate frame": {
+        "class_name": "BP_JianZhu_ChengQiangMenKuang_Sand",
+        "display_name": "Sandstone Gate Frame",
+        "index": "842"
+      },
+      "half height decoration roof": {
+        "class_name": "BP_JianZhu_RoofDecorate_Half_Sand",
+        "display_name": "Sandstone Half-Height Decoration Roof",
+        "index": "920"
+      },
+      "half height decoration roof corner": {
+        "class_name": "BP_JianZhu_RoofDecorateCorner_Half_Sand",
+        "display_name": "Sandstone Half-Height Decoration Roof Corner",
+        "index": "922"
+      },
+      "half height gable roof": {
+        "class_name": "BP_JianZhu_SanJiaoXieWuDing26_Sand",
+        "display_name": "Sandstone Half-Height Gable Roof",
+        "index": "883"
+      },
+      "half height left sloping striped wall": {
+        "class_name": "BP_JianZhu_XieQiangZuo26_2_Sand",
+        "convert_as": "half height left sloping wall",
+        "display_name": "Sandstone Half-Height Left-Sloping Striped Wall",
+        "index": "900"
+      },
+      "half height left sloping wall": {
+        "class_name": "BP_JianZhu_XieQiangZuo26_Sand",
+        "display_name": "Sandstone Half-Height Left-Sloping Wall",
+        "index": "899"
+      },
+      "half height pillar": {
+        "class_name": "BP_JianZhu_BanGaoLiZhu_Sand",
+        "display_name": "Sandstone Half-Height Pillar",
+        "index": "836"
+      },
+      "half height pitched roof": {
+        "class_name": "BP_JianZhu_XieWuDing26_Sand",
+        "display_name": "Sandstone Half-Height Pitched Roof",
+        "index": "904"
+      },
+      "half height quadrilateral pointed roof": {
+        "class_name": "BP_JianZhu_PeakRoof26_Sand",
+        "display_name": "Sandstone Half-Height Quadrilateral Pointed Roof",
+        "index": "875"
+      },
+      "half height recessed roof": {
+        "class_name": "BP_JianZhu_NeiAoWuDing26_Sand",
+        "display_name": "Sandstone Half-Height Recessed Roof",
+        "index": "873"
+      },
+      "half height right sloping striped wall": {
+        "class_name": "BP_JianZhu_XieQiang26_2_Sand",
+        "convert_as": "half height right sloping wall",
+        "display_name": "Sandstone Half-Height Right-Sloping Striped Wall",
+        "index": "895"
+      },
+      "half height right sloping wall": {
+        "class_name": "BP_JianZhu_XieQiang26_Sand",
+        "display_name": "Sandstone Half-Height Right-Sloping Wall",
+        "index": "894"
+      },
+      "half height roof": {
+        "class_name": "BP_JianZhu_WuDing26_Sand",
+        "display_name": "Sandstone Half-Height Roof",
+        "index": "890"
+      },
+      "half height roof corner": {
+        "class_name": "BP_JianZhu_WuDingJiao26_Sand",
+        "display_name": "Sandstone Half-Height Roof Corner",
+        "index": "892"
+      },
+      "half height stair angle": {
+        "class_name": "BP_JianZhu_LouTiJiao26_Sand",
+        "display_name": "Sandstone Half-Height Stair Corner",
+        "index": "865"
+      },
+      "half height stair guardrail": {
+        "class_name": "BP_JianZhu_LouTiLanGan26_Sand",
+        "display_name": "Sandstone Half-Height Stair Guardrail",
+        "index": "867"
+      },
+      "half height stairs": {
+        "class_name": "BP_JianZhu_LouTi26_Sand",
+        "display_name": "Sandstone Half-Height Stairs",
+        "index": "863"
+      },
+      "half wall": {
+        "class_name": "BP_JianZhu_BanQiang_Sand",
+        "display_name": "Sandstone Half Wall",
+        "index": "837"
+      },
+      "heavy sandstone pillar bottom": {
+        "class_name": "BP_JianZhu_GrandPillarBot_Sand",
+        "convert_as": "pillar",
+        "display_name": "Heavy Sandstone Pillar - Bottom",
+        "index": "913"
+      },
+      "heavy sandstone pillar middle": {
+        "class_name": "BP_JianZhu_GrandPillarMid_Sand",
+        "convert_as": "pillar",
+        "display_name": "Heavy Sandstone Pillar - Middle",
+        "index": "914"
+      },
+      "heavy sandstone pillar top": {
+        "class_name": "BP_JianZhu_GrandPillarTop_Sand",
+        "convert_as": "pillar",
+        "display_name": "Heavy Sandstone Pillar - Top",
+        "index": "915"
+      },
+      "inverted gable roof": {
+        "class_name": "BP_JianZhu_DaoZhiSanJiaoXieWuDing_Sand",
+        "display_name": "Sandstone Inverted Gable Roof",
+        "index": "848"
+      },
+      "inverted half height gable roof": {
+        "class_name": "BP_JianZhu_DaoZhiSanJiaoXieWuDing26_Sand",
+        "convert_as": "half height inverted gable roof",
+        "display_name": "Sandstone Inverted Half-Height Gable Roof",
+        "index": "847"
+      },
+      "inverted half height left sloping striped wall": {
+        "class_name": "BP_JianZhu_DaoZhiXieQiangZuo26_2_Sand",
+        "convert_as": "half height inverted left sloping wall",
+        "display_name": "Sandstone Inverted Half-Height Left-Sloping Striped Wall",
+        "index": "855"
+      },
+      "inverted half height left sloping wall": {
+        "class_name": "BP_JianZhu_DaoZhiXieQiangZuo26_Sand",
+        "convert_as": "half height inverted left sloping wall",
+        "display_name": "Sandstone Inverted Half-Height Left-Sloping Wall",
+        "index": "854"
+      },
+      "inverted half height right sloping striped wall": {
+        "class_name": "BP_JianZhu_DaoZhiXieQiang26_2_Sand",
+        "convert_as": "half height inverted right sloping wall",
+        "display_name": "Sandstone Inverted Half-Height Right-Sloping Striped Wall",
+        "index": "850"
+      },
+      "inverted half height right sloping wall": {
+        "class_name": "BP_JianZhu_DaoZhiXieQiang26_Sand",
+        "convert_as": "half height inverted right sloping wall",
+        "display_name": "Sandstone Inverted Half-Height Right-Sloping Wall",
+        "index": "849"
+      },
+      "inverted left sloping brick wall": {
+        "class_name": "BP_JianZhu_DaoZhiXieQiangZuo_a_Sand",
+        "convert_as": "inverted left sloping wall",
+        "display_name": "Sandstone Inverted Left-Sloping Brick Wall",
+        "index": "856"
+      },
+      "inverted left sloping decoration wall": {
+        "class_name": "BP_JianZhu_DaoZhiXieQiangZuo_c_Sand",
+        "convert_as": "inverted left sloping wall",
+        "display_name": "Sandstone Inverted Left-Sloping Decoration Wall",
+        "index": "858"
+      },
+      "inverted left sloping wall": {
+        "class_name": "BP_JianZhu_DaoZhiXieQiangZuo_b_Sand",
+        "display_name": "Sandstone Inverted Left-Sloping Wall",
+        "index": "857"
+      },
+      "inverted right sloping brick wall": {
+        "class_name": "BP_JianZhu_DaoZhiXieQiang_a_Sand",
+        "convert_as": "inverted right sloping wall",
+        "display_name": "Sandstone Inverted Right-Sloping Brick Wall",
+        "index": "851"
+      },
+      "inverted right sloping decoration wall": {
+        "class_name": "BP_JianZhu_DaoZhiXieQiang_c_Sand",
+        "convert_as": "inverted right sloping wall",
+        "display_name": "Sandstone Inverted Right-Sloping Decoration Wall",
+        "index": "853"
+      },
+      "inverted right sloping wall": {
+        "class_name": "BP_JianZhu_DaoZhiXieQiang_b_Sand",
+        "display_name": "Sandstone Inverted Right-Sloping Wall",
+        "index": "852"
+      },
+      "large double door": {
+        "class_name": "BP_JianZhu_ShuangMenL_Sand",
+        "display_name": "Sandstone Large Double Door",
+        "index": "887"
+      },
+      "large double door frame": {
+        "class_name": "BP_JianZhu_MenKuangL_Sand",
+        "display_name": "Sandstone Large Double Door Frame",
+        "index": "872"
+      },
+      "left revolving stairs": {
+        "class_name": "BP_JianZhu_ZuoXuanLouTi_Sand",
+        "display_name": "Sandstone Left-Revolving Stairs",
+        "index": "909"
+      },
+      "left sloping brick wall": {
+        "class_name": "BP_JianZhu_XieQiangZuo_a_Sand",
+        "convert_as": "left sloping wall",
+        "display_name": "Sandstone Left-Sloping Brick Wall",
+        "index": "901"
+      },
+      "left sloping decoration wall": {
+        "class_name": "BP_JianZhu_XieQiangZuo_c_Sand",
+        "convert_as": "left sloping wall",
+        "display_name": "Sandstone Left-Sloping Decoration Wall",
+        "index": "903"
+      },
+      "left sloping wall": {
+        "class_name": "BP_JianZhu_XieQiangZuo_b_Sand",
+        "display_name": "Sandstone Left-Sloping Wall",
+        "index": "902"
+      },
+      "left turning stairs": {
+        "class_name": "BP_JianZhu_StairU_L_Sand",
+        "display_name": "Sandstone Left-Turning Stairs",
+        "index": "888"
+      },
+      "pillar": {
+        "class_name": "BP_JianZhu_LiZhu_Sand",
+        "display_name": "Sandstone Pillar",
+        "index": "862"
+      },
+      "pillar bottom": {
+        "class_name": "BP_JianZhu_PillarBot_Sand",
+        "convert_as": "pillar",
+        "display_name": "Sandstone Pillar - Bottom",
+        "index": "910"
+      },
+      "pillar middle": {
+        "class_name": "BP_JianZhu_PillarMid_Sand",
+        "convert_as": "pillar",
+        "display_name": "Sandstone Pillar - Middle",
+        "index": "911"
+      },
+      "pillar top": {
+        "class_name": "BP_JianZhu_PillarTop_Sand",
+        "convert_as": "pillar",
+        "display_name": "Sandstone Pillar - Top",
+        "index": "912"
+      },
+      "pitched brick roof": {
+        "class_name": "BP_JianZhu_XieWuDing_a_Sand",
+        "convert_as": "pitched roof",
+        "display_name": "Sandstone Pitched Brick Roof",
+        "index": "905"
+      },
+      "pitched decoration roof": {
+        "class_name": "BP_JianZhu_XieWuDing_c_Sand",
+        "convert_as": "pitched roof",
+        "display_name": "Sandstone Pitched Decoration Roof",
+        "index": "907"
+      },
+      "pitched roof": {
+        "class_name": "BP_JianZhu_XieWuDing_b_Sand",
+        "display_name": "Sandstone Pitched Roof",
+        "index": "906"
+      },
+      "quadrilateral pointed roof": {
+        "class_name": "BP_JianZhu_PeakRoof_Sand",
+        "display_name": "Sandstone Quadrilateral Pointed Roof",
+        "index": "876"
+      },
+      "recessed roof": {
+        "class_name": "BP_JianZhu_NeiAoWuDing_Sand",
+        "display_name": "Sandstone Recessed Roof",
+        "index": "874"
+      },
+      "right revolving stairs": {
+        "class_name": "BP_JianZhu_YouXuanLouTi_Sand",
+        "display_name": "Sandstone Right-Revolving Stairs",
+        "index": "908"
+      },
+      "right sloping brick wall": {
+        "class_name": "BP_JianZhu_XieQiang_a_Sand",
+        "convert_as": "right sloping wall",
+        "display_name": "Sandstone Right-Sloping Brick Wall",
+        "index": "896"
+      },
+      "right sloping decoration wall": {
+        "class_name": "BP_JianZhu_XieQiang_c_Sand",
+        "convert_as": "right sloping wall",
+        "display_name": "Sandstone Right-Sloping Decoration Wall",
+        "index": "898"
+      },
+      "right sloping wall": {
+        "class_name": "BP_JianZhu_XieQiang_b_Sand",
+        "display_name": "Sandstone Right-Sloping Wall",
+        "index": "897"
+      },
+      "right turning stairs": {
+        "class_name": "BP_JianZhu_StairU_R_Sand",
+        "display_name": "Sandstone Right-Turning Stairs",
+        "index": "889"
+      },
+      "roof": {
+        "class_name": "BP_JianZhu_WuDing_Sand",
+        "display_name": "Sandstone Roof",
+        "index": "891"
+      },
+      "roof corner": {
+        "class_name": "BP_JianZhu_WuDingJiao_Sand",
+        "display_name": "Sandstone Roof Corner",
+        "index": "893"
+      },
+      "single door frame wall": {
+        "class_name": "BP_JianZhu_DankaimenQiang_Sand",
+        "convert_as": "door frame",
+        "display_name": "Sandstone Single Door Frame Wall",
+        "index": "923"
+      },
+      "stair": {
+        "class_name": "BP_JianZhu_LouTi_Sand",
+        "display_name": "Sandstone Stairs",
+        "index": "864"
+      },
+      "stair angle": {
+        "class_name": "BP_JianZhu_LouTiJiao_Sand",
+        "display_name": "Sandstone Stair Corner",
+        "index": "866"
+      },
+      "stair guardrail": {
+        "class_name": "BP_JianZhu_LouTiLanGan_Sand",
+        "display_name": "Sandstone Stair Guardrail",
+        "index": "869"
+      },
+      "striped half wall": {
+        "class_name": "BP_JianZhu_BanQiang2_Sand",
+        "convert_as": "half wall",
+        "display_name": "Sandstone Striped Half Wall",
+        "index": "838"
+      },
+      "triangular decoration flooring": {
+        "class_name": "BP_JianZhu_SanJiaoDiBan2_Sand",
+        "convert_as": "triangular flooring",
+        "display_name": "Sandstone Triangular Decoration Flooring",
+        "index": "881"
+      },
+      "triangular flooring": {
+        "class_name": "BP_JianZhu_SanJiaoDiBan_Sand",
+        "display_name": "Sandstone Triangular Flooring",
+        "index": "880"
+      },
+      "triangular foundation": {
+        "class_name": "BP_JianZhu_SanJiaoDiJi_Sand",
+        "display_name": "Sandstone Triangular Foundation",
+        "index": "882"
+      },
+      "valve trap": {
+        "class_name": "BP_XianJingShuangMen_Sand_a",
+        "display_name": "Sandstone Valve Trap",
+        "index": "1108"
+      },
+      "wall": {
+        "class_name": "BP_JianZhu_Qiang_b_Sand",
+        "display_name": "Sandstone Wall",
+        "index": "878"
+      },
+      "window wall": {
+        "class_name": "BP_JianZhu_ChuangQiang_Sand",
+        "display_name": "Sandstone Window Wall",
+        "index": "845"
+      }
+    },
+    "Stone": {
+      "barrier": {
+        "class_name": "BP_JianZhu_ChengQiang_3",
+        "display_name": "Stone Barrier",
+        "index": "353"
+      },
+      "barrier pillar": {
+        "class_name": "BP_JianZhu_ChengQiang_FengHuoTai_3",
+        "display_name": "Stone Barrier Beacon",
+        "index": "426"
+      },
+      "door": {
+        "class_name": "BP_JianZhu_DanMen_3",
+        "display_name": "Stone Door",
+        "index": "168"
+      },
+      "door frame": {
+        "class_name": "BP_JianZhu_MenKuang_3",
+        "display_name": "Stone Door Frame",
+        "index": "163"
+      },
+      "double door": {
+        "class_name": "BP_JianZhu_ShuangMen_3",
+        "display_name": "Stone Double Door",
+        "index": "169"
+      },
+      "double door frame": {
+        "class_name": "BP_JianZhu_ShuangMenKuang_3",
+        "display_name": "Stone Double Door Frame",
+        "index": "164"
+      },
+      "fence": {
+        "class_name": "BP_JianZhu_LanGan_3",
+        "display_name": "Stone Fence",
+        "index": "166"
+      },
+      "flooring": {
+        "class_name": "BP_JianZhu_DiBan_3",
+        "display_name": "Stone Flooring",
+        "index": "160"
+      },
+      "foundation": {
+        "class_name": "BP_JianZhu_DiJi_3",
+        "display_name": "Stone Foundation",
+        "index": "158"
+      },
+      "gable roof": {
+        "class_name": "BP_JianZhu_SanJiaoXieWuDing_3",
+        "display_name": "Stone Gable Roof",
+        "index": "322"
+      },
+      "gate": {
+        "class_name": "BP_JianZhu_ChengMen_3",
+        "display_name": "Stone Gate",
+        "index": "352"
+      },
+      "gate frame": {
+        "class_name": "BP_JianZhu_ChengQiangMenKuang_3",
+        "display_name": "Stone Gate Frame",
+        "index": "354"
+      },
+      "half height gable roof": {
+        "class_name": "BP_JianZhu_SanJiaoXieWuDing26_3",
+        "display_name": "Stone Half-height Gable Roof",
+        "index": "324"
+      },
+      "half height inverted gable roof": {
+        "class_name": "BP_JianZhu_DaoZhiSanJiaoXieWuDing26_3",
+        "display_name": "Stone Half-height Inverted Gable Roof",
+        "index": "328"
+      },
+      "half height inverted left sloping wall": {
+        "class_name": "BP_JianZhu_DaoZhiXieQiangZuo26_3",
+        "display_name": "Stone Half-height Inverted Left-sloping Wall",
+        "index": "490"
+      },
+      "half height inverted right sloping wall": {
+        "class_name": "BP_JianZhu_DaoZhiXieQiang26_3",
+        "display_name": "Stone Half-height Inverted Right-sloping Wall",
+        "index": "406"
+      },
+      "half height left sloping wall": {
+        "class_name": "BP_JianZhu_XieQiangZuo26_3",
+        "display_name": "Stone Half-height Left-sloping Wall",
+        "index": "487"
+      },
+      "half height pillar": {
+        "class_name": "BP_JianZhu_BanGaoLiZhu_3",
+        "display_name": "Stone Half-Height Pillar",
+        "index": "409"
+      },
+      "half height pitched roof": {
+        "class_name": "BP_JianZhu_XieWuDing26_3",
+        "display_name": "Stone Half-height Pitched Roof",
+        "index": "213"
+      },
+      "half height quadrilateral pointed roof": {
+        "class_name": "BP_JianZhu_PeakRoof26_3",
+        "display_name": "Stone Half-Height Quadrilateral Pointed Roof",
+        "index": "629"
+      },
+      "half height recessed roof": {
+        "class_name": "BP_JianZhu_NeiAoWuDing26_3",
+        "display_name": "Stone Half-height Recessed Roof",
+        "index": "216"
+      },
+      "half height right sloping wall": {
+        "class_name": "BP_JianZhu_XieQiang26_3",
+        "display_name": "Stone Half-height Right-sloping Wall",
+        "index": "182"
+      },
+      "half height roof": {
+        "class_name": "BP_JianZhu_WuDing26_3",
+        "display_name": "Stone Half-height Roof",
+        "index": "214"
+      },
+      "half height roof corner": {
+        "class_name": "BP_JianZhu_WuDingJiao26_3",
+        "display_name": "Stone Half-height Roof Corner",
+        "index": "215"
+      },
+      "half height stair angle": {
+        "class_name": "BP_JianZhu_LouTiJiao26_3",
+        "display_name": "Stone Half-height Stair Angle",
+        "index": "192"
+      },
+      "half height stair guardrail": {
+        "class_name": "BP_JianZhu_LouTiLanGan26_3",
+        "display_name": "Stone Half-height Stair Guardrail",
+        "index": "195"
+      },
+      "half height stairs": {
+        "class_name": "BP_JianZhu_LouTi26_3",
+        "display_name": "Stone Half-height Stairs",
+        "index": "187"
+      },
+      "half wall": {
+        "class_name": "BP_JianZhu_BanQiang_3",
+        "display_name": "Stone Half Wall",
+        "index": "180"
+      },
+      "inverted gable roof": {
+        "class_name": "BP_JianZhu_DaoZhiSanJiaoXieWuDing_3",
+        "display_name": "Stone Inverted Gable Roof",
+        "index": "326"
+      },
+      "inverted left sloping wall": {
+        "class_name": "BP_JianZhu_DaoZhiXieQiangZuo_3",
+        "display_name": "Stone Inverted Left-sloping Wall",
+        "index": "484"
+      },
+      "inverted right sloping wall": {
+        "class_name": "BP_JianZhu_DaoZhiXieQiang_3",
+        "display_name": "Stone Inverted Right-sloping Wall",
+        "index": "402"
+      },
+      "left revolving stairs": {
+        "class_name": "BP_JianZhu_ZuoXuanLouTi_3",
+        "display_name": "Stone Left-revolving Stairs",
+        "index": "175"
+      },
+      "left sloping wall": {
+        "class_name": "BP_JianZhu_XieQiangZuo_3",
+        "display_name": "Stone Left-sloping Wall",
+        "index": "481"
+      },
+      "left turning stairs": {
+        "class_name": "BP_JianZhu_StairU_L_3",
+        "display_name": "Stone Left-revolving Stairs",
+        "index": "679"
+      },
+      "pillar": {
+        "class_name": "BP_JianZhu_LiZhu_3",
+        "display_name": "Stone Pillar",
+        "index": "159"
+      },
+      "pitched roof": {
+        "class_name": "BP_JianZhu_XieWuDing_3",
+        "display_name": "Stone Pitched Roof",
+        "index": "170"
+      },
+      "quadrilateral pointed roof": {
+        "class_name": "BP_JianZhu_PeakRoof_3",
+        "display_name": "Stone Quadrilateral Pointed Roof",
+        "index": "624"
+      },
+      "recessed roof": {
+        "class_name": "BP_JianZhu_NeiAoWuDing_3",
+        "display_name": "Stone Recessed Roof",
+        "index": "173"
+      },
+      "right revolving stairs": {
+        "class_name": "BP_JianZhu_YouXuanLouTi_3",
+        "display_name": "Stone Right-revolving Stairs",
+        "index": "176"
+      },
+      "right sloping wall": {
+        "class_name": "BP_JianZhu_XieQiang_3",
+        "display_name": "Stone Right-sloping Wall",
+        "index": "165"
+      },
+      "right turning stairs": {
+        "class_name": "BP_JianZhu_StairU_R_3",
+        "display_name": "Stone Right-revolving Stairs",
+        "index": "683"
+      },
+      "roof": {
+        "class_name": "BP_JianZhu_WuDing_3",
+        "display_name": "Stone Roof",
+        "index": "171"
+      },
+      "roof corner": {
+        "class_name": "BP_JianZhu_WuDingJiao_3",
+        "display_name": "Stone Roof Corner",
+        "index": "172"
+      },
+      "stair": {
+        "class_name": "BP_JianZhu_LouTi_3",
+        "display_name": "Stone Stairs",
+        "index": "174"
+      },
+      "stair angle": {
+        "class_name": "BP_JianZhu_LouTiJiao_3",
+        "display_name": "Stone Stair Angle",
+        "index": "185"
+      },
+      "stair guardrail": {
+        "class_name": "BP_JianZhu_LouTiLanGan_3",
+        "display_name": "Stone Stair Guardrail",
+        "index": "167"
+      },
+      "triangular flooring": {
+        "class_name": "BP_JianZhu_SanJiaoDiBan_3",
+        "display_name": "Stone Triangular Flooring",
+        "index": "244"
+      },
+      "triangular foundation": {
+        "class_name": "BP_JianZhu_SanJiaoDiJi_3",
+        "display_name": "Stone Triangular Foundation",
+        "index": "218"
+      },
+      "valve trap": {
+        "class_name": "BP_XianJingShuangMen_2",
+        "display_name": "Stone Valve Trap",
+        "index": "365"
+      },
+      "wall": {
+        "class_name": "BP_JianZhu_Qiang_3",
+        "display_name": "Stone Wall",
+        "index": "161"
+      },
+      "window": {
+        "class_name": "BP_JianZhu_ChuangHuDuiKai_3",
+        "display_name": "Bifold Window",
+        "index": "243"
+      },
+      "window wall": {
+        "class_name": "BP_JianZhu_ChuangQiang_3",
+        "display_name": "Stone Window Wall",
+        "index": "162"
+      }
+    },
+    "Thatch": {
+      "door": {
+        "class_name": "BP_JianZhu_DanMen_1",
+        "display_name": "Thatch Door",
+        "index": "51"
+      },
+      "door frame": {
+        "class_name": "BP_JianZhu_MenKuang_1",
+        "display_name": "Thatch Door Frame",
+        "index": "57"
+      },
+      "double door": {
+        "class_name": "BP_JianZhu_ShuangMen_1",
+        "display_name": "Thatch Double Door",
+        "index": "60"
+      },
+      "double door frame": {
+        "class_name": "BP_JianZhu_ShuangMenKuang_1",
+        "display_name": "Thatch Double Door Frame",
+        "index": "61"
+      },
+      "fence": {
+        "class_name": "BP_JianZhu_LanGan_1",
+        "display_name": "Thatch Fence",
+        "index": "54"
+      },
+      "flooring": {
+        "class_name": "BP_JianZhu_DiBan_1",
+        "display_name": "Thatch Flooring",
+        "index": "52"
+      },
+      "foundation": {
+        "class_name": "BP_JianZhu_DiJi_1",
+        "display_name": "Thatch Foundation",
+        "index": "53"
+      },
+      "gable roof": {
+        "class_name": "BP_JianZhu_SanJiaoXieWuDing_1",
+        "display_name": "Thatch Gable Roof",
+        "index": "419"
+      },
+      "half height gable roof": {
+        "class_name": "BP_JianZhu_SanJiaoXieWuDing26_1",
+        "display_name": "Thatch Half-height Gable Roof",
+        "index": "471"
+      },
+      "half height inverted gable roof": {
+        "class_name": "BP_JianZhu_DaoZhiSanJiaoXieWuDing26_1",
+        "display_name": "Thatch Half-height Inverted Gable Roof",
+        "index": "473"
+      },
+      "half height inverted left sloping wall": {
+        "class_name": "BP_JianZhu_DaoZhiXieQiangZuo26_1",
+        "display_name": "Thatch Half-height Inverted Left-sloping Wall",
+        "index": "489"
+      },
+      "half height inverted right sloping wall": {
+        "class_name": "BP_JianZhu_DaoZhiXieQiang26_1",
+        "display_name": "Thatch Half-height Inverted Right-sloping Wall",
+        "index": "456"
+      },
+      "half height left sloping wall": {
+        "class_name": "BP_JianZhu_XieQiangZuo26_1",
+        "display_name": "Thatch Half-height Left-sloping Wall",
+        "index": "486"
+      },
+      "half height pillar": {
+        "class_name": "BP_JianZhu_BanGaoLiZhu_1",
+        "display_name": "Thatch Half-Height Pillar",
+        "index": "450"
+      },
+      "half height pitched roof": {
+        "class_name": "BP_JianZhu_XieWuDing26_1",
+        "display_name": "Thatch Half-height Pitched Roof",
+        "index": "463"
+      },
+      "half height quadrilateral pointed roof": {
+        "class_name": "BP_JianZhu_PeakRoof26_1",
+        "display_name": "Thatch Half-Height Quadrilateral Pointed Roof",
+        "index": "627"
+      },
+      "half height recessed roof": {
+        "class_name": "BP_JianZhu_NeiAoWuDing26_1",
+        "display_name": "Thatch Half-height Recessed Roof",
+        "index": "469"
+      },
+      "half height right sloping wall": {
+        "class_name": "BP_JianZhu_XieQiang26_1",
+        "display_name": "Thatch Half-height Right-sloping Wall",
+        "index": "452"
+      },
+      "half height roof": {
+        "class_name": "BP_JianZhu_WuDing26_1",
+        "display_name": "Thatch Half-height Roof",
+        "index": "465"
+      },
+      "half height roof corner": {
+        "class_name": "BP_JianZhu_WuDingJiao26_1",
+        "display_name": "Thatch Half-height Roof Corner",
+        "index": "467"
+      },
+      "half height stair angle": {
+        "class_name": "BP_JianZhu_LouTiJiao26_1",
+        "display_name": "Thatch Half-Height Stair Angle",
+        "index": "477"
+      },
+      "half height stair guardrail": {
+        "class_name": "BP_JianZhu_LouTiLanGan26_1",
+        "display_name": "Thatch Half-height Stair Guardrail",
+        "index": "461"
+      },
+      "half height stairs": {
+        "class_name": "BP_JianZhu_LouTi26_1",
+        "display_name": "Thatch Half-Height Stairs",
+        "index": "475"
+      },
+      "half wall": {
+        "class_name": "BP_JianZhu_BanQiang_1",
+        "display_name": "Thatch Half Wall",
+        "index": "454"
+      },
+      "inverted gable roof": {
+        "class_name": "BP_JianZhu_DaoZhiSanJiaoXieWuDing_1",
+        "display_name": "Thatch Inverted Gable Roof",
+        "index": "421"
+      },
+      "inverted left sloping wall": {
+        "class_name": "BP_JianZhu_DaoZhiXieQiangZuo_1",
+        "display_name": "Thatch Inverted Left-sloping Wall",
+        "index": "483"
+      },
+      "inverted right sloping wall": {
+        "class_name": "BP_JianZhu_DaoZhiXieQiang_1",
+        "display_name": "Thatch Inverted Right-sloping Wall",
+        "index": "400"
+      },
+      "left sloping wall": {
+        "class_name": "BP_JianZhu_XieQiangZuo_1",
+        "display_name": "Thatch Left-sloping Wall",
+        "index": "480"
+      },
+      "pillar": {
+        "class_name": "BP_JianZhu_LiZhu_1",
+        "display_name": "Thatch Pillar",
+        "index": "55"
+      },
+      "pitched roof": {
+        "class_name": "BP_JianZhu_XieWuDing_1",
+        "display_name": "Thatch Pitched Roof",
+        "index": "65"
+      },
+      "quadrilateral pointed roof": {
+        "class_name": "BP_JianZhu_PeakRoof_1",
+        "display_name": "Thatch Quadrilateral Pointed Roof",
+        "index": "622"
+      },
+      "recessed roof": {
+        "class_name": "BP_JianZhu_NeiAoWuDing_1",
+        "display_name": "Thatch Recessed Roof",
+        "index": "58"
+      },
+      "right sloping wall": {
+        "class_name": "BP_JianZhu_XieQiang_1",
+        "display_name": "Thatch Right-sloping Wall",
+        "index": "64"
+      },
+      "roof": {
+        "class_name": "BP_JianZhu_WuDing_1",
+        "display_name": "Thatch Roof",
+        "index": "62"
+      },
+      "roof corner": {
+        "class_name": "BP_JianZhu_WuDingJiao_1",
+        "display_name": "Thatch Roof Corner",
+        "index": "63"
+      },
+      "stair": {
+        "class_name": "BP_JianZhu_LouTi_1",
+        "display_name": "Thatch Stairs",
+        "index": "56"
+      },
+      "stair angle": {
+        "class_name": "BP_JianZhu_LouTiJiao_1",
+        "display_name": "Thatch Stair Angle",
+        "index": "479"
+      },
+      "stair guardrail": {
+        "class_name": "BP_JianZhu_LouTiLanGan_1",
+        "display_name": "Thatch Stair Guardrail",
+        "index": "460"
+      },
+      "triangular flooring": {
+        "class_name": "BP_JianZhu_SanJiaoDiBan_1",
+        "display_name": "Thatch Triangular Flooring",
+        "index": "396"
+      },
+      "triangular foundation": {
+        "class_name": "BP_JianZhu_SanJiaoDiJi_1",
+        "display_name": "Thatch Triangular Foundation",
+        "index": "394"
+      },
+      "wall": {
+        "class_name": "BP_JianZhu_Qiang_1",
+        "display_name": "Thatch Wall",
+        "index": "59"
+      },
+      "window": {
+        "class_name": "BP_JianZhu_ChuangHu_1",
+        "display_name": "Thatch Window",
+        "index": "148"
+      },
+      "window wall": {
+        "class_name": "BP_JianZhu_ChuangQiang_1",
+        "display_name": "Thatch Window Wall",
+        "index": "50"
+      }
+    },
+    "Wood": {
+      "barrier": {
+        "class_name": "BP_JianZhu_WeiQiang_2",
+        "display_name": "Wooden Barrier",
+        "index": "348"
+      },
+      "door": {
+        "class_name": "BP_JianZhu_DanMen_2",
+        "display_name": "Wooden Door",
+        "index": "74"
+      },
+      "door frame": {
+        "class_name": "BP_JianZhu_MenKuang_2",
+        "display_name": "Wooden Door Frame",
+        "index": "80"
+      },
+      "double door": {
+        "class_name": "BP_JianZhu_ShuangMen_2",
+        "display_name": "Wooden Double Door",
+        "index": "83"
+      },
+      "double door frame": {
+        "class_name": "BP_JianZhu_ShuangMenKuang_2",
+        "display_name": "Wooden Double Door Frame",
+        "index": "84"
+      },
+      "fence": {
+        "class_name": "BP_JianZhu_LanGan_2",
+        "display_name": "Wooden Fence",
+        "index": "77"
+      },
+      "flooring": {
+        "class_name": "BP_JianZhu_DiBan_2",
+        "display_name": "Wooden Flooring",
+        "index": "75"
+      },
+      "foundation": {
+        "class_name": "BP_JianZhu_DiJi_2",
+        "display_name": "Wooden Foundation",
+        "index": "76"
+      },
+      "gable roof": {
+        "class_name": "BP_JianZhu_SanJiaoXieWuDing_2",
+        "display_name": "Wooden Gable Roof",
+        "index": "420"
+      },
+      "gate": {
+        "class_name": "BP_JianZhu_ChengMen_2",
+        "display_name": "Wooden Gate",
+        "index": "347"
+      },
+      "gate frame": {
+        "class_name": "BP_JianZhu_WeiQiangMenKuang_2",
+        "display_name": "Wooden Gate Frame",
+        "index": "349"
+      },
+      "half height gable roof": {
+        "class_name": "BP_JianZhu_SanJiaoXieWuDing26_2",
+        "display_name": "Wooden Half-height Gable Roof",
+        "index": "472"
+      },
+      "half height inverted gable roof": {
+        "class_name": "BP_JianZhu_DaoZhiSanJiaoXieWuDing26_2",
+        "display_name": "Wooden Half-height Inverted Gable Roof",
+        "index": "474"
+      },
+      "half height inverted left sloping wall": {
+        "class_name": "BP_JianZhu_DaoZhiXieQiangZuo26_2",
+        "display_name": "Wooden Half-height Inverted Left-sloping Wall",
+        "index": "459"
+      },
+      "half height inverted right sloping wall": {
+        "class_name": "BP_JianZhu_DaoZhiXieQiang26_2",
+        "display_name": "Wooden Half-height Inverted Right-sloping Wall",
+        "index": "457"
+      },
+      "half height left sloping wall": {
+        "class_name": "BP_JianZhu_XieQiangZuo26_2",
+        "display_name": "Wooden Half-height Left-sloping Wall",
+        "index": "458"
+      },
+      "half height pillar": {
+        "class_name": "BP_JianZhu_BanGaoLiZhu_2",
+        "display_name": "Wooden Half-height Pillar",
+        "index": "451"
+      },
+      "half height pitched roof": {
+        "class_name": "BP_JianZhu_XieWuDing26_2",
+        "display_name": "Wooden Half-height Pitched Roof",
+        "index": "464"
+      },
+      "half height quadrilateral pointed roof": {
+        "class_name": "BP_JianZhu_PeakRoof26_2",
+        "display_name": "Wooden Half-Height Quadrilateral Pointed Roof",
+        "index": "628"
+      },
+      "half height recessed roof": {
+        "class_name": "BP_JianZhu_NeiAoWuDing26_2",
+        "display_name": "Wooden Half-height Recessed Roof",
+        "index": "470"
+      },
+      "half height right sloping wall": {
+        "class_name": "BP_JianZhu_XieQiang26_2",
+        "display_name": "Wooden Half-height Right-sloping Wall",
+        "index": "453"
+      },
+      "half height roof": {
+        "class_name": "BP_JianZhu_WuDing26_2",
+        "display_name": "Wooden Half-height Roof",
+        "index": "466"
+      },
+      "half height roof corner": {
+        "class_name": "BP_JianZhu_WuDingJiao26_2",
+        "display_name": "Wooden Half-height Roof Corner",
+        "index": "468"
+      },
+      "half height stair angle": {
+        "class_name": "BP_JianZhu_LouTiJiao26_2",
+        "display_name": "Wooden Half-Height Stair Angle",
+        "index": "478"
+      },
+      "half height stair guardrail": {
+        "class_name": "BP_JianZhu_LouTiLanGan26_2",
+        "display_name": "Wooden Half-height Stair Guardrail",
+        "index": "462"
+      },
+      "half height stairs": {
+        "class_name": "BP_JianZhu_LouTi26_2",
+        "display_name": "Wooden Half-height Stairs",
+        "index": "476"
+      },
+      "half wall": {
+        "class_name": "BP_JianZhu_BanQiang_2",
+        "display_name": "Wooden Half Wall",
+        "index": "455"
+      },
+      "inverted gable roof": {
+        "class_name": "BP_JianZhu_DaoZhiSanJiaoXieWuDing_2",
+        "display_name": "Wooden Inverted Gable Roof",
+        "index": "422"
+      },
+      "inverted left sloping wall": {
+        "class_name": "BP_JianZhu_DaoZhiXieQiangZuo_2",
+        "display_name": "Wooden Inverted Left-sloping Wall",
+        "index": "404"
+      },
+      "inverted right sloping wall": {
+        "class_name": "BP_JianZhu_DaoZhiXieQiang_2",
+        "display_name": "Wooden Inverted Right-sloping Wall",
+        "index": "401"
+      },
+      "left revolving stairs": {
+        "class_name": "BP_JianZhu_ZuoXuanLouTi_2",
+        "display_name": "Wooden Left-revolving Stairs",
+        "index": "146"
+      },
+      "left sloping wall": {
+        "class_name": "BP_JianZhu_XieQiangZuo_2",
+        "display_name": "Wooden Left-sloping Wall",
+        "index": "222"
+      },
+      "pillar": {
+        "class_name": "BP_JianZhu_LiZhu_2",
+        "display_name": "Wooden Pillar",
+        "index": "78"
+      },
+      "pitched roof": {
+        "class_name": "BP_JianZhu_XieWuDing_2",
+        "display_name": "Wooden Pitched Roof",
+        "index": "88"
+      },
+      "quadrilateral pointed roof": {
+        "class_name": "BP_JianZhu_PeakRoof_2",
+        "display_name": "Wooden Quadrilateral Pointed Roof",
+        "index": "623"
+      },
+      "recessed roof": {
+        "class_name": "BP_JianZhu_NeiAoWuDing_2",
+        "display_name": "Wooden Recessed Roof",
+        "index": "81"
+      },
+      "right revolving stairs": {
+        "class_name": "BP_JianZhu_YouXuanLouTi_2",
+        "display_name": "Wooden Right-revolving Stairs",
+        "index": "147"
+      },
+      "right sloping wall": {
+        "class_name": "BP_JianZhu_XieQiang_2",
+        "display_name": "Wooden Right-sloping Wall",
+        "index": "87"
+      },
+      "roof": {
+        "class_name": "BP_JianZhu_WuDing_2",
+        "display_name": "Wooden Roof",
+        "index": "85"
+      },
+      "roof corner": {
+        "class_name": "BP_JianZhu_WuDingJiao_2",
+        "display_name": "Wooden Roof Corner",
+        "index": "86"
+      },
+      "stair": {
+        "class_name": "BP_JianZhu_LouTi_2",
+        "display_name": "Wooden Stairs",
+        "index": "79"
+      },
+      "stair angle": {
+        "class_name": "BP_JianZhu_LouTiJiao_2",
+        "display_name": "Wooden Stair Angle",
+        "index": "184"
+      },
+      "stair guardrail": {
+        "class_name": "BP_JianZhu_LouTiLanGan_2",
+        "display_name": "Wooden Stair Guardrail",
+        "index": "151"
+      },
+      "triangular flooring": {
+        "class_name": "BP_JianZhu_SanJiaoDiBan_2",
+        "display_name": "Wooden Triangular Flooring",
+        "index": "397"
+      },
+      "triangular foundation": {
+        "class_name": "BP_JianZhu_SanJiaoDiJi_2",
+        "display_name": "Wooden Triangular Foundation",
+        "index": "395"
+      },
+      "valve trap": {
+        "class_name": "BP_XianJingShuangMen_1",
+        "display_name": "Wooden Valve Trap",
+        "index": "339"
+      },
+      "wall": {
+        "class_name": "BP_JianZhu_Qiang_2",
+        "display_name": "Wooden Wall",
+        "index": "82"
+      },
+      "window": {
+        "class_name": "BP_JianZhu_ChuangHu_2",
+        "display_name": "Wooden Window",
+        "index": "149"
+      },
+      "window wall": {
+        "class_name": "BP_JianZhu_ChuangQiang_2",
+        "display_name": "Wooden Window Wall",
+        "index": "73"
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+* text=auto
+*.bat text eol=crlf
+*.py text eol=lf
+*.pyw text eol=lf
+*.js text eol=lf
+*.html text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.png binary
+*.ico binary
+*.webp binary
+*.ogg binary

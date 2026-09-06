@@ -1,0 +1,56 @@
+name: Bug report
+description: Report a reproducible SoulEdit defect
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Remove private server details and keep an untouched copy of every INI before attaching it."
+  - type: input
+    id: version
+    attributes:
+      label: SoulEdit version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Feature area
+      options:
+        - INI Conversion
+        - Chest Editing
+        - Dye Control
+        - Spatial Analysis
+        - Free View
+        - Blueprint Archive
+        - Settings/About
+        - Build or startup
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Include the expected result and the actual result.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+      placeholder: "1. Open...\n2. Select...\n3. Observe..."
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Windows version, Soulmask version/map/DLC, server or single-player, and relevant mods.
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Data safety
+      options:
+        - label: I retained an untouched copy of the original blueprint.
+          required: true
