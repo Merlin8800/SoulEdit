@@ -100,6 +100,7 @@ class StorageEditor(ttk.Frame):
         self.session = None
         self.selected = None
         self.schema = None
+        self.profile = None
         self.loading = False
         self.input_var = tk.StringVar()
         self.output_var = tk.StringVar()
@@ -183,8 +184,15 @@ class StorageEditor(ttk.Frame):
         self.copy_button.pack(side="left")
         self.paste_button = ttk.Button(buttons, text="Paste schema", command=self.paste_schema, state="disabled")
         self.paste_button.pack(side="left", padx=5)
-        ttk.Label(settings, text="8 — Unused is unavailable. Tables and Ice Cellars have locked categories.",
-                  wraplength=650).grid(row=4, column=0, columnspan=2, sticky="w", pady=(6, 0))
+        profile_buttons = ttk.Frame(settings)
+        profile_buttons.grid(row=4, column=0, columnspan=2, sticky="ew", pady=(5, 0))
+        self.copy_profile_button = ttk.Button(profile_buttons, text="Copy full setup", command=self.copy_profile, state="disabled")
+        self.copy_profile_button.pack(side="left")
+        self.paste_profile_button = ttk.Button(profile_buttons, text="Paste full setup", command=self.paste_profile, state="disabled")
+        self.paste_profile_button.pack(side="left", padx=5)
+        ttk.Label(profile_buttons, text="Name + category + allowed items; storage class & placement unchanged.", wraplength=410).pack(side="left", padx=8)
+        ttk.Label(settings, text="8 — Unused is unavailable. Tables and Ice Cellars have locked categories and separate copy/paste families.",
+                  wraplength=650).grid(row=5, column=0, columnspan=2, sticky="w", pady=(6, 0))
 
         item_frame = ttk.LabelFrame(right, text="Allowed items • checked = allowed", padding=8)
         item_frame.grid(row=2, column=0, sticky="nsew")
@@ -263,6 +271,7 @@ class StorageEditor(ttk.Frame):
             self.session = loaded
             self.selected = None
             self.schema = None
+            self.profile = None
             self.loading = True
             self.search_var.set("")
             self.loading = False
@@ -325,7 +334,8 @@ class StorageEditor(ttk.Frame):
         self.item_status_var.set("")
         self.name_count_var.set("")
         for widget in (self.name_entry, self.category_box, self.apply_button, self.auto_button,
-                       self.copy_button, self.paste_button, self.allow_button, self.block_button):
+                       self.copy_button, self.paste_button, self.copy_profile_button, self.paste_profile_button,
+                       self.allow_button, self.block_button):
             widget.configure(state="disabled")
         for widget in self.grid_frame.winfo_children():
             widget.destroy()
@@ -342,9 +352,10 @@ class StorageEditor(ttk.Frame):
         self.identity_var.set(f"Section [{self.selected}] • {fields['JianZhuClassName']}\nOriginal index {fields['JianZhuIndex']} • Location {fields.get('RelativeLocation', '?')}")
         self.name_entry.configure(state="normal")
         self.category_box.configure(state="disabled" if self.session.fixed_filter(self.selected) is not None else "readonly")
-        for button in (self.apply_button, self.auto_button, self.copy_button):
+        for button in (self.apply_button, self.auto_button, self.copy_button, self.copy_profile_button):
             button.configure(state="normal")
         self.paste_button.configure(state="normal" if self.schema else "disabled")
+        self.paste_profile_button.configure(state="normal" if self.profile else "disabled")
         self.render_items()
 
     def name_changed(self, *args):
@@ -404,7 +415,7 @@ class StorageEditor(ttk.Frame):
         try:
             items = self.session.editable_items(self.selected)
             disabled = self.session.restrictions(self.selected)
-            for button in (self.copy_button, self.auto_button):
+            for button in (self.copy_button, self.auto_button, self.copy_profile_button):
                 button.configure(state="normal")
             for button in (self.allow_button, self.block_button):
                 button.configure(state="normal" if items else "disabled")
@@ -439,7 +450,7 @@ class StorageEditor(ttk.Frame):
             self.update_item_status()
         except ConverterError as exc:
             self.item_status_var.set(str(exc))
-            for button in (self.allow_button, self.block_button, self.copy_button, self.auto_button):
+            for button in (self.allow_button, self.block_button, self.copy_button, self.auto_button, self.copy_profile_button):
                 button.configure(state="disabled")
 
     def update_item_status(self):
@@ -538,6 +549,35 @@ class StorageEditor(ttk.Frame):
             self.session.paste_schema(self.selected, self.schema)
             self.show_detail()
             self.status_var.set("Pasted sorting category and restrictions. Name and identity preserved.")
+        except ConverterError as exc:
+            self.error(exc)
+
+    def copy_profile(self):
+        try:
+            if not self.apply_name(refresh=False):
+                return
+            self.profile = self.session.copy_profile(self.selected)
+            self.paste_profile_button.configure(state="normal")
+            self.status_var.set("Copied full storage setup: name, category and allowed/disallowed items. Paste only within the same storage family.")
+        except ConverterError as exc:
+            self.error(exc)
+
+    def paste_profile(self):
+        if self.profile is None:
+            return
+        try:
+            if not self.apply_name(refresh=False):
+                return
+            # Changing a name as well as filters is deliberate and requires confirmation.
+            if not messagebox.askyesno("Replace storage setup",
+                    "Replace the selected storage's name, sorting category and item restrictions?\n\n"
+                    "The physical storage type, placement and blueprint identity will not change.", parent=self):
+                return
+            self.session.paste_profile(self.selected, self.profile)
+            if self.tree.exists(self.selected):
+                self.tree.item(self.selected, text=self.profile.name or "(unnamed)")
+            self.show_detail()
+            self.status_var.set("Full storage setup pasted in memory. Export to save. Physical identity preserved.")
         except ConverterError as exc:
             self.error(exc)
 

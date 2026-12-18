@@ -2,9 +2,9 @@
 
 ![SoulEdit](assets/SoulEdit_Splash.png)
 
-## Version 1.0.0
+## Version 1.1.0
 
-SoulEdit is a desktop editor, visualizer, and analysis suite for Soulmask building-transfer INI blueprints. Version 1.0 unifies the validated conversion and chest-editing data cores with an embedded PySide6/WebGL workspace.
+SoulEdit is a desktop editor, visualizer, and analysis suite for Soulmask building-transfer INI blueprints. Version 1.1.0 retains the validated conversion and chest-editing data cores with an embedded PySide6/WebGL workspace.
 
 ## Quick start
 
@@ -29,7 +29,7 @@ Chest Editing includes an optional compact ghost-mode locator that can expand ri
 
 See `RELEASE_NOTES.md`, `CHANGELOG.md`, and `ARCHITECTURE.md` for release scope, history, and implementation boundaries.
 
-The v1.0 storage catalog includes the Soulmask 1.1.0 category changes, item icons, English labels, native-name subtext, delayed detail tooltips, and editable custom chest-logic overrides.
+The v1.1.0 storage catalog includes the December 2026 item-category changes, item icons, English labels, native-name subtext, delayed detail tooltips, and editable custom chest-logic overrides.
 
 ## Startup image and icon
 
@@ -39,6 +39,10 @@ The v1.0 storage catalog includes the Soulmask 1.1.0 category changes, item icon
 - Item metadata is validated during initialization. Item icons load lazily after a storage category is opened.
 - PyInstaller one-file extraction happens before Python starts, so there may be a short delay before the splash appears. The two-second minimum is not measured from double-clicking the EXE.
 - The v1.0 source entry point is `SoulEdit.pyw`.
+
+### Storage setup transfer (v1.1.0)
+
+From **Chest Editing**, use **Copy filters / Paste filters** to duplicate a category and its allowed/disallowed list while retaining the destination name, or **Copy full setup / Paste full setup** to duplicate the name as well. Transfers are restricted to compatible storage families (ordinary containers, Dishes-locked tables, or Ice Cellars). Changing a storage setup never changes the placed object's class, position, or orientation. The two Marigolds Dining Tables are supported as Dishes-locked tables.
 
 ## Storage editor
 
@@ -51,7 +55,9 @@ The v1.0 storage catalog includes the Soulmask 1.1.0 category changes, item icon
 Editable objects: Dining Table, Holiday Table, Holiday Table - Spring, Ice Cellar, Stash Bag, Stash Box, Thatch Box, Small Wooden Chest, Wooden Chest, Metal Chest, Steel Storage Cabinet. Selection uses blueprint class and section identity, never a display name or a globally assumed index.
 
 - **Category changes:** after confirmation, clear the old restrictions and allow all items in the new category.
-- **Copy/paste schema:** copies category and disallowed positions only, never the chest name. Paste replaces both together. A mismatch with a locked category is rejected without modifying it.
+- **Copy/paste schema:** copies category and disallowed positions only, never the chest name. Paste replaces both together.
+- **Copy/Paste full setup:** copies the stored name, sorting category, and allowed/disallowed positions in one operation. A confirmation is required before replacing the destination's setup. The destination blueprint class, section identity, coordinates, and every other physical field are preserved.
+- **Storage-family isolation:** general storage, dining tables and Ice Cellars cannot paste into one another, even when a general storage item happens to use the Dishes or Ingredients category. Different dining-table variants may share setups. Both schema and full-setup paste reject cross-family transfer without modifying the destination.
 - **Locked categories:** all three tables stay in Dishes (13); Ice Cellars stay in Ingredients (10). Names and permitted-item checkboxes remain editable.
 - **Unsorted (15):** no category item checklist. This storage-only meaning is not applied to building records. Unused (8) is displayed but cannot be assigned.
 - **Auto assign name:** exactly one allowed item → that item name; zero or multiple → category name; Unsorted → default name for the storage class.

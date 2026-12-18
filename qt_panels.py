@@ -116,7 +116,7 @@ class ConverterTab(QWidget):
 
 class ChestTab(QWidget):
     def __init__(self,app,viewer):
-        super().__init__(); self.app,self.viewer,self.session,self.current=app,viewer,None,None; root=QVBoxLayout(self); bar=QHBoxLayout(); root.addLayout(bar)
+        super().__init__(); self.app,self.viewer,self.session,self.current,self.copied_schema,self.copied_profile=app,viewer,None,None,None,None; root=QVBoxLayout(self); bar=QHBoxLayout(); root.addLayout(bar)
         self.show=QCheckBox("Show 3D Locator"); self.show.setChecked(False); self.show.toggled.connect(self.toggle); self.direction=QComboBox(); self.direction.addItems(["Expand right","Expand below"]); self.direction.setCurrentIndex(app.settings.value("chestLocatorDirection",0,type=int)); self.direction.currentIndexChanged.connect(self.orient)
         bar.addWidget(button("Load current INI",self.load)); bar.addWidget(button("Export edited INI…",self.export)); bar.addWidget(self.show); bar.addWidget(self.direction); bar.addStretch()
         self.split=QSplitter(Qt.Horizontal); root.addWidget(self.split,1); editor=QWidget(); el=QHBoxLayout(editor); self.split.addWidget(editor)
@@ -126,12 +126,18 @@ class ChestTab(QWidget):
             info=app.storage_catalog.categories[key]
             if info["selectable"]:self.category.addItem(f"{key} — {info['name']}",key)
         self.category.currentIndexChanged.connect(self.apply_category); form.addRow("Stored name",self.name); form.addRow("Sorting category",self.category)
-        actions=QHBoxLayout(); actions.addWidget(button("Auto name",self.auto_name)); actions.addWidget(button("Allow all",lambda:self.set_all(True))); actions.addWidget(button("Disallow all",lambda:self.set_all(False))); self.nondecay=button("Disallow Non-Decaying Ingredients",self.disallow_nondecay); self.nondecay.setVisible(False); actions.addWidget(self.nondecay); actions.addStretch(); right.addLayout(actions)
+        actions=QHBoxLayout(); actions.addWidget(button("Auto name",self.auto_name)); actions.addWidget(button("Allow all",lambda:self.set_all(True))); actions.addWidget(button("Disallow all",lambda:self.set_all(False)))
+        self.copy_schema_button=button("Copy filters",self.copy_schema); self.paste_schema_button=button("Paste filters",self.paste_schema)
+        self.copy_setup_button=button("Copy full setup",self.copy_profile); self.paste_setup_button=button("Paste full setup",self.paste_profile)
+        for control in (self.copy_schema_button,self.paste_schema_button,self.copy_setup_button,self.paste_setup_button):actions.addWidget(control)
+        self.nondecay=button("Disallow Non-Decaying Ingredients",self.disallow_nondecay); self.nondecay.setVisible(False); actions.addWidget(self.nondecay); actions.addStretch(); right.addLayout(actions)
+        self.update_copy_buttons()
         self.item_search=QLineEdit(); self.item_search.setPlaceholderText("Search allowed items by name, description, or Blueprint class"); self.item_search.textChanged.connect(self.refresh_items); right.addWidget(self.item_search)
         self.items=QListWidget(); self.items.setViewMode(QListWidget.IconMode); self.items.setResizeMode(QListWidget.Adjust); self.items.setWrapping(True); self.items.setMovement(QListWidget.Static); self.items.setGridSize(QSize(170,82)); self.items.setIconSize(QSize(48,48)); self.items.setSelectionMode(QAbstractItemView.SingleSelection); self.items.itemClicked.connect(self.item_clicked); right.addWidget(self.items,1); self.split.addWidget(viewer); viewer.setVisible(self.show.isChecked()); self.orient(self.direction.currentIndex()); viewer.bridge.selected.connect(self.select_section)
     def load(self):
         if not self.app.current_ini:return QMessageBox.information(self,"SoulEdit","Choose an INI first.")
-        try:self.session=StorageSession(self.app.current_ini,self.app.storage_catalog); self.populate()
+        try:
+            self.session=StorageSession(self.app.current_ini,self.app.storage_catalog); self.current=None; self.copied_schema=None; self.copied_profile=None; self.populate(); self.update_copy_buttons()
         except Exception as exc:QMessageBox.critical(self,"SoulEdit",str(exc))
     def populate(self):
         self.list.blockSignals(True); self.list.clear()
@@ -146,7 +152,7 @@ class ChestTab(QWidget):
     def select(self,item,_old=None):
         if not item or not self.session:return
         self.current=item.data(Qt.UserRole); f=self.session.fields(self.current); self.identity.setText(f"Section [{self.current}] · {f['JianZhuClassName']}")
-        self.name.blockSignals(True); self.name.setText(f["JianZhuDisplayName"]); self.name.blockSignals(False); self.category.blockSignals(True); self.category.setCurrentIndex(self.category.findData(self.session.category(self.current))); self.category.blockSignals(False); self.nondecay.setVisible(f["JianZhuClassName"]=="BP_GongZuoTai_BingJiao"); self.refresh_items(); self.viewer.select_section(self.current)
+        self.name.blockSignals(True); self.name.setText(f["JianZhuDisplayName"]); self.name.blockSignals(False); self.category.blockSignals(True); self.category.setCurrentIndex(self.category.findData(self.session.category(self.current))); self.category.blockSignals(False); self.nondecay.setVisible(f["JianZhuClassName"]=="BP_GongZuoTai_BingJiao"); self.refresh_items(); self.update_copy_buttons(); self.viewer.select_section(self.current)
     def select_section(self,section):
         found=self.list.findItems(f"[{section}]",Qt.MatchStartsWith)
         if found:self.list.setCurrentItem(found[0]); self.list.scrollToItem(found[0])
@@ -201,6 +207,47 @@ class ChestTab(QWidget):
         if self.session and self.current:
             try:self.name.setText(self.session.auto_name(self.current)); self.apply_name()
             except Exception as exc:QMessageBox.critical(self,"SoulEdit",str(exc))
+    def update_copy_buttons(self):
+        active=bool(self.session and self.current in self.session.records)
+        self.copy_schema_button.setEnabled(active)
+        self.copy_setup_button.setEnabled(active)
+        self.paste_schema_button.setEnabled(active and self.copied_schema is not None)
+        self.paste_setup_button.setEnabled(active and self.copied_profile is not None)
+
+    def copy_schema(self):
+        if not self.session or not self.current:return
+        try:
+            self.apply_name()
+            self.copied_schema=self.session.copy_schema(self.current)
+            self.update_copy_buttons()
+        except Exception as exc:QMessageBox.critical(self,"SoulEdit",str(exc))
+
+    def paste_schema(self):
+        if not self.session or not self.current or self.copied_schema is None:return
+        try:
+            self.session.paste_schema(self.current,self.copied_schema)
+            self.populate(); self.select_section(self.current)
+        except Exception as exc:QMessageBox.critical(self,"SoulEdit",str(exc))
+
+    def copy_profile(self):
+        if not self.session or not self.current:return
+        try:
+            self.apply_name()
+            self.copied_profile=self.session.copy_profile(self.current)
+            self.update_copy_buttons()
+        except Exception as exc:QMessageBox.critical(self,"SoulEdit",str(exc))
+
+    def paste_profile(self):
+        if not self.session or not self.current or self.copied_profile is None:return
+        try:
+            if QMessageBox.question(self,"Paste full storage setup",
+                    "Replace this storage object's name, category, and allowed/disallowed items?\n\n"
+                    "Its blueprint class and placement will remain unchanged.",
+                    QMessageBox.Yes | QMessageBox.No,QMessageBox.No)!=QMessageBox.Yes:return
+            self.session.paste_profile(self.current,self.copied_profile)
+            self.populate(); self.select_section(self.current)
+        except Exception as exc:QMessageBox.critical(self,"SoulEdit",str(exc))
+
     def export(self):
         if not self.session:return QMessageBox.information(self,"SoulEdit","Load storage records first.")
         self.apply_name(); path,_=QFileDialog.getSaveFileName(self,"Export edited INI",str(self.app.current_ini.with_name(self.app.current_ini.stem+"-ChestEdited.ini")),"INI files (*.ini)")
@@ -287,7 +334,7 @@ class ArchiveTab(QWidget):
     def clear_preview(self):self.preview_bytes=None; QMessageBox.information(self,"Blueprint Archive","The archive will be saved without a preview.")
     def save_archive(self):
         try:
-            source=Path(self.source.text()); output=create_archive(source,self.app.data_paths["base_archive"],name=self.archive_name.text(),notes=self.notes.toPlainText(),tags=self.tags.text(),preview=self.preview_bytes,app_version="1.0.0"); self.refresh(); QMessageBox.information(self,"Blueprint Archive",f"Archived as {output.name}")
+            source=Path(self.source.text()); output=create_archive(source,self.app.data_paths["base_archive"],name=self.archive_name.text(),notes=self.notes.toPlainText(),tags=self.tags.text(),preview=self.preview_bytes,app_version="1.1.0"); self.refresh(); QMessageBox.information(self,"Blueprint Archive",f"Archived as {output.name}")
         except Exception as exc:QMessageBox.critical(self,"Blueprint Archive",str(exc))
     def refresh(self):
         self.entries=list_archives(self.app.data_paths["base_archive"],self.app.data_paths["base_backup"]); self.archive_list.clear()
@@ -459,7 +506,7 @@ class AboutTab(QWidget):
 <p>SoulEdit began as a personal tool for cataloging and visualizing Soulmask bases. What started as a way to restore an older base's wooden, tribal character grew into bulk tier conversion, storage organization, dye control, 3D inspection, world-object identification, and spatial analysis.</p>
 <p>Its purpose is to make complex blueprint editing visual, understandable, and efficient. Its long-term direction includes expanded airship editing and a complete offline blueprint and prefab-building environment.</p>
 <h2>Acknowledgements</h2><p>Created with substantial assistance from OpenAI and ChatGPT. Special thanks to <b>saraserenity</b> for exceptional cataloging of Soulmask data, assets, and internal pathways.</p>
-<h2>Project</h2><p><b>Creator:</b> Merlin<br><b>Discord:</b> merlin.of.avalon<br><b>GitHub:</b> <a href='https://github.com/Merlin8800'>github.com/Merlin8800</a><br><b>Version:</b> 1.0.0</p>
+<h2>Project</h2><p><b>Creator:</b> Merlin<br><b>Discord:</b> merlin.of.avalon<br><b>GitHub:</b> <a href='https://github.com/Merlin8800'>github.com/Merlin8800</a><br><b>Version:</b> 1.1.0</p>
 <h2>Important Notice</h2><small>SoulEdit is an independent community utility and is not affiliated with or endorsed by Soulmask's developers, publishers, or rights holders. Soulmask and related intellectual property remain the property of their owners.<br><br>INI editing carries risk. Game updates, DLC, servers, mods, and internal data changes can make mappings incomplete or inaccurate. Always retain an unmodified backup. SoulEdit is provided without warranty; users are responsible for reviewing output and any resulting data loss, corruption, incompatibility, or in-game behavior.</small>""")
         right.addWidget(text,1)
         controls=QHBoxLayout(); self.mute=QCheckBox("Mute music"); self.mute.setChecked(app.settings.value("aboutMuted",True,type=bool)); self.mute.toggled.connect(self.set_muted); controls.addWidget(QLabel("♪ Ancient Circuit")); controls.addWidget(self.mute); controls.addStretch(); right.addLayout(controls)

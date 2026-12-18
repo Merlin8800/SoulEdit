@@ -18,7 +18,7 @@ class PySide6BetaTests(unittest.TestCase):
         self.assertIn('"Airship Blueprint Editor"', source)
         self.assertIn('"INI Conversion"', source)
         self.assertNotIn("Launch existing Tkinter editor", source)
-        self.assertIn('VERSION = "1.0.0"', source)
+        self.assertIn('VERSION = "1.1.0"', source)
 
     def test_exact_asset_assignments_are_bp_keyed(self):
         data = json.loads((ROOT / "viewer_asset_registry.json").read_text(encoding="utf-8"))

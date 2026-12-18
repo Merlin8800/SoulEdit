@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.1.0 — 2026-12-18
+
+- Reconciled the December 2026 Soulmask sorting catalogs: 2,297 indexed items across 14 populated categories, retaining all 16 category identifiers (8 unused and nonselectable; 15 Unsorted).
+- Migrated and validated 2,297 independently mapped WebP icons and regenerated the placed-object icon registry to match updated file paths. Independently preserve duplicate artwork when item identities differ.
+- Added both Marigolds Dining Table variants as editable Dishes-locked storage; decorative food objects remain excluded from chest editing.
+- Added **Copy filters / Paste filters** (category and allow/disallow selections) and **Copy full setup / Paste full setup** (also includes name) to the active PySide6 Chest Editing interface.
+- Enforced storage-family boundaries: unrestricted containers exchange setups with unrestricted containers, dining tables only with dining tables, and Ice Cellars only with Ice Cellars. Incompatible pastes are rejected; blueprints' physical identity and coordinates never change.
+- Preserved legacy out-of-range restrictions in unedited blueprints, with explicit transfer operations able to normalize copied restrictions to present-day indices.
+- Guarded the historical storage-catalog generator against overwriting the modernized catalog and expanded source regression coverage.
+- Added updated in-application version indicators and release documentation.
+
+**Validation:** Python unit tests: 84 executed, 1 skipped, no failures; Free View JavaScript suite including 12,000-piece synthetic scene and the bundled Overlook fixture passed. Windows GUI smoke testing and full setup transfer were confirmed on Oracle by the project owner. In-game recall for every DLC object was not exhaustively tested. Existing unsupported/deferred 3D variants and airship authoring remain future work.
+
+**Known limitation retained from v1.0.0:** the barrier converter still shows invalid Thatch/Nightstone tier choices, which do not produce a valid barrier conversion.
+
 ## 1.0.0 — 2026-09-06
 
 - Replaced the provisional multi-window/Tk workflow with one PySide6 desktop workspace containing INI Conversion, Chest Editing, Dye Control, Spatial Analysis, Free View, Blueprint Archive, Settings, and About.

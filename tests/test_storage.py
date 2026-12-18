@@ -18,10 +18,10 @@ class StorageTests(unittest.TestCase):
         self.session = StorageSession(FIXTURE, self.catalog)
 
     def test_catalog_counts_and_duplicate_positions(self):
-        expected = {0:480, 1:43, 2:80, 3:128, 4:193, 5:459, 6:56, 7:5,
-                    8:0, 9:511, 10:57, 11:38, 12:46, 13:66, 14:90, 15:0}
+        expected = {0:483, 1:43, 2:80, 3:128, 4:193, 5:459, 6:56, 7:5,
+                    8:0, 9:551, 10:57, 11:38, 12:46, 13:66, 14:92, 15:0}
         self.assertEqual({k:len(self.catalog.items(k)) for k in expected}, expected)
-        self.assertEqual(sum(expected.values()), 2252)
+        self.assertEqual(sum(expected.values()), 2297)
         self.assertEqual(self.catalog.items(4)[0], "Wooden Spear")
         self.assertEqual(self.catalog.items(4)[5], "Cannon Shell")
         self.assertEqual(self.catalog.items(0)[3], "Dye Ball - Reset")
@@ -29,7 +29,7 @@ class StorageTests(unittest.TestCase):
         self.assertEqual(self.catalog.items(0)[9], "Dye Ball - Red")
         self.assertEqual(self.catalog.items(4)[19], "Bow")
         self.assertEqual(self.catalog.items(4)[20], "Wooden Hammer")
-        self.assertEqual(self.catalog.items(9)[507], "Mist Collector")
+        self.assertEqual(self.catalog.items(9)[520], "Mist Collector")
         self.assertEqual(self.catalog.items(11)[37], "Mastery Training Amnesia Potion")
         self.assertEqual(self.catalog.items(14)[89], "Restrictive Module (Ruler of the Barren Sands)")
         self.assertFalse(self.catalog.categories[8]["selectable"])
@@ -127,10 +127,15 @@ class StorageTests(unittest.TestCase):
             self.assertEqual(self.session.fields(key),original)
             self.session.rename(key,"Custom")
             self.session.set_all_allowed(key,True)
-        self.session.paste_schema("30",self.session.copy_schema("14"))
-        self.assertEqual(self.session.restrictions("30"),set(range(66)))
-        self.session.paste_schema("32",self.session.copy_schema("13"))
-        self.assertEqual(self.session.restrictions("32"),set(range(57)))
+        # Cross-family paste is forbidden even if the numeric category matches.
+        for dst, src in (("30","14"),("32","13")):
+            before=dict(self.session.fields(dst))
+            with self.assertRaises(ConverterError):
+                self.session.paste_schema(dst,self.session.copy_schema(src))
+            self.assertEqual(self.session.fields(dst),before)
+        # The same restricted storage type may copy its own current schema.
+        self.session.paste_schema("30",self.session.copy_schema("30"))
+        self.session.paste_schema("32",self.session.copy_schema("32"))
 
     def test_unknown_values_preserved_until_explicit_reset(self):
         with TemporaryDirectory() as td:
