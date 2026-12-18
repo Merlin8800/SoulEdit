@@ -1,4 +1,4 @@
-"""SoulEdit 1.0 desktop application."""
+"""SoulEdit 1.1.0 desktop application."""
 from __future__ import annotations
 
 from functools import partial
@@ -43,7 +43,7 @@ from archive_core import automatic_backup, ensure_layout
 
 
 APP_NAME = "SoulEdit"
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 ROOT = Path(getattr(sys, "_MEIPASS", Path(__file__).resolve().parent))
 
 

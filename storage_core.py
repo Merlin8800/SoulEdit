@@ -88,6 +88,14 @@ class StorageSchema:
     category: int
     disabled: tuple[int, ...]
     catalog_fingerprint: str
+    family: str | None = None
+
+
+@dataclass(frozen=True)
+class StorageProfile:
+    """A complete user-visible storage setup; physical identity is never copied."""
+    schema: StorageSchema
+    name: str
 
 
 class StorageSession:
@@ -201,13 +209,39 @@ class StorageSession:
         items = self.editable_items(key)
         self._set_disabled(key, set() if allowed else set(items))
 
+    def storage_family(self, key):
+        """Prevent cross-pasting between regular storage, tables and Ice Cellars."""
+        fixed = self.fixed_filter(key)
+        return "general" if fixed is None else f"locked:{fixed}"
+
+    def copy_profile(self, key):
+        """Copy name, category and valid allowed/disallowed positions."""
+        name = self.fields(key)["JianZhuDisplayName"]
+        return StorageProfile(self.copy_schema(key), name)
+
+    def paste_profile(self, key, profile):
+        """Atomically paste a full setup without changing BP identity/placement."""
+        if not isinstance(profile, StorageProfile):
+            raise ConverterError("Invalid copied storage profile.")
+        # Validate every field before writing anything to the INI document.
+        if not isinstance(profile.name, str) or len(profile.name) > self.catalog.name_limit or any(ord(char) < 32 for char in profile.name):
+            raise ConverterError("Copied storage name is invalid or exceeds the current name limit.")
+        self._validate_schema_target(key, profile.schema)
+        self.records[key].set_field("JianZhuFilterType", str(profile.schema.category))
+        self._set_disabled(key, set(profile.schema.disabled))
+        self.records[key].set_field("JianZhuDisplayName", profile.name)
+
     def copy_schema(self, key):
         items = self.editable_items(key)
         current = self.restrictions(key) & items.keys()
-        return StorageSchema(self.category(key), tuple(sorted(current)), self.catalog.fingerprint)
+        return StorageSchema(self.category(key), tuple(sorted(current)), self.catalog.fingerprint, self.storage_family(key))
 
-    def paste_schema(self, key, schema):
+    def _validate_schema_target(self, key, schema):
         self.fields(key)
+        if not isinstance(schema, StorageSchema):
+            raise ConverterError("Invalid copied sorting schema.")
+        if schema.family is not None and schema.family != self.storage_family(key):
+            raise ConverterError("Cannot paste between general storage, dining tables and Ice Cellars.")
         if schema.catalog_fingerprint != self.catalog.fingerprint:
             raise ConverterError("The copied schema uses a different item catalog.")
         info = self.catalog.categories.get(schema.category)
@@ -218,7 +252,9 @@ class StorageSession:
         fixed = self.fixed_filter(key)
         if fixed is not None and (schema.category != fixed or self.category(key) != fixed):
             raise ConverterError("Copied category conflicts with this table/ice cellar's locked category.")
-        # Check everything first so a failed paste cannot partially modify data.
+
+    def paste_schema(self, key, schema):
+        self._validate_schema_target(key, schema)
         self.records[key].set_field("JianZhuFilterType", str(schema.category))
         self._set_disabled(key, set(schema.disabled))
 

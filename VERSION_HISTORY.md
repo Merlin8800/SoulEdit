@@ -2,6 +2,8 @@
 
 This document records the project’s two development lines before they converged in SoulEdit 1.0. `CHANGELOG.md` contains the detailed editor releases from 0.1.0 onward.
 
+**December 2026:** v1.1.0 modernized the storage/item catalogs and independent icons, supported two Marigolds Dishes-locked tables, and added family-safe copy/paste of storage filters and full setups to the live PySide6 editor. See `CHANGELOG.md` and `RELEASE_NOTES.md`.
+
 ## Blueprint editor line
 
 - **0.1.0 (2026-08-25):** initial validated GUI tier converter with Wood and Nightstone mappings.

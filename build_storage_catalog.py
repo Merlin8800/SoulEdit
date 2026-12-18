@@ -37,6 +37,16 @@ def build(source: Path, destination: Path):
             "chest_pairs": {
                 "small": ["BP_GongZuoTai_MaoCaoKuang", "BP_GongZuoTai_XiaoMuXiang"],
                 "large": ["BP_GongZuoTai_DaMuXiang", "BP_GongZuoTai_JinShuXiang"]}}
+    # This tool reconstructs the *historical* 2,238-entry baseline only.
+    # Prevent accidental replacement of modern 1.1.0 catalogs during future audits.
+    if destination.is_file():
+        existing = json.loads(destination.read_text(encoding="utf-8-sig"))
+        count = sum(len(v["items"]) for v in existing.get("categories", {}).values())
+        if count > 2238:
+            raise ValueError(
+                f"Refusing to replace {count}-entry modern catalog with the "
+                "2,238-entry historical source. Use a separate output path."
+            )
     destination.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 

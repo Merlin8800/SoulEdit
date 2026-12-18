@@ -1406,7 +1406,7 @@
       "asset_name": "Arena"
     },
     "BP_Building_WaterCollector": {
-      "icon": "../item-icons/Buildings/507/DaoJu_JianZhu_WaterCollector.webp",
+      "icon": "../item-icons/Buildings/520/DaoJu_JianZhu_WaterCollector.webp",
       "canonical_name": "Mist Collector",
       "asset_name": "Mist Collector"
     },
@@ -1421,7 +1421,7 @@
       "asset_name": "Wooden Boat Ground Mooring System (S)"
     },
     "BP_GangWay_Ship_01_Dock_onGround": {
-      "icon": "../item-icons/Buildings/506/DaoJu_Ship02_Dock_1.webp",
+      "icon": "../item-icons/Buildings/519/DaoJu_Ship02_Dock_1.webp",
       "canonical_name": "Shark-class Airship Ground Docking Bay",
       "asset_name": "Shark-class Airship Ground Docking System"
     },
@@ -1596,1880 +1596,1900 @@
       "icon": "../item-icons/Others/005/DaoJu_TouZhiActor_Pigment_Brown.webp",
       "category": "Others"
     },
+    "dye ball - green": {
+      "icon": "../item-icons/Others/006/DaoJu_TouZhiActor_Pigment_Green.webp",
+      "category": "Others"
+    },
     "dye ball - orange": {
-      "icon": "../item-icons/Others/006/DaoJu_TouZhiActor_Pigment_Orange.webp",
+      "icon": "../item-icons/Others/007/DaoJu_TouZhiActor_Pigment_Orange.webp",
       "category": "Others"
     },
     "dye ball - purple": {
-      "icon": "../item-icons/Others/007/DaoJu_TouZhiActor_Pigment_Purple.webp",
+      "icon": "../item-icons/Others/008/DaoJu_TouZhiActor_Pigment_Purple.webp",
+      "category": "Others"
+    },
+    "dye ball - red": {
+      "icon": "../item-icons/Others/009/DaoJu_TouZhiActor_Pigment_Red.webp",
       "category": "Others"
     },
     "dye ball - yellow": {
-      "icon": "../item-icons/Others/008/DaoJu_TouZhiActor_Pigment_Yellow.webp",
+      "icon": "../item-icons/Others/010/DaoJu_TouZhiActor_Pigment_Yellow.webp",
       "category": "Others"
     },
     "dye ball - gold": {
-      "icon": "../item-icons/Others/009/DaoJu_TouZhiActor_Pigment_Gold.webp",
+      "icon": "../item-icons/Others/011/DaoJu_TouZhiActor_Pigment_Gold.webp",
       "category": "Others"
     },
     "dye ball - black": {
-      "icon": "../item-icons/Others/010/DaoJu_TouZhiActor_Pigment_Black.webp",
+      "icon": "../item-icons/Others/012/DaoJu_TouZhiActor_Pigment_Black.webp",
       "category": "Others"
     },
     "dye ball - pink": {
-      "icon": "../item-icons/Others/011/DaoJu_TouZhiActor_Pigment_Pink.webp",
+      "icon": "../item-icons/Others/013/DaoJu_TouZhiActor_Pigment_Pink.webp",
       "category": "Others"
     },
     "dye ball - white": {
-      "icon": "../item-icons/Others/012/DaoJu_TouZhiActor_Pigment_White.webp",
+      "icon": "../item-icons/Others/014/DaoJu_TouZhiActor_Pigment_White.webp",
       "category": "Others"
     },
     "dye ball - sand": {
-      "icon": "../item-icons/Others/013/DaoJu_TouZhiActor_Pigment_Sandcolor.webp",
+      "icon": "../item-icons/Others/015/DaoJu_TouZhiActor_Pigment_Sandcolor.webp",
       "category": "Others"
     },
     "explosive": {
-      "icon": "../item-icons/Others/014/DaoJu_Item_ZhaYao.webp",
+      "icon": "../item-icons/Others/016/DaoJu_Item_ZhaYao.webp",
       "category": "Others"
     },
     "yeast": {
-      "icon": "../item-icons/Others/015/DaoJu_Item_JiaoMu.webp",
+      "icon": "../item-icons/Others/017/DaoJu_Item_JiaoMu.webp",
       "category": "Others"
     },
     "worship container": {
-      "icon": "../item-icons/Others/016/DaoJu_QiMin.webp",
+      "icon": "../item-icons/Others/018/DaoJu_QiMin.webp",
       "category": "Others"
     },
     "saber-toothed predator key": {
-      "icon": "../item-icons/Others/017/DaoJu_Item_Mask_BossCaiLiao01.webp",
+      "icon": "../item-icons/Others/019/DaoJu_Item_Mask_BossCaiLiao01.webp",
       "category": "Others"
     },
     "metal chunk": {
-      "icon": "../item-icons/Others/018/DaoJu_Item_MetalBlock_1.webp",
+      "icon": "../item-icons/Others/020/DaoJu_Item_MetalBlock_1.webp",
       "category": "Others"
     },
     "mysterious metal chunk": {
-      "icon": "../item-icons/Others/019/DaoJu_Item_MetalBlock_2.webp",
+      "icon": "../item-icons/Others/021/DaoJu_Item_MetalBlock_2.webp",
       "category": "Others"
     },
     "prismatic key": {
-      "icon": "../item-icons/Others/020/SkullKeyIcon_Blue.webp",
+      "icon": "../item-icons/Others/022/SkullKeyIcon_Blue.webp",
       "category": "Others"
     },
     "triangular key": {
-      "icon": "../item-icons/Others/021/SkullKeyIcon_Green.webp",
+      "icon": "../item-icons/Others/023/SkullKeyIcon_Green.webp",
       "category": "Others"
     },
     "ultimate key": {
-      "icon": "../item-icons/Others/022/SkullKeyIcon_Red.webp",
+      "icon": "../item-icons/Others/024/SkullKeyIcon_Red.webp",
       "category": "Others"
     },
     "cruciform key": {
-      "icon": "../item-icons/Others/023/SkullKeyIcon_Yellow.webp",
+      "icon": "../item-icons/Others/025/SkullKeyIcon_Yellow.webp",
       "category": "Others"
     },
     "white paint": {
-      "icon": "../item-icons/Others/024/DaoJu_Item_SeSu_Bai.webp",
+      "icon": "../item-icons/Others/026/DaoJu_Item_SeSu_Bai.webp",
       "category": "Others"
     },
     "orange paint": {
-      "icon": "../item-icons/Others/025/DaoJu_Item_SeSu_Cheng.webp",
+      "icon": "../item-icons/Others/027/DaoJu_Item_SeSu_Cheng.webp",
       "category": "Others"
     },
     "pink paint": {
-      "icon": "../item-icons/Others/026/DaoJu_Item_SeSu_Fen.webp",
+      "icon": "../item-icons/Others/028/DaoJu_Item_SeSu_Fen.webp",
       "category": "Others"
     },
     "brown paint": {
-      "icon": "../item-icons/Others/027/DaoJu_Item_SeSu_He.webp",
+      "icon": "../item-icons/Others/029/DaoJu_Item_SeSu_He.webp",
       "category": "Others"
     },
     "black paint": {
-      "icon": "../item-icons/Others/028/DaoJu_Item_SeSu_Hei.webp",
+      "icon": "../item-icons/Others/030/DaoJu_Item_SeSu_Hei.webp",
       "category": "Others"
     },
     "red paint": {
-      "icon": "../item-icons/Others/029/DaoJu_Item_SeSu_Hong.webp",
+      "icon": "../item-icons/Others/031/DaoJu_Item_SeSu_Hong.webp",
       "category": "Others"
     },
     "yellow paint": {
-      "icon": "../item-icons/Others/030/DaoJu_Item_SeSu_Huang.webp",
+      "icon": "../item-icons/Others/032/DaoJu_Item_SeSu_Huang.webp",
       "category": "Others"
     },
     "gray paint": {
-      "icon": "../item-icons/Others/031/DaoJu_Item_SeSu_Hui.webp",
+      "icon": "../item-icons/Others/033/DaoJu_Item_SeSu_Hui.webp",
       "category": "Others"
     },
     "blue paint": {
-      "icon": "../item-icons/Others/032/DaoJu_Item_SeSu_Lan.webp",
+      "icon": "../item-icons/Others/034/DaoJu_Item_SeSu_Lan.webp",
       "category": "Others"
     },
     "green paint": {
-      "icon": "../item-icons/Others/033/DaoJu_Item_SeSu_Lv.webp",
+      "icon": "../item-icons/Others/035/DaoJu_Item_SeSu_Lv.webp",
       "category": "Others"
     },
     "cyan paint": {
-      "icon": "../item-icons/Others/034/DaoJu_Item_SeSu_Qing.webp",
+      "icon": "../item-icons/Others/036/DaoJu_Item_SeSu_Qing.webp",
       "category": "Others"
     },
     "purple paint": {
-      "icon": "../item-icons/Others/035/DaoJu_Item_SeSu_Zi.webp",
+      "icon": "../item-icons/Others/037/DaoJu_Item_SeSu_Zi.webp",
       "category": "Others"
     },
     "fogfrog key": {
-      "icon": "../item-icons/Others/036/DaoJu_Item_Mask_BossCaiLiao02.webp",
+      "icon": "../item-icons/Others/038/DaoJu_Item_Mask_BossCaiLiao02.webp",
       "category": "Others"
     },
     "tempest griffin key": {
-      "icon": "../item-icons/Others/037/DaoJu_Item_Mask_BossCaiLiao03.webp",
+      "icon": "../item-icons/Others/039/DaoJu_Item_Mask_BossCaiLiao03.webp",
       "category": "Others"
     },
     "vajra ape key": {
-      "icon": "../item-icons/Others/038/DaoJu_Item_Mask_BossCaiLiao04.webp",
+      "icon": "../item-icons/Others/040/DaoJu_Item_Mask_BossCaiLiao04.webp",
       "category": "Others"
     },
     "mammoth key": {
-      "icon": "../item-icons/Others/039/DaoJu_Item_Mask_BossCaiLiao05.webp",
+      "icon": "../item-icons/Others/041/DaoJu_Item_Mask_BossCaiLiao05.webp",
       "category": "Others"
     },
     "saber-toothed predator mark": {
-      "icon": "../item-icons/Others/040/BP_DaoJu_Key_JCH.webp",
+      "icon": "../item-icons/Others/042/BP_DaoJu_Key_JCH.webp",
       "category": "Others"
     },
     "fogfrog mark": {
-      "icon": "../item-icons/Others/041/BP_DaoJu_Key_MGW.webp",
+      "icon": "../item-icons/Others/043/BP_DaoJu_Key_MGW.webp",
       "category": "Others"
     },
     "earth worship container": {
-      "icon": "../item-icons/Others/042/DaoJu_QiMin_1.webp",
+      "icon": "../item-icons/Others/044/DaoJu_QiMin_1.webp",
       "category": "Others"
     },
     "water worship container": {
-      "icon": "../item-icons/Others/043/DaoJu_QiMin_2.webp",
+      "icon": "../item-icons/Others/045/DaoJu_QiMin_2.webp",
       "category": "Others"
     },
     "wind worship container": {
-      "icon": "../item-icons/Others/044/DaoJu_QiMin_3.webp",
+      "icon": "../item-icons/Others/046/DaoJu_QiMin_3.webp",
       "category": "Others"
     },
     "fire worship container": {
-      "icon": "../item-icons/Others/045/DaoJu_QiMin_4.webp",
+      "icon": "../item-icons/Others/047/DaoJu_QiMin_4.webp",
       "category": "Others"
     },
     "heaven worship container": {
-      "icon": "../item-icons/Others/046/DaoJu_QiMin_5.webp",
+      "icon": "../item-icons/Others/048/DaoJu_QiMin_5.webp",
       "category": "Others"
     },
     "dungeon key": {
-      "icon": "../item-icons/Others/047/BP_DaoJu_Key_DiXiaCheng.webp",
+      "icon": "../item-icons/Others/049/BP_DaoJu_Key_DiXiaCheng.webp",
       "category": "Others"
     },
     "blood crystal": {
-      "icon": "../item-icons/Others/048/DaoJu_Item_ShengMingJieJing.webp",
+      "icon": "../item-icons/Others/050/DaoJu_Item_ShengMingJieJing.webp",
       "category": "Others"
     },
     "tempest griffin mark": {
-      "icon": "../item-icons/Others/049/BP_DaoJu_Key_JFJ.webp",
+      "icon": "../item-icons/Others/051/BP_DaoJu_Key_JFJ.webp",
       "category": "Others"
     },
     "vajra ape mark": {
-      "icon": "../item-icons/Others/050/BP_DaoJu_Key_JGY.webp",
+      "icon": "../item-icons/Others/052/BP_DaoJu_Key_JGY.webp",
       "category": "Others"
     },
     "mammoth mark": {
-      "icon": "../item-icons/Others/051/BP_DaoJu_Key_MMX.webp",
+      "icon": "../item-icons/Others/053/BP_DaoJu_Key_MMX.webp",
       "category": "Others"
     },
     "poultry feed": {
-      "icon": "../item-icons/Others/052/DaoJu_Item_SiLiao_Ji.webp",
+      "icon": "../item-icons/Others/054/DaoJu_Item_SiLiao_Ji.webp",
       "category": "Others"
     },
     "refined poultry feed": {
-      "icon": "../item-icons/Others/053/DaoJu_Item_SiLiao_Ji_2.webp",
+      "icon": "../item-icons/Others/055/DaoJu_Item_SiLiao_Ji_2.webp",
       "category": "Others"
     },
     "alpaca feed": {
-      "icon": "../item-icons/Others/054/DaoJu_Item_SiLiao_YangTuo.webp",
+      "icon": "../item-icons/Others/056/DaoJu_Item_SiLiao_YangTuo.webp",
       "category": "Others"
     },
     "refined alpaca feed": {
-      "icon": "../item-icons/Others/055/DaoJu_Item_SiLiao_YangTuo_2.webp",
+      "icon": "../item-icons/Others/057/DaoJu_Item_SiLiao_YangTuo_2.webp",
       "category": "Others"
     },
     "parrot feed": {
-      "icon": "../item-icons/Others/056/DaoJu_Item_SiLiao_YingWu.webp",
+      "icon": "../item-icons/Others/058/DaoJu_Item_SiLiao_YingWu.webp",
       "category": "Others"
     },
     "refined parrot feed": {
-      "icon": "../item-icons/Others/057/DaoJu_Item_SiLiao_YingWu_2.webp",
+      "icon": "../item-icons/Others/059/DaoJu_Item_SiLiao_YingWu_2.webp",
       "category": "Others"
     },
     "capybara feed": {
-      "icon": "../item-icons/Others/058/DaoJu_Item_SiLiao_Zhu.webp",
+      "icon": "../item-icons/Others/060/DaoJu_Item_SiLiao_Zhu.webp",
       "category": "Others"
     },
     "refined capybara feed": {
-      "icon": "../item-icons/Others/059/DaoJu_Item_SiLiao_Zhu_2.webp",
+      "icon": "../item-icons/Others/061/DaoJu_Item_SiLiao_Zhu_2.webp",
       "category": "Others"
     },
     "ancient text of civilization": {
-      "icon": "../item-icons/Others/060/DaoJu_Item_WenMingGuJi_1.webp",
+      "icon": "../item-icons/Others/062/DaoJu_Item_WenMingGuJi_1.webp",
       "category": "Others"
     },
     "ancient texts": {
-      "icon": "../item-icons/Others/061/DaoJu_Item_WenMingGuJi_2.webp",
+      "icon": "../item-icons/Others/063/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
     "silver trinket": {
-      "icon": "../item-icons/Others/062/DaoJu_Item_ShiPin_1.webp",
+      "icon": "../item-icons/Others/064/DaoJu_Item_ShiPin_1.webp",
       "category": "Others"
     },
     "gold trinket": {
-      "icon": "../item-icons/Others/063/DaoJu_Item_ShiPin_2.webp",
+      "icon": "../item-icons/Others/065/DaoJu_Item_ShiPin_2.webp",
       "category": "Others"
     },
     "arms module": {
-      "icon": "../item-icons/Others/064/DaoJu_Item_MoKuai_BingQi.webp",
+      "icon": "../item-icons/Others/066/DaoJu_Item_MoKuai_BingQi.webp",
       "category": "Others"
     },
     "energy module": {
-      "icon": "../item-icons/Others/065/DaoJu_Item_MoKuai_NengLiang.webp",
+      "icon": "../item-icons/Others/067/DaoJu_Item_MoKuai_NengLiang.webp",
       "category": "Others"
     },
     "ostrich feed": {
-      "icon": "../item-icons/Others/066/DaoJu_Item_SiLiao_TuoNiao.webp",
+      "icon": "../item-icons/Others/068/DaoJu_Item_SiLiao_TuoNiao.webp",
       "category": "Others"
     },
     "refined ostrich feed": {
-      "icon": "../item-icons/Others/067/DaoJu_Item_SiLiao_TuoNiao_2.webp",
+      "icon": "../item-icons/Others/069/DaoJu_Item_SiLiao_TuoNiao_2.webp",
       "category": "Others"
     },
     "fang tribe paint i": {
-      "icon": "../item-icons/Others/068/DaoJu_Item_TuLiao_ShenMi_1.webp",
+      "icon": "../item-icons/Others/070/DaoJu_Item_TuLiao_ShenMi_1.webp",
       "category": "Others"
     },
     "fang tribe paint ii": {
-      "icon": "../item-icons/Others/069/DaoJu_Item_TuLiao_ShenMi_2.webp",
+      "icon": "../item-icons/Others/071/DaoJu_Item_TuLiao_ShenMi_2.webp",
       "category": "Others"
     },
     "fang tribe paint iii": {
-      "icon": "../item-icons/Others/070/DaoJu_Item_TuLiao_ShenMi_3.webp",
+      "icon": "../item-icons/Others/072/DaoJu_Item_TuLiao_ShenMi_3.webp",
       "category": "Others"
     },
     "claw tribe paint i": {
-      "icon": "../item-icons/Others/071/DaoJu_Item_TuLiao_YeMan_1.webp",
+      "icon": "../item-icons/Others/073/DaoJu_Item_TuLiao_YeMan_1.webp",
       "category": "Others"
     },
     "claw tribe paint ii": {
-      "icon": "../item-icons/Others/072/DaoJu_Item_TuLiao_YeMan_2.webp",
+      "icon": "../item-icons/Others/074/DaoJu_Item_TuLiao_YeMan_2.webp",
       "category": "Others"
     },
     "claw tribe paint iii": {
-      "icon": "../item-icons/Others/073/DaoJu_Item_TuLiao_YeMan_3.webp",
+      "icon": "../item-icons/Others/075/DaoJu_Item_TuLiao_YeMan_3.webp",
       "category": "Others"
     },
     "flint tribe paint i": {
-      "icon": "../item-icons/Others/074/DaoJu_Item_TuLiao_ZhiHui_1.webp",
+      "icon": "../item-icons/Others/076/DaoJu_Item_TuLiao_ZhiHui_1.webp",
       "category": "Others"
     },
     "flint tribe paint ii": {
-      "icon": "../item-icons/Others/075/DaoJu_Item_TuLiao_ZhiHui_2.webp",
+      "icon": "../item-icons/Others/077/DaoJu_Item_TuLiao_ZhiHui_2.webp",
       "category": "Others"
     },
     "flint tribe paint iii": {
-      "icon": "../item-icons/Others/076/DaoJu_Item_TuLiao_ZhiHui_3.webp",
+      "icon": "../item-icons/Others/078/DaoJu_Item_TuLiao_ZhiHui_3.webp",
       "category": "Others"
     },
     "golden holy relic key - river valley": {
-      "icon": "../item-icons/Others/077/BP_DaoJu_Key_SYJ_30SS_1.webp",
+      "icon": "../item-icons/Others/079/BP_DaoJu_Key_SYJ_30SS_1.webp",
       "category": "Others"
     },
     "golden holy relic key - wetland": {
-      "icon": "../item-icons/Others/078/BP_DaoJu_Key_SYJ_30SS_6.webp",
+      "icon": "../item-icons/Others/080/BP_DaoJu_Key_SYJ_30SS_6.webp",
       "category": "Others"
     },
     "golden holy relic key - wasteland": {
-      "icon": "../item-icons/Others/079/BP_DaoJu_Key_SYJ_30SS_2.webp",
+      "icon": "../item-icons/Others/081/BP_DaoJu_Key_SYJ_30SS_2.webp",
       "category": "Others"
     },
     "golden holy relic key - dark forest": {
-      "icon": "../item-icons/Others/080/BP_DaoJu_Key_SYJ_30SS_3.webp",
+      "icon": "../item-icons/Others/082/BP_DaoJu_Key_SYJ_30SS_3.webp",
       "category": "Others"
     },
     "holy relic key - rift valley": {
-      "icon": "../item-icons/Others/081/BP_DaoJu_Key_YJ_25S_1.webp",
+      "icon": "../item-icons/Others/083/BP_DaoJu_Key_YJ_25S_1.webp",
       "category": "Others"
     },
     "holy relic key - cave": {
-      "icon": "../item-icons/Others/082/BP_DaoJu_Key_YJ_25S_5.webp",
+      "icon": "../item-icons/Others/084/BP_DaoJu_Key_YJ_25S_5.webp",
       "category": "Others"
     },
     "holy relic key - crater": {
-      "icon": "../item-icons/Others/083/BP_DaoJu_Key_YJ_25S_2.webp",
+      "icon": "../item-icons/Others/085/BP_DaoJu_Key_YJ_25S_2.webp",
       "category": "Others"
     },
     "holy relic key - volcano": {
-      "icon": "../item-icons/Others/084/BP_DaoJu_Key_YJ_25S_4.webp",
+      "icon": "../item-icons/Others/086/BP_DaoJu_Key_YJ_25S_4.webp",
       "category": "Others"
     },
     "holy relic key - ice valley": {
-      "icon": "../item-icons/Others/085/BP_DaoJu_Key_YJ_25S_3.webp",
+      "icon": "../item-icons/Others/087/BP_DaoJu_Key_YJ_25S_3.webp",
       "category": "Others"
     },
     "golden holy relic key - ice valley": {
-      "icon": "../item-icons/Others/086/BP_DaoJu_Key_SYJ_30SS.webp",
+      "icon": "../item-icons/Others/088/BP_DaoJu_Key_SYJ_30SS.webp",
       "category": "Others"
     },
     "mysterious device - rainforest pyramid": {
-      "icon": "../item-icons/Others/087/BP_DaoJu_Key_ZhongShu_1.webp",
+      "icon": "../item-icons/Others/089/BP_DaoJu_Key_ZhongShu_1.webp",
       "category": "Others"
     },
     "mysterious device - hill pyramid": {
-      "icon": "../item-icons/Others/088/BP_DaoJu_Key_ZhongShu_2.webp",
+      "icon": "../item-icons/Others/090/BP_DaoJu_Key_ZhongShu_2.webp",
       "category": "Others"
     },
     "mysterious device - plateau pyramid": {
-      "icon": "../item-icons/Others/089/BP_DaoJu_Key_ZhongShu_3.webp",
+      "icon": "../item-icons/Others/091/BP_DaoJu_Key_ZhongShu_3.webp",
       "category": "Others"
     },
     "mysterious device - desert pyramid": {
-      "icon": "../item-icons/Others/090/BP_DaoJu_Key_ZhongShu_4.webp",
+      "icon": "../item-icons/Others/092/BP_DaoJu_Key_ZhongShu_4.webp",
       "category": "Others"
     },
     "mysterious device - snow mountain pyramid": {
-      "icon": "../item-icons/Others/091/BP_DaoJu_Key_ZhongShu_5.webp",
+      "icon": "../item-icons/Others/093/BP_DaoJu_Key_ZhongShu_5.webp",
       "category": "Others"
     },
     "llama feed": {
-      "icon": "../item-icons/Others/092/DaoJu_Item_SiLiao_DaYangTuo.webp",
+      "icon": "../item-icons/Others/094/DaoJu_Item_SiLiao_DaYangTuo.webp",
       "category": "Others"
     },
     "refined llama feed": {
-      "icon": "../item-icons/Others/093/DaoJu_Item_SiLiao_DaYangTuo_2.webp",
+      "icon": "../item-icons/Others/095/DaoJu_Item_SiLiao_DaYangTuo_2.webp",
       "category": "Others"
     },
     "fang tribe's basic cloth": {
-      "icon": "../item-icons/Others/094/DaoJu_Item_TuZhi_ZhiHui_SH_1.webp",
-      "category": "Others"
-    },
-    "fang tribe's common cloth": {
-      "icon": "../item-icons/Others/095/DaoJu_Item_TuZhi_ZhiHui_SH_1.webp",
-      "category": "Others"
-    },
-    "fang tribe's advanced cloth": {
       "icon": "../item-icons/Others/096/DaoJu_Item_TuZhi_ZhiHui_SH_1.webp",
       "category": "Others"
     },
-    "claw tribe's basic cloth": {
+    "fang tribe's common cloth": {
       "icon": "../item-icons/Others/097/DaoJu_Item_TuZhi_ZhiHui_SH_1.webp",
       "category": "Others"
     },
-    "claw tribe's common cloth": {
+    "fang tribe's advanced cloth": {
       "icon": "../item-icons/Others/098/DaoJu_Item_TuZhi_ZhiHui_SH_1.webp",
       "category": "Others"
     },
-    "claw tribe's advanced cloth": {
+    "claw tribe's basic cloth": {
       "icon": "../item-icons/Others/099/DaoJu_Item_TuZhi_ZhiHui_SH_1.webp",
       "category": "Others"
     },
-    "flint tribe's basic cloth": {
+    "claw tribe's common cloth": {
       "icon": "../item-icons/Others/100/DaoJu_Item_TuZhi_ZhiHui_SH_1.webp",
       "category": "Others"
     },
-    "flint tribe's common cloth": {
+    "claw tribe's advanced cloth": {
       "icon": "../item-icons/Others/101/DaoJu_Item_TuZhi_ZhiHui_SH_1.webp",
       "category": "Others"
     },
-    "flint tribe's advanced cloth": {
+    "flint tribe's basic cloth": {
       "icon": "../item-icons/Others/102/DaoJu_Item_TuZhi_ZhiHui_SH_1.webp",
       "category": "Others"
     },
+    "flint tribe's common cloth": {
+      "icon": "../item-icons/Others/103/DaoJu_Item_TuZhi_ZhiHui_SH_1.webp",
+      "category": "Others"
+    },
+    "flint tribe's advanced cloth": {
+      "icon": "../item-icons/Others/104/DaoJu_Item_TuZhi_ZhiHui_SH_1.webp",
+      "category": "Others"
+    },
     "meat chunk": {
-      "icon": "../item-icons/Others/103/DaoJu_Item_SiLiao_RouKuai.webp",
+      "icon": "../item-icons/Others/105/DaoJu_Item_SiLiao_RouKuai.webp",
       "category": "Others"
     },
     "refined meat chunk": {
-      "icon": "../item-icons/Others/104/DaoJu_Item_SiLiao_RouKuai_2.webp",
+      "icon": "../item-icons/Others/106/DaoJu_Item_SiLiao_RouKuai_2.webp",
       "category": "Others"
     },
     "claw basic costume blueprint": {
-      "icon": "../item-icons/Others/105/DaoJu_Item_LiZhua_LanTu01.webp",
+      "icon": "../item-icons/Others/107/DaoJu_Item_LiZhua_LanTu01.webp",
       "category": "Others"
     },
     "claw medium costume blueprint": {
-      "icon": "../item-icons/Others/106/DaoJu_Item_LiZhua_LanTu02.webp",
+      "icon": "../item-icons/Others/108/DaoJu_Item_LiZhua_LanTu02.webp",
       "category": "Others"
     },
     "claw advanced costume blueprint": {
-      "icon": "../item-icons/Others/107/DaoJu_Item_LiZhua_LanTu03.webp",
+      "icon": "../item-icons/Others/109/DaoJu_Item_LiZhua_LanTu03.webp",
       "category": "Others"
     },
     "claw everyday costume blueprint": {
-      "icon": "../item-icons/Others/108/DaoJu_Item_LiZhua_LanTu04.webp",
+      "icon": "../item-icons/Others/110/DaoJu_Item_LiZhua_LanTu04.webp",
       "category": "Others"
     },
     "flint basic costume blueprint": {
-      "icon": "../item-icons/Others/109/DaoJu_Item_HuoShi_LanTu01.webp",
+      "icon": "../item-icons/Others/111/DaoJu_Item_HuoShi_LanTu01.webp",
       "category": "Others"
     },
     "flint medium costume blueprint": {
-      "icon": "../item-icons/Others/110/DaoJu_Item_HuoShi_LanTu02.webp",
+      "icon": "../item-icons/Others/112/DaoJu_Item_HuoShi_LanTu02.webp",
       "category": "Others"
     },
     "flint advanced costume blueprint": {
-      "icon": "../item-icons/Others/111/DaoJu_Item_HuoShi_LanTu03.webp",
+      "icon": "../item-icons/Others/113/DaoJu_Item_HuoShi_LanTu03.webp",
       "category": "Others"
     },
     "flint everyday costume blueprint": {
-      "icon": "../item-icons/Others/112/DaoJu_Item_HuoShi_LanTu04.webp",
+      "icon": "../item-icons/Others/114/DaoJu_Item_HuoShi_LanTu04.webp",
       "category": "Others"
     },
     "fang basic costume blueprint": {
-      "icon": "../item-icons/Others/113/DaoJu_Item_DuYa_LanTu01.webp",
+      "icon": "../item-icons/Others/115/DaoJu_Item_DuYa_LanTu01.webp",
       "category": "Others"
     },
     "fang medium costume blueprint": {
-      "icon": "../item-icons/Others/114/DaoJu_Item_DuYa_LanTu02.webp",
+      "icon": "../item-icons/Others/116/DaoJu_Item_DuYa_LanTu02.webp",
       "category": "Others"
     },
     "fang advanced costume blueprint": {
-      "icon": "../item-icons/Others/115/DaoJu_Item_DuYa_LanTu03.webp",
+      "icon": "../item-icons/Others/117/DaoJu_Item_DuYa_LanTu03.webp",
       "category": "Others"
     },
     "fang everyday costume blueprint": {
-      "icon": "../item-icons/Others/116/DaoJu_Item_DuYa_LanTu04.webp",
+      "icon": "../item-icons/Others/118/DaoJu_Item_DuYa_LanTu04.webp",
       "category": "Others"
     },
     "claw winter costume blueprint": {
-      "icon": "../item-icons/Others/117/DaoJu_Item_LiZhua_LanTu05.webp",
+      "icon": "../item-icons/Others/119/DaoJu_Item_LiZhua_LanTu05.webp",
       "category": "Others"
     },
     "flint winter costume blueprint": {
-      "icon": "../item-icons/Others/118/DaoJu_Item_HuoShi_LanTu05.webp",
+      "icon": "../item-icons/Others/120/DaoJu_Item_HuoShi_LanTu05.webp",
       "category": "Others"
     },
     "fang winter costume blueprint": {
-      "icon": "../item-icons/Others/119/DaoJu_Item_DuYa_LanTu04.webp",
+      "icon": "../item-icons/Others/121/DaoJu_Item_DuYa_LanTu04.webp",
       "category": "Others"
     },
     "rock breaker costume blueprint": {
-      "icon": "../item-icons/Others/120/DaoJu_Item_SuiYanZhe_LanTu.webp",
+      "icon": "../item-icons/Others/122/DaoJu_Item_SuiYanZhe_LanTu.webp",
       "category": "Others"
     },
     "blood drinker costume blueprint": {
-      "icon": "../item-icons/Others/121/DaoJu_Item_YinXueZhe_LanTu.webp",
+      "icon": "../item-icons/Others/123/DaoJu_Item_YinXueZhe_LanTu.webp",
       "category": "Others"
     },
     "retroreflector costume blueprint": {
-      "icon": "../item-icons/Others/122/DaoJu_Item_HuiGuangZhe_LanTu.webp",
+      "icon": "../item-icons/Others/124/DaoJu_Item_HuiGuangZhe_LanTu.webp",
       "category": "Others"
     },
     "mysterious relic chest key": {
-      "icon": "../item-icons/Others/123/SkullKeyIcon_Red.webp",
+      "icon": "../item-icons/Others/125/SkullKeyIcon_Red.webp",
       "category": "Others"
     },
     "boar feed": {
-      "icon": "../item-icons/Others/124/DaoJu_Item_SiLiao_YeZhu.webp",
+      "icon": "../item-icons/Others/126/DaoJu_Item_SiLiao_YeZhu.webp",
       "category": "Others"
     },
     "refined boar feed": {
-      "icon": "../item-icons/Others/125/DaoJu_Item_SiLiao_YeZhu_2.webp",
+      "icon": "../item-icons/Others/127/DaoJu_Item_SiLiao_YeZhu_2.webp",
       "category": "Others"
     },
     "moose feed": {
-      "icon": "../item-icons/Others/126/DaoJu_Item_SiLiao_TuoLu.webp",
+      "icon": "../item-icons/Others/128/DaoJu_Item_SiLiao_TuoLu.webp",
       "category": "Others"
     },
     "refined moose feed": {
-      "icon": "../item-icons/Others/127/DaoJu_Item_SiLiao_TuoLu_2.webp",
+      "icon": "../item-icons/Others/129/DaoJu_Item_SiLiao_TuoLu_2.webp",
       "category": "Others"
     },
     "giant elephant feed": {
-      "icon": "../item-icons/Others/128/DaoJu_Item_SiLiao_DaXiang.webp",
+      "icon": "../item-icons/Others/130/DaoJu_Item_SiLiao_DaXiang.webp",
       "category": "Others"
     },
     "refined giant elephant feed": {
-      "icon": "../item-icons/Others/129/DaoJu_Item_SiLiao_DaXiang_2.webp",
+      "icon": "../item-icons/Others/131/DaoJu_Item_SiLiao_DaXiang_2.webp",
       "category": "Others"
     },
     "mysterious mark": {
-      "icon": "../item-icons/Others/130/DaoJu_Item_ShenMiYinJi.webp",
+      "icon": "../item-icons/Others/132/DaoJu_Item_ShenMiYinJi.webp",
       "category": "Others"
     },
     "mysterious shard 1": {
-      "icon": "../item-icons/Others/131/DaoJu_Item_ShenMiSuiPian_1.webp",
-      "category": "Others"
-    },
-    "mysterious shard 2": {
-      "icon": "../item-icons/Others/132/DaoJu_Item_ShenMiSuiPian_1.webp",
-      "category": "Others"
-    },
-    "mysterious shard 3": {
       "icon": "../item-icons/Others/133/DaoJu_Item_ShenMiSuiPian_1.webp",
       "category": "Others"
     },
-    "mysterious shard 4": {
+    "mysterious shard 2": {
       "icon": "../item-icons/Others/134/DaoJu_Item_ShenMiSuiPian_1.webp",
       "category": "Others"
     },
-    "mysterious shard 5": {
+    "mysterious shard 3": {
       "icon": "../item-icons/Others/135/DaoJu_Item_ShenMiSuiPian_1.webp",
       "category": "Others"
     },
+    "mysterious shard 4": {
+      "icon": "../item-icons/Others/136/DaoJu_Item_ShenMiSuiPian_1.webp",
+      "category": "Others"
+    },
+    "mysterious shard 5": {
+      "icon": "../item-icons/Others/137/DaoJu_Item_ShenMiSuiPian_1.webp",
+      "category": "Others"
+    },
     "unlock gesture - backflip": {
-      "icon": "../item-icons/Others/136/DaoJu_Item_WenMingGuJi_2.webp",
-      "category": "Others"
-    },
-    "unlock gesture - bow": {
-      "icon": "../item-icons/Others/137/DaoJu_Item_WenMingGuJi_2.webp",
-      "category": "Others"
-    },
-    "unlock gesture - buttslap": {
       "icon": "../item-icons/Others/138/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - backache": {
+    "unlock gesture - bow": {
       "icon": "../item-icons/Others/139/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - deliver conclusion": {
+    "unlock gesture - buttslap": {
       "icon": "../item-icons/Others/140/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - cross arms": {
+    "unlock gesture - backache": {
       "icon": "../item-icons/Others/141/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - i'm watching you": {
+    "unlock gesture - deliver conclusion": {
       "icon": "../item-icons/Others/142/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - ready to battle": {
+    "unlock gesture - cross arms": {
       "icon": "../item-icons/Others/143/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - cheer": {
+    "unlock gesture - i'm watching you": {
       "icon": "../item-icons/Others/144/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - display strength 1": {
+    "unlock gesture - ready to battle": {
       "icon": "../item-icons/Others/145/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - display strength 2": {
+    "unlock gesture - cheer": {
       "icon": "../item-icons/Others/146/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - display strength 3": {
+    "unlock gesture - display strength 1": {
       "icon": "../item-icons/Others/147/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - i'm ready": {
+    "unlock gesture - display strength 2": {
       "icon": "../item-icons/Others/148/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - ready to fight": {
+    "unlock gesture - display strength 3": {
       "icon": "../item-icons/Others/149/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - hands-on-head stretch": {
+    "unlock gesture - i'm ready": {
       "icon": "../item-icons/Others/150/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - one-handed handstand": {
+    "unlock gesture - ready to fight": {
       "icon": "../item-icons/Others/151/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - raise hands": {
+    "unlock gesture - hands-on-head stretch": {
       "icon": "../item-icons/Others/152/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - in the name of the moon": {
+    "unlock gesture - one-handed handstand": {
       "icon": "../item-icons/Others/153/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - get hyped": {
+    "unlock gesture - raise hands": {
       "icon": "../item-icons/Others/154/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - point forward": {
+    "unlock gesture - in the name of the moon": {
       "icon": "../item-icons/Others/155/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - i'm the boss": {
+    "unlock gesture - get hyped": {
       "icon": "../item-icons/Others/156/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - who's next": {
+    "unlock gesture - point forward": {
       "icon": "../item-icons/Others/157/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - roar": {
+    "unlock gesture - i'm the boss": {
       "icon": "../item-icons/Others/158/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - shoulder stretch": {
+    "unlock gesture - who's next": {
       "icon": "../item-icons/Others/159/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - back stretch": {
+    "unlock gesture - roar": {
       "icon": "../item-icons/Others/160/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - double-hand stretch": {
+    "unlock gesture - shoulder stretch": {
       "icon": "../item-icons/Others/161/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - single-hand stretch": {
+    "unlock gesture - back stretch": {
       "icon": "../item-icons/Others/162/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - world number one": {
+    "unlock gesture - double-hand stretch": {
       "icon": "../item-icons/Others/163/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - thinking": {
+    "unlock gesture - single-hand stretch": {
       "icon": "../item-icons/Others/164/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - stand here": {
+    "unlock gesture - world number one": {
       "icon": "../item-icons/Others/165/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - butt taunt": {
+    "unlock gesture - thinking": {
       "icon": "../item-icons/Others/166/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - gorilla": {
+    "unlock gesture - stand here": {
       "icon": "../item-icons/Others/167/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - monkey dance": {
+    "unlock gesture - butt taunt": {
       "icon": "../item-icons/Others/168/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - cheeky": {
+    "unlock gesture - gorilla": {
       "icon": "../item-icons/Others/169/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
+    "unlock gesture - monkey dance": {
+      "icon": "../item-icons/Others/170/DaoJu_Item_WenMingGuJi_2.webp",
+      "category": "Others"
+    },
+    "unlock gesture - cheeky": {
+      "icon": "../item-icons/Others/171/DaoJu_Item_WenMingGuJi_2.webp",
+      "category": "Others"
+    },
     "golden eagle blueprint": {
-      "icon": "../item-icons/Others/170/BP_WuQi_Glider-_2_LanTu.webp",
+      "icon": "../item-icons/Others/172/BP_WuQi_Glider-_2_LanTu.webp",
       "category": "Others"
     },
     "sky overlord blueprint": {
-      "icon": "../item-icons/Others/171/BP_WuQi_Glider-_3_LanTu.webp",
+      "icon": "../item-icons/Others/173/BP_WuQi_Glider-_3_LanTu.webp",
       "category": "Others"
     },
     "wings of wind blueprint": {
-      "icon": "../item-icons/Others/172/BP_WuQi_Glider-_4_LanTu.webp",
+      "icon": "../item-icons/Others/174/BP_WuQi_Glider-_4_LanTu.webp",
       "category": "Others"
     },
     "wind commander blueprint": {
-      "icon": "../item-icons/Others/173/BP_WuQi_Glider-_5_LanTu.webp",
+      "icon": "../item-icons/Others/175/BP_WuQi_Glider-_5_LanTu.webp",
       "category": "Others"
     },
     "voyager blueprint": {
-      "icon": "../item-icons/Others/174/BP_WuQi_Glider-_6_LanTu.webp",
+      "icon": "../item-icons/Others/176/BP_WuQi_Glider-_6_LanTu.webp",
       "category": "Others"
     },
     "scarlet flame blueprint": {
-      "icon": "../item-icons/Others/175/DaoJu_Fashion_400001.webp",
+      "icon": "../item-icons/Others/177/DaoJu_Fashion_400001.webp",
       "category": "Others"
     },
     "solar dance blueprint": {
-      "icon": "../item-icons/Others/176/DaoJu_Fashion_400002.webp",
+      "icon": "../item-icons/Others/178/DaoJu_Fashion_400002.webp",
       "category": "Others"
     },
     "violet swirl blueprint": {
-      "icon": "../item-icons/Others/177/DaoJu_Fashion_400003.webp",
+      "icon": "../item-icons/Others/179/DaoJu_Fashion_400003.webp",
       "category": "Others"
     },
     "azure ghost blueprint": {
-      "icon": "../item-icons/Others/178/DaoJu_Fashion_400004.webp",
+      "icon": "../item-icons/Others/180/DaoJu_Fashion_400004.webp",
       "category": "Others"
     },
     "golden holy relic key - volcanic forest": {
-      "icon": "../item-icons/Others/179/BP_DaoJu_Key_SYJ_30SS_4.webp",
+      "icon": "../item-icons/Others/181/BP_DaoJu_Key_SYJ_30SS_4.webp",
       "category": "Others"
     },
     "red dream blueprint": {
-      "icon": "../item-icons/Others/180/DaoJu_Fashion_400005.webp",
+      "icon": "../item-icons/Others/182/DaoJu_Fashion_400005.webp",
       "category": "Others"
     },
     "holiday table blueprint": {
-      "icon": "../item-icons/Others/181/DaoJu_Item_Function_Festival_CanZhuo.webp",
+      "icon": "../item-icons/Others/183/DaoJu_Item_Function_Festival_CanZhuo.webp",
       "category": "Others"
     },
     "decorative food - grains blueprint": {
-      "icon": "../item-icons/Others/182/DaoJu_Item_Function_Festival_Food_Basic.webp",
+      "icon": "../item-icons/Others/184/DaoJu_Item_Function_Festival_Food_Basic.webp",
       "category": "Others"
     },
     "decorative food - beverages blueprint": {
-      "icon": "../item-icons/Others/183/DaoJu_Item_Function_Festival_Food_Drink.webp",
+      "icon": "../item-icons/Others/185/DaoJu_Item_Function_Festival_Food_Drink.webp",
       "category": "Others"
     },
     "decorative food - meat blueprint": {
-      "icon": "../item-icons/Others/184/DaoJu_Item_Function_Festival_Food_Meat.webp",
+      "icon": "../item-icons/Others/186/DaoJu_Item_Function_Festival_Food_Meat.webp",
       "category": "Others"
     },
     "decorative food - fruits & vegetables blueprint": {
-      "icon": "../item-icons/Others/185/DaoJu_Item_Function_Festival_Food_Plant.webp",
+      "icon": "../item-icons/Others/187/DaoJu_Item_Function_Festival_Food_Plant.webp",
       "category": "Others"
     },
     "decorative food - roasted turkey blueprint": {
-      "icon": "../item-icons/Others/186/DaoJu_Item_Function_Festival_Food_Turkey.webp",
+      "icon": "../item-icons/Others/188/DaoJu_Item_Function_Festival_Food_Turkey.webp",
       "category": "Others"
     },
     "turkey meal recipe": {
-      "icon": "../item-icons/Others/187/DaoJu_Item_Function_Turkey.webp",
+      "icon": "../item-icons/Others/189/DaoJu_Item_Function_Turkey.webp",
       "category": "Others"
     },
     "gold-inlaid onyx scarab spear blueprint": {
-      "icon": "../item-icons/Others/188/SK_peifang_ChangQiang_Egypt.webp",
+      "icon": "../item-icons/Others/190/SK_peifang_ChangQiang_Egypt.webp",
       "category": "Others"
     },
     "five-king divine hammer blueprint": {
-      "icon": "../item-icons/Others/189/SK_peifang_Chui_Egypt.webp",
+      "icon": "../item-icons/Others/191/SK_peifang_Chui_Egypt.webp",
       "category": "Others"
     },
     "holiday decorative deer blueprint": {
-      "icon": "../item-icons/Others/190/DaoJu_Item_Function_Festival_GoldenDeer.webp",
+      "icon": "../item-icons/Others/192/DaoJu_Item_Function_Festival_GoldenDeer.webp",
       "category": "Others"
     },
     "holiday table - spring blueprint": {
-      "icon": "../item-icons/Others/191/DaoJu_Item_Festival_CanZhuo_Spring.webp",
+      "icon": "../item-icons/Others/193/DaoJu_Item_Festival_CanZhuo_Spring.webp",
       "category": "Others"
     },
     "spring festival couplets blueprint": {
-      "icon": "../item-icons/Others/192/DaoJu_Item_Festival_GaoShiPai_Festival_Spring.webp",
+      "icon": "../item-icons/Others/194/DaoJu_Item_Festival_GaoShiPai_Festival_Spring.webp",
       "category": "Others"
     },
     "red lantern blueprint": {
-      "icon": "../item-icons/Others/193/DaoJu_Item_Festival_RedLantern.webp",
+      "icon": "../item-icons/Others/195/DaoJu_Item_Festival_RedLantern.webp",
       "category": "Others"
     },
     "dumpling recipe": {
-      "icon": "../item-icons/Others/194/DaoJu_Item_Festival_Food_Spring.webp",
+      "icon": "../item-icons/Others/196/DaoJu_Item_Festival_Food_Spring.webp",
       "category": "Others"
     },
     "holiday string lights blueprint": {
-      "icon": "../item-icons/Others/195/DaoJu_Item_Festival_StringLight.webp",
+      "icon": "../item-icons/Others/197/DaoJu_Item_Festival_StringLight.webp",
       "category": "Others"
     },
     "decorative food - spring blueprint": {
-      "icon": "../item-icons/Others/196/DaoJu_Item_Festival_Food_Spring_2.webp",
+      "icon": "../item-icons/Others/198/DaoJu_Item_Festival_Food_Spring_2.webp",
       "category": "Others"
     },
     "golden lion": {
-      "icon": "../item-icons/Others/197/DaoJu_Item_Lion_Dance_2.webp",
+      "icon": "../item-icons/Others/199/DaoJu_Item_Lion_Dance_2.webp",
       "category": "Others"
     },
     "black lion": {
-      "icon": "../item-icons/Others/198/DaoJu_Item_Lion_Dance_3.webp",
+      "icon": "../item-icons/Others/200/DaoJu_Item_Lion_Dance_3.webp",
       "category": "Others"
     },
     "colored lion": {
-      "icon": "../item-icons/Others/199/DaoJu_Item_Lion_Dance_4.webp",
+      "icon": "../item-icons/Others/201/DaoJu_Item_Lion_Dance_4.webp",
       "category": "Others"
     },
     "unlock gesture - new year's greeting": {
-      "icon": "../item-icons/Others/200/DaoJu_Item_WenMingGuJi_2.webp",
-      "category": "Others"
-    },
-    "unlock gesture - follow me": {
-      "icon": "../item-icons/Others/201/DaoJu_Item_WenMingGuJi_2.webp",
-      "category": "Others"
-    },
-    "unlock gesture - stay back": {
       "icon": "../item-icons/Others/202/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - no": {
+    "unlock gesture - follow me": {
       "icon": "../item-icons/Others/203/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - oh-ho": {
+    "unlock gesture - stay back": {
       "icon": "../item-icons/Others/204/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - save me": {
+    "unlock gesture - no": {
       "icon": "../item-icons/Others/205/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
-    "unlock gesture - amazing": {
+    "unlock gesture - oh-ho": {
       "icon": "../item-icons/Others/206/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
+    "unlock gesture - save me": {
+      "icon": "../item-icons/Others/207/DaoJu_Item_WenMingGuJi_2.webp",
+      "category": "Others"
+    },
+    "unlock gesture - amazing": {
+      "icon": "../item-icons/Others/208/DaoJu_Item_WenMingGuJi_2.webp",
+      "category": "Others"
+    },
     "anubis hound mark": {
-      "icon": "../item-icons/Others/207/BP_DaoJu_Key_JK.webp",
+      "icon": "../item-icons/Others/209/BP_DaoJu_Key_JK.webp",
       "category": "Others"
     },
     "sobek crocodile mark": {
-      "icon": "../item-icons/Others/208/BP_DaoJu_Key_Sobeck.webp",
+      "icon": "../item-icons/Others/210/BP_DaoJu_Key_Sobeck.webp",
       "category": "Others"
     },
     "onyx scarab mark": {
-      "icon": "../item-icons/Others/209/BP_DaoJu_Key_Scarab.webp",
+      "icon": "../item-icons/Others/211/BP_DaoJu_Key_Scarab.webp",
       "category": "Others"
     },
     "sobek crocodile key": {
-      "icon": "../item-icons/Others/210/DaoJu_Item_Mask_DLC_BossKey_1.webp",
+      "icon": "../item-icons/Others/212/DaoJu_Item_Mask_DLC_BossKey_1.webp",
       "category": "Others"
     },
     "anubis hound key": {
-      "icon": "../item-icons/Others/211/DaoJu_Item_Mask_DLC_BossKey_2.webp",
+      "icon": "../item-icons/Others/213/DaoJu_Item_Mask_DLC_BossKey_2.webp",
       "category": "Others"
     },
     "onyx scarab key": {
-      "icon": "../item-icons/Others/212/DaoJu_Item_Mask_DLC_BossKey_3.webp",
+      "icon": "../item-icons/Others/214/DaoJu_Item_Mask_DLC_BossKey_3.webp",
       "category": "Others"
     },
     "unknown s-type key": {
-      "icon": "../item-icons/Others/213/DaoJu_Item_Mask_DLC_BossKey_4.webp",
+      "icon": "../item-icons/Others/215/DaoJu_Item_Mask_DLC_BossKey_4.webp",
       "category": "Others"
     },
     "unknown x-type key": {
-      "icon": "../item-icons/Others/214/DaoJu_Item_Mask_DLC_BossKey_5.webp",
+      "icon": "../item-icons/Others/216/DaoJu_Item_Mask_DLC_BossKey_5.webp",
       "category": "Others"
     },
     "hula skirt - yellow blueprint (m)": {
-      "icon": "../item-icons/Others/215/DaoJu_peifang_nancaoqun_1.webp",
+      "icon": "../item-icons/Others/217/DaoJu_peifang_nancaoqun_1.webp",
       "category": "Others"
     },
     "hula skirt - green blueprint (f)": {
-      "icon": "../item-icons/Others/216/DaoJu_nvpeifang_caoqun_1.webp",
+      "icon": "../item-icons/Others/218/DaoJu_nvpeifang_caoqun_1.webp",
       "category": "Others"
     },
     "copper coin": {
-      "icon": "../item-icons/Others/217/DaoJu_Item_Money_1.webp",
+      "icon": "../item-icons/Others/219/DaoJu_Item_Money_1.webp",
       "category": "Others"
     },
     "gold coin": {
-      "icon": "../item-icons/Others/218/DaoJu_Item_Money_2.webp",
+      "icon": "../item-icons/Others/220/DaoJu_Item_Money_2.webp",
       "category": "Others"
     },
     "hula skirt - blue blueprint (m)": {
-      "icon": "../item-icons/Others/219/DaoJu_peifang_nancaoqun_2.webp",
+      "icon": "../item-icons/Others/221/DaoJu_peifang_nancaoqun_2.webp",
       "category": "Others"
     },
     "hula skirt - red blueprint (m)": {
-      "icon": "../item-icons/Others/220/DaoJu_peifang_nancaoqun_3.webp",
+      "icon": "../item-icons/Others/222/DaoJu_peifang_nancaoqun_3.webp",
       "category": "Others"
     },
     "hula skirt - yellow blueprint (f)": {
-      "icon": "../item-icons/Others/221/DaoJu_peifang_nvcaoqun_2.webp",
+      "icon": "../item-icons/Others/223/DaoJu_peifang_nvcaoqun_2.webp",
       "category": "Others"
     },
     "hula skirt - purple blueprint (f)": {
-      "icon": "../item-icons/Others/222/DaoJu_peifang_nvcaoqun_3.webp",
+      "icon": "../item-icons/Others/224/DaoJu_peifang_nvcaoqun_3.webp",
       "category": "Others"
     },
     "unlock gesture - hula dance 1": {
-      "icon": "../item-icons/Others/223/DaoJu_Item_WenMingGuJi_2.webp",
-      "category": "Others"
-    },
-    "unlock gesture - hula dance 2": {
-      "icon": "../item-icons/Others/224/DaoJu_Item_WenMingGuJi_2.webp",
-      "category": "Others"
-    },
-    "unlock gesture - hula dance 3": {
       "icon": "../item-icons/Others/225/DaoJu_Item_WenMingGuJi_2.webp",
       "category": "Others"
     },
+    "unlock gesture - hula dance 2": {
+      "icon": "../item-icons/Others/226/DaoJu_Item_WenMingGuJi_2.webp",
+      "category": "Others"
+    },
+    "unlock gesture - hula dance 3": {
+      "icon": "../item-icons/Others/227/DaoJu_Item_WenMingGuJi_2.webp",
+      "category": "Others"
+    },
     "mysterious bronze man crafting blueprint": {
-      "icon": "../item-icons/Others/226/DaoJu_Festival_Sanxingdui_tuzhi_1.webp",
+      "icon": "../item-icons/Others/228/DaoJu_Festival_Sanxingdui_tuzhi_1.webp",
       "category": "Others"
     },
     "sacred bronze tree crafting blueprint": {
-      "icon": "../item-icons/Others/227/DaoJu_Festival_Sanxingdui_tuzhi_2.webp",
+      "icon": "../item-icons/Others/229/DaoJu_Festival_Sanxingdui_tuzhi_2.webp",
       "category": "Others"
     },
     "rising moon blueprint": {
-      "icon": "../item-icons/Others/228/DaoJu_peifang_wenming_1.webp",
+      "icon": "../item-icons/Others/230/DaoJu_peifang_wenming_1.webp",
       "category": "Others"
     },
     "diving loong blueprint": {
-      "icon": "../item-icons/Others/229/DaoJu_peifang_wenming_2.webp",
+      "icon": "../item-icons/Others/231/DaoJu_peifang_wenming_2.webp",
       "category": "Others"
     },
     "green-robed guardian blueprint": {
-      "icon": "../item-icons/Others/230/DaoJu_peifang_wenming_3.webp",
+      "icon": "../item-icons/Others/232/DaoJu_peifang_wenming_3.webp",
       "category": "Others"
     },
     "wading teal blueprint": {
-      "icon": "../item-icons/Others/231/DaoJu_peifang_wenming_4.webp",
+      "icon": "../item-icons/Others/233/DaoJu_peifang_wenming_4.webp",
       "category": "Others"
     },
     "saber-toothed predator of doom control mark": {
-      "icon": "../item-icons/Others/232/DaoJu_Item_ShenMiYinJi_2.webp",
-      "category": "Others"
-    },
-    "fogfrog of doom control mark": {
-      "icon": "../item-icons/Others/233/DaoJu_Item_ShenMiYinJi_2.webp",
-      "category": "Others"
-    },
-    "vajra ape of doom control mark": {
       "icon": "../item-icons/Others/234/DaoJu_Item_ShenMiYinJi_2.webp",
       "category": "Others"
     },
-    "tempest griffin of doom control mark": {
+    "fogfrog of doom control mark": {
       "icon": "../item-icons/Others/235/DaoJu_Item_ShenMiYinJi_2.webp",
       "category": "Others"
     },
-    "mammoth of doom control mark": {
+    "vajra ape of doom control mark": {
       "icon": "../item-icons/Others/236/DaoJu_Item_ShenMiYinJi_2.webp",
       "category": "Others"
     },
+    "tempest griffin of doom control mark": {
+      "icon": "../item-icons/Others/237/DaoJu_Item_ShenMiYinJi_2.webp",
+      "category": "Others"
+    },
+    "mammoth of doom control mark": {
+      "icon": "../item-icons/Others/238/DaoJu_Item_ShenMiYinJi_2.webp",
+      "category": "Others"
+    },
     "mysterious new chieftain": {
-      "icon": "../item-icons/Others/237/DaoJu_Item_Mask_Hat1005.webp",
+      "icon": "../item-icons/Others/239/DaoJu_Item_Mask_Hat1005.webp",
       "category": "Others"
     },
     "horizon blueprint": {
-      "icon": "../item-icons/Others/238/BP_WuQi_Glider-_7_LanTu.webp",
+      "icon": "../item-icons/Others/240/BP_WuQi_Glider-_7_LanTu.webp",
       "category": "Others"
     },
     "chieftain’s glory": {
-      "icon": "../item-icons/Others/239/DaoJu_Item_Mask_Hat1006.webp",
+      "icon": "../item-icons/Others/241/DaoJu_Item_Mask_Hat1006.webp",
       "category": "Others"
     },
     "flaming wings blueprint": {
-      "icon": "../item-icons/Others/240/DaoJu_Fashion_perifang_300007.webp",
+      "icon": "../item-icons/Others/242/DaoJu_Fashion_perifang_300007.webp",
       "category": "Others"
     },
     "data storage ring (empty)": {
-      "icon": "../item-icons/Others/241/DaoJu_USB_Empty.webp",
+      "icon": "../item-icons/Others/243/DaoJu_USB_Empty.webp",
       "category": "Others"
     },
     "donkey feed": {
-      "icon": "../item-icons/Others/242/DaoJu_Item_SiLiao_YeLv.webp",
+      "icon": "../item-icons/Others/244/DaoJu_Item_SiLiao_YeLv.webp",
       "category": "Others"
     },
     "refined donkey feed": {
-      "icon": "../item-icons/Others/243/DaoJu_Item_SiLiao_YeLv_2.webp",
+      "icon": "../item-icons/Others/245/DaoJu_Item_SiLiao_YeLv_2.webp",
       "category": "Others"
     },
     "camel feed": {
-      "icon": "../item-icons/Others/244/DaoJu_Item_SiLiao_LuoTuo.webp",
+      "icon": "../item-icons/Others/246/DaoJu_Item_SiLiao_LuoTuo.webp",
       "category": "Others"
     },
     "refined camel feed": {
-      "icon": "../item-icons/Others/245/DaoJu_Item_SiLiao_LuoTuo_2.webp",
+      "icon": "../item-icons/Others/247/DaoJu_Item_SiLiao_LuoTuo_2.webp",
       "category": "Others"
     },
     "rhino feed": {
-      "icon": "../item-icons/Others/246/DaoJu_Item_SiLiao_XiNiu.webp",
+      "icon": "../item-icons/Others/248/DaoJu_Item_SiLiao_XiNiu.webp",
       "category": "Others"
     },
     "refined rhino feed": {
-      "icon": "../item-icons/Others/247/DaoJu_Item_SiLiao_XiNiu_2.webp",
+      "icon": "../item-icons/Others/249/DaoJu_Item_SiLiao_XiNiu_2.webp",
       "category": "Others"
     },
     "warrior tarketi challenge talisman": {
-      "icon": "../item-icons/Others/248/DaoJu_Item_Arena0_1.webp",
-      "category": "Others"
-    },
-    "samurai kartmark challenge talisman": {
-      "icon": "../item-icons/Others/249/DaoJu_Item_Arena0_1.webp",
-      "category": "Others"
-    },
-    "green heart - mikael challenge talisman": {
       "icon": "../item-icons/Others/250/DaoJu_Item_Arena0_1.webp",
       "category": "Others"
     },
-    "warrior irihri challenge talisman": {
+    "samurai kartmark challenge talisman": {
       "icon": "../item-icons/Others/251/DaoJu_Item_Arena0_1.webp",
       "category": "Others"
     },
-    "champion ahuitzotl challenge talisman": {
+    "green heart - mikael challenge talisman": {
       "icon": "../item-icons/Others/252/DaoJu_Item_Arena0_1.webp",
       "category": "Others"
     },
-    "morning rain - quinna challenge talisman": {
+    "warrior irihri challenge talisman": {
       "icon": "../item-icons/Others/253/DaoJu_Item_Arena0_1.webp",
       "category": "Others"
     },
-    "warrior tupac challenge talisman": {
+    "champion ahuitzotl challenge talisman": {
       "icon": "../item-icons/Others/254/DaoJu_Item_Arena0_1.webp",
       "category": "Others"
     },
-    "champion otley challenge talisman": {
+    "morning rain - quinna challenge talisman": {
       "icon": "../item-icons/Others/255/DaoJu_Item_Arena0_1.webp",
       "category": "Others"
     },
-    "son of eagle - ahayakatel challenge talisman": {
+    "warrior tupac challenge talisman": {
       "icon": "../item-icons/Others/256/DaoJu_Item_Arena0_1.webp",
       "category": "Others"
     },
-    "warrior atrakamani challenge talisman": {
+    "champion otley challenge talisman": {
       "icon": "../item-icons/Others/257/DaoJu_Item_Arena0_1.webp",
       "category": "Others"
     },
-    "champion atrakoya challenge talisman": {
+    "son of eagle - ahayakatel challenge talisman": {
       "icon": "../item-icons/Others/258/DaoJu_Item_Arena0_1.webp",
       "category": "Others"
     },
-    "silent moonlight - atrelton challenge talisman": {
+    "warrior atrakamani challenge talisman": {
       "icon": "../item-icons/Others/259/DaoJu_Item_Arena0_1.webp",
       "category": "Others"
     },
-    "warrior irshikamina challenge talisman": {
+    "champion atrakoya challenge talisman": {
       "icon": "../item-icons/Others/260/DaoJu_Item_Arena0_1.webp",
       "category": "Others"
     },
-    "champion navatel challenge talisman": {
+    "silent moonlight - atrelton challenge talisman": {
       "icon": "../item-icons/Others/261/DaoJu_Item_Arena0_1.webp",
       "category": "Others"
     },
-    "earth core - tolimotz challenge talisman": {
+    "warrior irshikamina challenge talisman": {
       "icon": "../item-icons/Others/262/DaoJu_Item_Arena0_1.webp",
       "category": "Others"
     },
-    "warrior jedum challenge talisman": {
+    "champion navatel challenge talisman": {
       "icon": "../item-icons/Others/263/DaoJu_Item_Arena0_1.webp",
       "category": "Others"
     },
+    "earth core - tolimotz challenge talisman": {
+      "icon": "../item-icons/Others/264/DaoJu_Item_Arena0_1.webp",
+      "category": "Others"
+    },
+    "warrior jedum challenge talisman": {
+      "icon": "../item-icons/Others/265/DaoJu_Item_Arena0_1.webp",
+      "category": "Others"
+    },
     "nobody challenge talisman": {
-      "icon": "../item-icons/Others/266/DaoJu_Item_Arena0_1.webp",
+      "icon": "../item-icons/Others/268/DaoJu_Item_Arena0_1.webp",
       "category": "Others"
     },
     "the nameless challenge talisman": {
-      "icon": "../item-icons/Others/267/DaoJu_Item_Arena0_1.webp",
+      "icon": "../item-icons/Others/269/DaoJu_Item_Arena0_1.webp",
       "category": "Others"
     },
     "female vagabond's stone tablet 001": {
-      "icon": "../item-icons/Others/268/DaoJu_Item_ShuJuKuMeiJie_2.webp",
-      "category": "Others"
-    },
-    "female vagabond's stone tablet 002": {
-      "icon": "../item-icons/Others/269/DaoJu_Item_ShuJuKuMeiJie_2.webp",
-      "category": "Others"
-    },
-    "female vagabond's stone tablet 003": {
       "icon": "../item-icons/Others/270/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
-    "female vagabond's stone tablet 004": {
+    "female vagabond's stone tablet 002": {
       "icon": "../item-icons/Others/271/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
-    "female vagabond's stone tablet 005": {
+    "female vagabond's stone tablet 003": {
       "icon": "../item-icons/Others/272/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
-    "female vagabond's stone tablet 006": {
+    "female vagabond's stone tablet 004": {
       "icon": "../item-icons/Others/273/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
-    "female vagabond's stone tablet 007": {
+    "female vagabond's stone tablet 005": {
       "icon": "../item-icons/Others/274/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
-    "female vagabond's stone tablet 008": {
+    "female vagabond's stone tablet 006": {
       "icon": "../item-icons/Others/275/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
-    "female vagabond's stone tablet 009": {
+    "female vagabond's stone tablet 007": {
       "icon": "../item-icons/Others/276/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
-    "female vagabond's stone tablet 010": {
+    "female vagabond's stone tablet 008": {
       "icon": "../item-icons/Others/277/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
-    "female vagabond's stone tablet 011": {
+    "female vagabond's stone tablet 009": {
       "icon": "../item-icons/Others/278/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
-    "female vagabond's stone tablet 012": {
+    "female vagabond's stone tablet 010": {
       "icon": "../item-icons/Others/279/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
-    "female vagabond's stone tablet 013": {
+    "female vagabond's stone tablet 011": {
       "icon": "../item-icons/Others/280/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
-    "female vagabond's stone tablet 014": {
+    "female vagabond's stone tablet 012": {
       "icon": "../item-icons/Others/281/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
-    "female vagabond's stone tablet 015": {
+    "female vagabond's stone tablet 013": {
       "icon": "../item-icons/Others/282/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
-    "female vagabond's stone tablet 016": {
+    "female vagabond's stone tablet 014": {
       "icon": "../item-icons/Others/283/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
-    "female vagabond's stone tablet 017": {
+    "female vagabond's stone tablet 015": {
       "icon": "../item-icons/Others/284/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
-    "female vagabond's stone tablet 018": {
+    "female vagabond's stone tablet 016": {
       "icon": "../item-icons/Others/285/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
-    "female vagabond's stone tablet 019": {
+    "female vagabond's stone tablet 017": {
       "icon": "../item-icons/Others/286/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
-    "female vagabond's stone tablet 020": {
+    "female vagabond's stone tablet 018": {
       "icon": "../item-icons/Others/287/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
-    "female vagabond's stone tablet 021": {
+    "female vagabond's stone tablet 019": {
       "icon": "../item-icons/Others/288/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
-    "female vagabond's stone tablet 022": {
+    "female vagabond's stone tablet 020": {
       "icon": "../item-icons/Others/289/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
-    "female vagabond's stone tablet 023": {
+    "female vagabond's stone tablet 021": {
       "icon": "../item-icons/Others/290/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
-    "female vagabond's stone tablet 024": {
+    "female vagabond's stone tablet 022": {
       "icon": "../item-icons/Others/291/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
-    "female vagabond's stone tablet 025": {
+    "female vagabond's stone tablet 023": {
       "icon": "../item-icons/Others/292/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
-    "female vagabond's stone tablet 026": {
+    "female vagabond's stone tablet 024": {
       "icon": "../item-icons/Others/293/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
-    "prince's stone tablet 001": {
+    "female vagabond's stone tablet 025": {
       "icon": "../item-icons/Others/294/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
-    "prince's stone tablet 002": {
+    "female vagabond's stone tablet 026": {
       "icon": "../item-icons/Others/295/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
-    "prince's stone tablet 003": {
+    "prince's stone tablet 001": {
       "icon": "../item-icons/Others/296/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
-    "prince's stone tablet 004": {
+    "prince's stone tablet 002": {
       "icon": "../item-icons/Others/297/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
-    "prince's stone tablet 005": {
+    "prince's stone tablet 003": {
       "icon": "../item-icons/Others/298/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
+    "prince's stone tablet 004": {
+      "icon": "../item-icons/Others/299/DaoJu_Item_ShuJuKuMeiJie_2.webp",
+      "category": "Others"
+    },
+    "prince's stone tablet 005": {
+      "icon": "../item-icons/Others/300/DaoJu_Item_ShuJuKuMeiJie_2.webp",
+      "category": "Others"
+    },
     "rebel's notes 001": {
-      "icon": "../item-icons/Others/299/DaoJu_Item_ShuJuKuMeiJie_1.webp",
-      "category": "Others"
-    },
-    "rebel's notes 002": {
-      "icon": "../item-icons/Others/300/DaoJu_Item_ShuJuKuMeiJie_1.webp",
-      "category": "Others"
-    },
-    "rebel's notes 003": {
       "icon": "../item-icons/Others/301/DaoJu_Item_ShuJuKuMeiJie_1.webp",
       "category": "Others"
     },
-    "rebel's notes 004": {
+    "rebel's notes 002": {
       "icon": "../item-icons/Others/302/DaoJu_Item_ShuJuKuMeiJie_1.webp",
       "category": "Others"
     },
-    "rebel's notes 005": {
+    "rebel's notes 003": {
       "icon": "../item-icons/Others/303/DaoJu_Item_ShuJuKuMeiJie_1.webp",
       "category": "Others"
     },
+    "rebel's notes 004": {
+      "icon": "../item-icons/Others/304/DaoJu_Item_ShuJuKuMeiJie_1.webp",
+      "category": "Others"
+    },
+    "rebel's notes 005": {
+      "icon": "../item-icons/Others/305/DaoJu_Item_ShuJuKuMeiJie_1.webp",
+      "category": "Others"
+    },
     "hur-ur's stone tablet 001": {
-      "icon": "../item-icons/Others/304/DaoJu_Item_ShuJuKuMeiJie_2.webp",
-      "category": "Others"
-    },
-    "hur-ur's stone tablet 002": {
-      "icon": "../item-icons/Others/305/DaoJu_Item_ShuJuKuMeiJie_2.webp",
-      "category": "Others"
-    },
-    "hur-ur's stone tablet 003": {
       "icon": "../item-icons/Others/306/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
-    "hur-ur's stone tablet 004": {
+    "hur-ur's stone tablet 002": {
       "icon": "../item-icons/Others/307/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
+    "hur-ur's stone tablet 003": {
+      "icon": "../item-icons/Others/308/DaoJu_Item_ShuJuKuMeiJie_2.webp",
+      "category": "Others"
+    },
+    "hur-ur's stone tablet 004": {
+      "icon": "../item-icons/Others/309/DaoJu_Item_ShuJuKuMeiJie_2.webp",
+      "category": "Others"
+    },
     "stone-carved transcript 001": {
-      "icon": "../item-icons/Others/308/DaoJu_Item_ShuJuKuMeiJie_1.webp",
-      "category": "Others"
-    },
-    "stone-carved transcript 002": {
-      "icon": "../item-icons/Others/309/DaoJu_Item_ShuJuKuMeiJie_1.webp",
-      "category": "Others"
-    },
-    "mythic transcript": {
       "icon": "../item-icons/Others/310/DaoJu_Item_ShuJuKuMeiJie_1.webp",
       "category": "Others"
     },
-    "transcript of nakso's epitaph": {
+    "stone-carved transcript 002": {
       "icon": "../item-icons/Others/311/DaoJu_Item_ShuJuKuMeiJie_1.webp",
       "category": "Others"
     },
-    "transcript of anpu's epitaph": {
+    "mythic transcript": {
       "icon": "../item-icons/Others/312/DaoJu_Item_ShuJuKuMeiJie_1.webp",
       "category": "Others"
     },
-    "transcript of amura's epitaph": {
+    "transcript of nakso's epitaph": {
       "icon": "../item-icons/Others/313/DaoJu_Item_ShuJuKuMeiJie_1.webp",
       "category": "Others"
     },
+    "transcript of anpu's epitaph": {
+      "icon": "../item-icons/Others/314/DaoJu_Item_ShuJuKuMeiJie_1.webp",
+      "category": "Others"
+    },
+    "transcript of amura's epitaph": {
+      "icon": "../item-icons/Others/315/DaoJu_Item_ShuJuKuMeiJie_1.webp",
+      "category": "Others"
+    },
     "record of unknown civilization entity 001": {
-      "icon": "../item-icons/Others/314/DaoJu_Item_ShuJuKuMeiJie_3.webp",
-      "category": "Others"
-    },
-    "record of unknown civilization entity 002": {
-      "icon": "../item-icons/Others/315/DaoJu_Item_ShuJuKuMeiJie_3.webp",
-      "category": "Others"
-    },
-    "experimental progress 001": {
       "icon": "../item-icons/Others/316/DaoJu_Item_ShuJuKuMeiJie_3.webp",
       "category": "Others"
     },
-    "experimental progress 002": {
+    "record of unknown civilization entity 002": {
       "icon": "../item-icons/Others/317/DaoJu_Item_ShuJuKuMeiJie_3.webp",
       "category": "Others"
     },
-    "experimental progress 003": {
+    "experimental progress 001": {
       "icon": "../item-icons/Others/318/DaoJu_Item_ShuJuKuMeiJie_3.webp",
       "category": "Others"
     },
-    "experimental progress 004": {
+    "experimental progress 002": {
       "icon": "../item-icons/Others/319/DaoJu_Item_ShuJuKuMeiJie_3.webp",
       "category": "Others"
     },
+    "experimental progress 003": {
+      "icon": "../item-icons/Others/320/DaoJu_Item_ShuJuKuMeiJie_3.webp",
+      "category": "Others"
+    },
+    "experimental progress 004": {
+      "icon": "../item-icons/Others/321/DaoJu_Item_ShuJuKuMeiJie_3.webp",
+      "category": "Others"
+    },
     "small anti-gravity engine core - agility": {
-      "icon": "../item-icons/Others/321/DaoJu_Item_fanzhonglihexin1_4.webp",
+      "icon": "../item-icons/Others/323/DaoJu_Item_fanzhonglihexin1_4.webp",
       "category": "Others"
     },
     "warrior senef challenge talisman": {
-      "icon": "../item-icons/Others/322/DaoJu_Item_Arena0_1.webp",
-      "category": "Others"
-    },
-    "champion kawabu challenge talisman": {
-      "icon": "../item-icons/Others/323/DaoJu_Item_Arena0_1.webp",
-      "category": "Others"
-    },
-    "serpentshade lord - meretseger challenge talisman": {
       "icon": "../item-icons/Others/324/DaoJu_Item_Arena0_1.webp",
       "category": "Others"
     },
-    "warrior tabekhet challenge talisman": {
+    "champion kawabu challenge talisman": {
       "icon": "../item-icons/Others/325/DaoJu_Item_Arena0_1.webp",
       "category": "Others"
     },
-    "champion semv challenge talisman": {
+    "serpentshade lord - meretseger challenge talisman": {
       "icon": "../item-icons/Others/326/DaoJu_Item_Arena0_1.webp",
       "category": "Others"
     },
-    "sandstorm jaw - sekken challenge talisman": {
+    "warrior tabekhet challenge talisman": {
       "icon": "../item-icons/Others/327/DaoJu_Item_Arena0_1.webp",
       "category": "Others"
     },
-    "warrior bakeny challenge talisman": {
+    "champion semy challenge talisman": {
       "icon": "../item-icons/Others/328/DaoJu_Item_Arena0_1.webp",
       "category": "Others"
     },
-    "champion pahru challenge talisman": {
+    "sandstorm jaw - sekken challenge talisman": {
       "icon": "../item-icons/Others/329/DaoJu_Item_Arena0_1.webp",
       "category": "Others"
     },
-    "sky-rending claw - mentu challenge talisman": {
+    "warrior bakeny challenge talisman": {
       "icon": "../item-icons/Others/330/DaoJu_Item_Arena0_1.webp",
       "category": "Others"
     },
-    "warrior renifit challenge talisman": {
+    "champion pahru challenge talisman": {
       "icon": "../item-icons/Others/331/DaoJu_Item_Arena0_1.webp",
       "category": "Others"
     },
-    "champion ireti challenge talisman": {
+    "sky-rending claw - mentu challenge talisman": {
       "icon": "../item-icons/Others/332/DaoJu_Item_Arena0_1.webp",
       "category": "Others"
     },
-    "furnace core - utherka challenge talisman": {
+    "warrior renifit challenge talisman": {
       "icon": "../item-icons/Others/333/DaoJu_Item_Arena0_1.webp",
       "category": "Others"
     },
+    "champion ireti challenge talisman": {
+      "icon": "../item-icons/Others/334/DaoJu_Item_Arena0_1.webp",
+      "category": "Others"
+    },
+    "furnace core - utherka challenge talisman": {
+      "icon": "../item-icons/Others/335/DaoJu_Item_Arena0_1.webp",
+      "category": "Others"
+    },
     "sobek crocodile of doom control mark": {
-      "icon": "../item-icons/Others/334/DaoJu_Item_ShenMiYinJi_2.webp",
-      "category": "Others"
-    },
-    "anubis hound of doom control mark": {
-      "icon": "../item-icons/Others/335/DaoJu_Item_ShenMiYinJi_2.webp",
-      "category": "Others"
-    },
-    "onyx scarab of doom control mark": {
       "icon": "../item-icons/Others/336/DaoJu_Item_ShenMiYinJi_2.webp",
       "category": "Others"
     },
+    "anubis hound of doom control mark": {
+      "icon": "../item-icons/Others/337/DaoJu_Item_ShenMiYinJi_2.webp",
+      "category": "Others"
+    },
+    "onyx scarab of doom control mark": {
+      "icon": "../item-icons/Others/338/DaoJu_Item_ShenMiYinJi_2.webp",
+      "category": "Others"
+    },
     "golden holy relic key (barren sandland pyramid)": {
-      "icon": "../item-icons/Others/337/BP_DaoJu_Key_SYJ_30SS.webp",
+      "icon": "../item-icons/Others/339/BP_DaoJu_Key_SYJ_30SS.webp",
       "category": "Others"
     },
     "golden holy relic key (sunken city pyramid)": {
-      "icon": "../item-icons/Others/338/BP_DaoJu_Key_SYJ_30SS_3.webp",
+      "icon": "../item-icons/Others/340/BP_DaoJu_Key_SYJ_30SS_3.webp",
       "category": "Others"
     },
     "golden holy relic key (rock lake pyramid)": {
-      "icon": "../item-icons/Others/339/BP_DaoJu_Key_SYJ_30SS_4.webp",
+      "icon": "../item-icons/Others/341/BP_DaoJu_Key_SYJ_30SS_4.webp",
       "category": "Others"
     },
-    "golden holy relic key (star plain pyramid)": {
-      "icon": "../item-icons/Others/340/BP_DaoJu_Key_SYJ_30SS_6.webp",
+    "golden holy relic key (floating island holy ruins)": {
+      "icon": "../item-icons/Others/342/BP_DaoJu_Key_SYJ_30SS_6.webp",
       "category": "Others"
     },
     "ancient holy relic key (wind-eroded dunes ruins dungeon)": {
-      "icon": "../item-icons/Others/341/BP_DaoJu_Key_YJ_25S.webp",
-      "category": "Others"
-    },
-    "ancient holy relic key (scorching desert ruins dungeon)": {
-      "icon": "../item-icons/Others/342/BP_DaoJu_Key_YJ_25S.webp",
-      "category": "Others"
-    },
-    "ancient holy relic key (blackstone cliff ruins dungeon)": {
       "icon": "../item-icons/Others/343/BP_DaoJu_Key_YJ_25S.webp",
       "category": "Others"
     },
+    "ancient holy relic key (scorching desert ruins dungeon)": {
+      "icon": "../item-icons/Others/344/BP_DaoJu_Key_YJ_25S.webp",
+      "category": "Others"
+    },
+    "ancient holy relic key (blackstone cliff ruins dungeon)": {
+      "icon": "../item-icons/Others/345/BP_DaoJu_Key_YJ_25S.webp",
+      "category": "Others"
+    },
     "medium anti-gravity engine core - agility": {
-      "icon": "../item-icons/Others/344/DaoJu_Item_fanzhonglihexin2_4.webp",
+      "icon": "../item-icons/Others/346/DaoJu_Item_fanzhonglihexin2_4.webp",
       "category": "Others"
     },
     "large anti-gravity engine core - agility": {
-      "icon": "../item-icons/Others/345/DaoJu_Item_fanzhonglihexin3_4.webp",
+      "icon": "../item-icons/Others/347/DaoJu_Item_fanzhonglihexin3_4.webp",
       "category": "Others"
     },
     "savagehorn basic outfit blueprint": {
-      "icon": "../item-icons/Others/346/BP_EG_TribeE_ZD_peifang_Lv_1.webp",
+      "icon": "../item-icons/Others/348/BP_EG_TribeE_ZD_peifang_Lv_1.webp",
       "category": "Others"
     },
     "savagehorn medium outfit blueprint": {
-      "icon": "../item-icons/Others/347/BP_EG_TribeE_ZD_peifang_Lv_2.webp",
+      "icon": "../item-icons/Others/349/BP_EG_TribeE_ZD_peifang_Lv_2.webp",
       "category": "Others"
     },
     "savagehorn advanced outfit blueprint": {
-      "icon": "../item-icons/Others/348/BP_EG_TribeE_ZD_peifang_Lv_3.webp",
+      "icon": "../item-icons/Others/350/BP_EG_TribeE_ZD_peifang_Lv_3.webp",
       "category": "Others"
     },
     "savagehorn special outfit blueprint": {
-      "icon": "../item-icons/Others/349/BP_EG_TribeE_ZD_peifang_Lv_4.webp",
+      "icon": "../item-icons/Others/351/BP_EG_TribeE_ZD_peifang_Lv_4.webp",
       "category": "Others"
     },
     "savagehorn everyday outfit blueprint": {
-      "icon": "../item-icons/Others/350/BP_EG_TribeE_SH_peifang_Lv_1.webp",
+      "icon": "../item-icons/Others/352/BP_EG_TribeE_SH_peifang_Lv_1.webp",
       "category": "Others"
     },
     "wildwolf basic outfit blueprint": {
-      "icon": "../item-icons/Others/351/BP_EG_TribeF_ZD_peifang_Lv_1.webp",
+      "icon": "../item-icons/Others/353/BP_EG_TribeF_ZD_peifang_Lv_1.webp",
       "category": "Others"
     },
     "wildwolf medium outfit blueprint": {
-      "icon": "../item-icons/Others/352/BP_EG_TribeF_ZD_peifang_Lv_2.webp",
+      "icon": "../item-icons/Others/354/BP_EG_TribeF_ZD_peifang_Lv_2.webp",
       "category": "Others"
     },
     "wildwolf advanced outfit blueprint": {
-      "icon": "../item-icons/Others/353/BP_EG_TribeF_ZD_peifang_Lv_3.webp",
+      "icon": "../item-icons/Others/355/BP_EG_TribeF_ZD_peifang_Lv_3.webp",
       "category": "Others"
     },
     "wildwolf everyday outfit blueprint": {
-      "icon": "../item-icons/Others/354/BP_EG_TribeF_SH_peifang_Lv_1.webp",
+      "icon": "../item-icons/Others/356/BP_EG_TribeF_SH_peifang_Lv_1.webp",
       "category": "Others"
     },
     "wildwolf special outfit blueprint": {
-      "icon": "../item-icons/Others/355/BP_EG_TribeF_ZD_peifang_Lv_4.webp",
+      "icon": "../item-icons/Others/357/BP_EG_TribeF_ZD_peifang_Lv_4.webp",
       "category": "Others"
     },
     "sand bandit basic outfit blueprint": {
-      "icon": "../item-icons/Others/356/BP_EG_Bandits_ZD_peifang_Lv_1.webp",
+      "icon": "../item-icons/Others/358/BP_EG_Bandits_ZD_peifang_Lv_1.webp",
       "category": "Others"
     },
     "sand bandit medium outfit blueprint": {
-      "icon": "../item-icons/Others/357/BP_EG_Bandits_ZD_peifang_Lv_2.webp",
+      "icon": "../item-icons/Others/359/BP_EG_Bandits_ZD_peifang_Lv_2.webp",
       "category": "Others"
     },
     "sand bandit advanced outfit blueprint": {
-      "icon": "../item-icons/Others/358/BP_EG_Bandits_ZD_peifang_Lv_3.webp",
+      "icon": "../item-icons/Others/360/BP_EG_Bandits_ZD_peifang_Lv_3.webp",
       "category": "Others"
     },
     "sand bandit special outfit blueprint": {
-      "icon": "../item-icons/Others/359/BP_EG_Bandits_ZD_peifang_Lv_4.webp",
+      "icon": "../item-icons/Others/361/BP_EG_Bandits_ZD_peifang_Lv_4.webp",
       "category": "Others"
     },
     "master priest costume blueprint": {
-      "icon": "../item-icons/Others/360/DaoJu_peifang_nvjisiyifu.webp",
+      "icon": "../item-icons/Others/362/DaoJu_peifang_nvjisiyifu.webp",
       "category": "Others"
     },
     "sand bandit's basic cloth": {
-      "icon": "../item-icons/Others/361/DaoJu_Item_TuZhi_ZhiHui_SH_1.webp",
-      "category": "Others"
-    },
-    "sand bandit's medium cloth": {
-      "icon": "../item-icons/Others/362/DaoJu_Item_TuZhi_ZhiHui_SH_1.webp",
-      "category": "Others"
-    },
-    "sand bandit's advanced cloth": {
       "icon": "../item-icons/Others/363/DaoJu_Item_TuZhi_ZhiHui_SH_1.webp",
       "category": "Others"
     },
-    "sand bandit special cloth": {
+    "sand bandit's medium cloth": {
       "icon": "../item-icons/Others/364/DaoJu_Item_TuZhi_ZhiHui_SH_1.webp",
       "category": "Others"
     },
-    "wildwolf tribe's basic cloth": {
+    "sand bandit's advanced cloth": {
       "icon": "../item-icons/Others/365/DaoJu_Item_TuZhi_ZhiHui_SH_1.webp",
       "category": "Others"
     },
-    "wildwolf tribe's medium cloth": {
+    "sand bandit special cloth": {
       "icon": "../item-icons/Others/366/DaoJu_Item_TuZhi_ZhiHui_SH_1.webp",
       "category": "Others"
     },
-    "wildwolf tribe's advanced cloth": {
+    "wildwolf tribe's basic cloth": {
       "icon": "../item-icons/Others/367/DaoJu_Item_TuZhi_ZhiHui_SH_1.webp",
       "category": "Others"
     },
-    "wildwolf tribe's special cloth": {
+    "wildwolf tribe's medium cloth": {
       "icon": "../item-icons/Others/368/DaoJu_Item_TuZhi_ZhiHui_SH_1.webp",
       "category": "Others"
     },
-    "savagehorn tribe's basic cloth": {
+    "wildwolf tribe's advanced cloth": {
       "icon": "../item-icons/Others/369/DaoJu_Item_TuZhi_ZhiHui_SH_1.webp",
       "category": "Others"
     },
-    "savagehorn tribe's medium cloth": {
+    "wildwolf tribe's special cloth": {
       "icon": "../item-icons/Others/370/DaoJu_Item_TuZhi_ZhiHui_SH_1.webp",
       "category": "Others"
     },
-    "savagehorn tribe's advanced cloth": {
+    "savagehorn tribe's basic cloth": {
       "icon": "../item-icons/Others/371/DaoJu_Item_TuZhi_ZhiHui_SH_1.webp",
       "category": "Others"
     },
-    "savagehorn tribe's special cloth": {
+    "savagehorn tribe's medium cloth": {
       "icon": "../item-icons/Others/372/DaoJu_Item_TuZhi_ZhiHui_SH_1.webp",
       "category": "Others"
     },
+    "savagehorn tribe's advanced cloth": {
+      "icon": "../item-icons/Others/373/DaoJu_Item_TuZhi_ZhiHui_SH_1.webp",
+      "category": "Others"
+    },
+    "savagehorn tribe's special cloth": {
+      "icon": "../item-icons/Others/374/DaoJu_Item_TuZhi_ZhiHui_SH_1.webp",
+      "category": "Others"
+    },
     "sand bandit paint i": {
-      "icon": "../item-icons/Others/373/DaoJu_Item_Paint_Bandits_1.webp",
+      "icon": "../item-icons/Others/375/DaoJu_Item_Paint_Bandits_1.webp",
       "category": "Others"
     },
     "sand bandit paint ii": {
-      "icon": "../item-icons/Others/374/DaoJu_Item_Paint_Bandits_2.webp",
+      "icon": "../item-icons/Others/376/DaoJu_Item_Paint_Bandits_2.webp",
       "category": "Others"
     },
     "sand bandit paint iii": {
-      "icon": "../item-icons/Others/375/DaoJu_Item_Paint_Bandits_3.webp",
+      "icon": "../item-icons/Others/377/DaoJu_Item_Paint_Bandits_3.webp",
       "category": "Others"
     },
     "sand bandit paint iv": {
-      "icon": "../item-icons/Others/376/DaoJu_Item_Paint_Bandits_4.webp",
+      "icon": "../item-icons/Others/378/DaoJu_Item_Paint_Bandits_4.webp",
       "category": "Others"
     },
     "wildwolf tribe paint i": {
-      "icon": "../item-icons/Others/377/DaoJu_Item_Paint_DesertWolf_1.webp",
+      "icon": "../item-icons/Others/379/DaoJu_Item_Paint_DesertWolf_1.webp",
       "category": "Others"
     },
     "wildwolf tribe paint ii": {
-      "icon": "../item-icons/Others/378/DaoJu_Item_Paint_DesertWolf_2.webp",
+      "icon": "../item-icons/Others/380/DaoJu_Item_Paint_DesertWolf_2.webp",
       "category": "Others"
     },
     "wildwolf tribe paint iii": {
-      "icon": "../item-icons/Others/379/DaoJu_Item_Paint_DesertWolf_3.webp",
+      "icon": "../item-icons/Others/381/DaoJu_Item_Paint_DesertWolf_3.webp",
       "category": "Others"
     },
     "wildwolf tribe paint iv": {
-      "icon": "../item-icons/Others/380/DaoJu_Item_Paint_DesertWolf_4.webp",
+      "icon": "../item-icons/Others/382/DaoJu_Item_Paint_DesertWolf_4.webp",
       "category": "Others"
     },
     "savagehorn tribe paint i": {
-      "icon": "../item-icons/Others/381/DaoJu_Item_Paint_SavageHorn_1.webp",
+      "icon": "../item-icons/Others/383/DaoJu_Item_Paint_SavageHorn_1.webp",
       "category": "Others"
     },
     "savagehorn tribe paint ii": {
-      "icon": "../item-icons/Others/382/DaoJu_Item_Paint_SavageHorn_2.webp",
+      "icon": "../item-icons/Others/384/DaoJu_Item_Paint_SavageHorn_2.webp",
       "category": "Others"
     },
     "savagehorn tribe paint iii": {
-      "icon": "../item-icons/Others/383/DaoJu_Item_Paint_SavageHorn_3.webp",
+      "icon": "../item-icons/Others/385/DaoJu_Item_Paint_SavageHorn_3.webp",
       "category": "Others"
     },
     "savagehorn tribe paint iv": {
-      "icon": "../item-icons/Others/384/DaoJu_Item_Paint_SavageHorn_4.webp",
+      "icon": "../item-icons/Others/386/DaoJu_Item_Paint_SavageHorn_4.webp",
       "category": "Others"
     },
     "crescent soul blade blueprint": {
-      "icon": "../item-icons/Others/385/SK_peifang_ShuangDao_Egypt.webp",
+      "icon": "../item-icons/Others/387/SK_peifang_ShuangDao_Egypt.webp",
       "category": "Others"
     },
     "gold-inlaid onyx scarab shield blueprint": {
-      "icon": "../item-icons/Others/386/SK_peifang_DunPai_Egypt.webp",
+      "icon": "../item-icons/Others/388/SK_peifang_DunPai_Egypt.webp",
       "category": "Others"
     },
     "twin-bladed sun great sword blueprint": {
-      "icon": "../item-icons/Others/387/SK_peifang_DAJian_Egypt.webp",
+      "icon": "../item-icons/Others/389/SK_peifang_DAJian_Egypt.webp",
       "category": "Others"
     },
     "gold-inlaid plumed sickle blueprint": {
-      "icon": "../item-icons/Others/388/SK_peifang_DanDao_Egypt.webp",
+      "icon": "../item-icons/Others/390/SK_peifang_DanDao_Egypt.webp",
       "category": "Others"
     },
     "feathered twin eagle longbow blueprint": {
-      "icon": "../item-icons/Others/389/SK_peifang_DaGong_Egypt.webp",
+      "icon": "../item-icons/Others/391/SK_peifang_DaGong_Egypt.webp",
       "category": "Others"
     },
     "windsplit hawk shortbow blueprint": {
-      "icon": "../item-icons/Others/390/SK_peifang_Gong_Egypt.webp",
+      "icon": "../item-icons/Others/392/SK_peifang_Gong_Egypt.webp",
       "category": "Others"
     },
     "tri-blade cobra gauntlets blueprint": {
-      "icon": "../item-icons/Others/391/SK_peifang_QuanTao_Egypt.webp",
+      "icon": "../item-icons/Others/393/SK_peifang_QuanTao_Egypt.webp",
       "category": "Others"
     },
     "single-hook scorpion tail blueprint": {
-      "icon": "../item-icons/Others/392/SK_peifang_Egypt.webp",
+      "icon": "../item-icons/Others/394/SK_peifang_Egypt.webp",
       "category": "Others"
     },
     "gold-inlaid onyx scarab spear (old) blueprint": {
-      "icon": "../item-icons/Others/393/SK_peifang_ChangQiang_Egypt_2.webp",
+      "icon": "../item-icons/Others/395/SK_peifang_ChangQiang_Egypt_2.webp",
       "category": "Others"
     },
     "five-king divine hammer (old) blueprint": {
-      "icon": "../item-icons/Others/394/SK_peifang_Chui_Egypt-_2.webp",
+      "icon": "../item-icons/Others/396/SK_peifang_Chui_Egypt-_2.webp",
       "category": "Others"
     },
     "crescent soul blade (old) blueprint": {
-      "icon": "../item-icons/Others/395/SK_peifang_ShuangDao_Egypt_2.webp",
+      "icon": "../item-icons/Others/397/SK_peifang_ShuangDao_Egypt_2.webp",
       "category": "Others"
     },
     "gold-inlaid onyx scarab shield (old) blueprint": {
-      "icon": "../item-icons/Others/396/SK_peifang_DunPai_Egypt-_2.webp",
+      "icon": "../item-icons/Others/398/SK_peifang_DunPai_Egypt-_2.webp",
       "category": "Others"
     },
     "twin-bladed sun great sword (old) blueprint": {
-      "icon": "../item-icons/Others/397/SK_peifang_DAJian_Egypt-_2.webp",
+      "icon": "../item-icons/Others/399/SK_peifang_DAJian_Egypt-_2.webp",
       "category": "Others"
     },
     "gold-inlaid plumed sickle (old) blueprint": {
-      "icon": "../item-icons/Others/398/SK_peifang_DanDao_Egypt-_2.webp",
+      "icon": "../item-icons/Others/400/SK_peifang_DanDao_Egypt-_2.webp",
       "category": "Others"
     },
     "feathered twin eagle longbow (old) blueprint": {
-      "icon": "../item-icons/Others/399/SK_peifang_DaGong_Egypt-_2.webp",
+      "icon": "../item-icons/Others/401/SK_peifang_DaGong_Egypt-_2.webp",
       "category": "Others"
     },
     "windsplit hawk shortbow (old) blueprint": {
-      "icon": "../item-icons/Others/400/SK_peifang_Gong_Egypt_2.webp",
+      "icon": "../item-icons/Others/402/SK_peifang_Gong_Egypt_2.webp",
       "category": "Others"
     },
     "tri-blade cobra gauntlets (old) blueprint": {
-      "icon": "../item-icons/Others/401/SK_peifang_QuanTao_Egypt_2.webp",
+      "icon": "../item-icons/Others/403/SK_peifang_QuanTao_Egypt_2.webp",
       "category": "Others"
     },
     "single hook scorpion tail (old) blueprint": {
-      "icon": "../item-icons/Others/402/SK_peifang_Egypt-_2.webp",
+      "icon": "../item-icons/Others/404/SK_peifang_Egypt-_2.webp",
       "category": "Others"
     },
     "phase anchor chip": {
-      "icon": "../item-icons/Others/403/DaoJu_Item_xiangweimaoxinpian.webp",
+      "icon": "../item-icons/Others/405/DaoJu_Item_xiangweimaoxinpian.webp",
       "category": "Others"
     },
     "sand bandit stealth outfit blueprint": {
-      "icon": "../item-icons/Others/404/DaoJu_peifang_shafeidijieshizhuang.webp",
+      "icon": "../item-icons/Others/406/DaoJu_peifang_shafeidijieshizhuang.webp",
       "category": "Others"
     },
     "sand bandit dark outfit blueprint": {
-      "icon": "../item-icons/Others/405/DaoJu_peifang_shafeigaojieshizhuang.webp",
+      "icon": "../item-icons/Others/407/DaoJu_peifang_shafeigaojieshizhuang.webp",
       "category": "Others"
     },
     "tribe restoration box": {
-      "icon": "../item-icons/Others/406/DaoJu_Item_Package_PvP.webp",
+      "icon": "../item-icons/Others/408/DaoJu_Item_Package_PvP.webp",
       "category": "Others"
     },
     "skilled priest costume blueprint": {
-      "icon": "../item-icons/Others/407/DaoJu_nvjisiyif_lantu_2.webp",
+      "icon": "../item-icons/Others/409/DaoJu_nvjisiyif_lantu_2.webp",
       "category": "Others"
     },
     "novice priest costume blueprint": {
-      "icon": "../item-icons/Others/408/DaoJu_nvjisiyif_lantu_3.webp",
+      "icon": "../item-icons/Others/410/DaoJu_nvjisiyif_lantu_3.webp",
       "category": "Others"
     },
     "teleportation mirror - patroller": {
-      "icon": "../item-icons/Others/409/DaoJu_JiQiQiu02.webp",
-      "category": "Others"
-    },
-    "teleportation mirror - observer": {
-      "icon": "../item-icons/Others/410/DaoJu_JiQiQiu01.webp",
-      "category": "Others"
-    },
-    "teleportation mirror - trailblazer x loader": {
       "icon": "../item-icons/Others/411/DaoJu_JiQiQiu02.webp",
       "category": "Others"
     },
-    "teleportation mirror - trailblazer x clamp": {
-      "icon": "../item-icons/Others/412/DaoJu_JiQiQiu02.webp",
+    "teleportation mirror - observer": {
+      "icon": "../item-icons/Others/412/DaoJu_JiQiQiu01.webp",
       "category": "Others"
     },
-    "teleportation mirror - trailblazer x roller": {
+    "teleportation mirror - trailblazer x loader": {
       "icon": "../item-icons/Others/413/DaoJu_JiQiQiu02.webp",
       "category": "Others"
     },
+    "teleportation mirror - trailblazer x clamp": {
+      "icon": "../item-icons/Others/414/DaoJu_JiQiQiu02.webp",
+      "category": "Others"
+    },
+    "teleportation mirror - trailblazer x roller": {
+      "icon": "../item-icons/Others/415/DaoJu_JiQiQiu02.webp",
+      "category": "Others"
+    },
     "baby jaguar": {
-      "icon": "../item-icons/Others/414/DaoJu_Item_SpawnMonster_BaoZi.webp",
+      "icon": "../item-icons/Others/416/DaoJu_Item_SpawnMonster_BaoZi.webp",
       "category": "Others"
     },
     "monkey": {
-      "icon": "../item-icons/Others/415/DaoJu_Item_SpawnMonster_Monkey.webp",
+      "icon": "../item-icons/Others/417/DaoJu_Item_SpawnMonster_Monkey.webp",
       "category": "Others"
     },
     "parrot": {
-      "icon": "../item-icons/Others/416/DaoJu_Item_SpawnMonster_Parrot.webp",
+      "icon": "../item-icons/Others/418/DaoJu_Item_SpawnMonster_Parrot.webp",
       "category": "Others"
     },
     "baby grey wolf": {
-      "icon": "../item-icons/Others/417/DaoJu_Item_Head_Lang.webp",
+      "icon": "../item-icons/Others/419/DaoJu_Item_Head_Lang.webp",
       "category": "Others"
     },
     "baby baboon": {
-      "icon": "../item-icons/Others/418/DaoJu_Item_Head_Baboon.webp",
+      "icon": "../item-icons/Others/420/DaoJu_Item_Head_Baboon.webp",
       "category": "Others"
     },
     "baby alligator": {
-      "icon": "../item-icons/Others/419/DaoJu_Item_Head_EYu.webp",
+      "icon": "../item-icons/Others/421/DaoJu_Item_Head_EYu.webp",
       "category": "Others"
     },
     "baby wasteland wolf": {
-      "icon": "../item-icons/Others/420/DaoJu_Item_Head_HuanYuanLang.webp",
+      "icon": "../item-icons/Others/422/DaoJu_Item_Head_HuanYuanLang.webp",
       "category": "Others"
     },
     "baby wild lion": {
-      "icon": "../item-icons/Others/421/DaoJu_Item_Head_HuanShi.webp",
+      "icon": "../item-icons/Others/423/DaoJu_Item_Head_HuanShi.webp",
       "category": "Others"
     },
     "baby hyena": {
-      "icon": "../item-icons/Others/422/DaoJu_Item_Head_Hyena.webp",
+      "icon": "../item-icons/Others/424/DaoJu_Item_Head_Hyena.webp",
       "category": "Others"
     },
     "baby jackal": {
-      "icon": "../item-icons/Others/423/DaoJu_Item_Head_Jackal.webp",
+      "icon": "../item-icons/Others/425/DaoJu_Item_Head_Jackal.webp",
       "category": "Others"
     },
     "baby monitor lizard": {
-      "icon": "../item-icons/Others/424/DaoJu_Item_Head_JuXi.webp",
+      "icon": "../item-icons/Others/426/DaoJu_Item_Head_JuXi.webp",
       "category": "Others"
     },
     "baby lion": {
-      "icon": "../item-icons/Others/425/DaoJu_Item_Head_Lion.webp",
+      "icon": "../item-icons/Others/427/DaoJu_Item_Head_Lion.webp",
       "category": "Others"
     },
     "baby hound": {
-      "icon": "../item-icons/Others/426/DaoJu_Item_Head_PharaohHound.webp",
+      "icon": "../item-icons/Others/428/DaoJu_Item_Head_PharaohHound.webp",
       "category": "Others"
     },
     "baby longhorn": {
-      "icon": "../item-icons/Others/427/DaoJu_Item_Head_SangaCattle.webp",
+      "icon": "../item-icons/Others/429/DaoJu_Item_Head_SangaCattle.webp",
       "category": "Others"
     },
     "baby black bear": {
-      "icon": "../item-icons/Others/428/DaoJu_Item_Head_Xiong.webp",
+      "icon": "../item-icons/Others/430/DaoJu_Item_Head_Xiong.webp",
       "category": "Others"
     },
     "baby snow leopard": {
-      "icon": "../item-icons/Others/429/DaoJu_Item_Head_XueBao.webp",
+      "icon": "../item-icons/Others/431/DaoJu_Item_Head_XueBao.webp",
       "category": "Others"
     },
     "baby arctic wolf": {
-      "icon": "../item-icons/Others/430/DaoJu_Item_Head_XueLang.webp",
+      "icon": "../item-icons/Others/432/DaoJu_Item_Head_XueLang.webp",
       "category": "Others"
     },
     "baby bison": {
-      "icon": "../item-icons/Others/431/DaoJu_Item_Head_YeNiu.webp",
+      "icon": "../item-icons/Others/433/DaoJu_Item_Head_YeNiu.webp",
       "category": "Others"
     },
     "baby boar": {
-      "icon": "../item-icons/Others/432/DaoJu_Item_Head_Zhu.webp",
+      "icon": "../item-icons/Others/434/DaoJu_Item_Head_Zhu.webp",
       "category": "Others"
     },
     "baby brown boar": {
-      "icon": "../item-icons/Others/433/DaoJu_Item_Head_ZongXiong.webp",
+      "icon": "../item-icons/Others/435/DaoJu_Item_Head_ZongXiong.webp",
       "category": "Others"
     },
     "baby vulture": {
-      "icon": "../item-icons/Others/434/DaoJu_Item_Head_TuJiu.webp",
+      "icon": "../item-icons/Others/436/DaoJu_Item_Head_TuJiu.webp",
       "category": "Others"
     },
     "baby rhino": {
-      "icon": "../item-icons/Others/435/DaoJu_Item_Head_Rhinoceros.webp",
+      "icon": "../item-icons/Others/437/DaoJu_Item_Head_Rhinoceros.webp",
       "category": "Others"
     },
     "power crystal chip": {
-      "icon": "../item-icons/Others/436/DaoJu_Item_xiangweimaoxinpian.webp",
+      "icon": "../item-icons/Others/438/DaoJu_Item_xiangweimaoxinpian.webp",
       "category": "Others"
     },
     "advanced power crystal chip": {
-      "icon": "../item-icons/Others/437/DaoJu_Item_xiangweimaoxinpian.webp",
+      "icon": "../item-icons/Others/439/DaoJu_Item_xiangweimaoxinpian.webp",
       "category": "Others"
     },
     "copper coin pouch": {
-      "icon": "../item-icons/Others/438/DaoJu_Item_Package_Money_1.webp",
+      "icon": "../item-icons/Others/440/DaoJu_Item_Package_Money_1.webp",
       "category": "Others"
     },
     "small anti-gravity engine core - load": {
-      "icon": "../item-icons/Others/439/DaoJu_Item_fanzhonglihexin1_2.webp",
+      "icon": "../item-icons/Others/441/DaoJu_Item_fanzhonglihexin1_2.webp",
       "category": "Others"
     },
     "small anti-gravity engine core - speed": {
-      "icon": "../item-icons/Others/440/DaoJu_Item_fanzhonglihexin1_3.webp",
+      "icon": "../item-icons/Others/442/DaoJu_Item_fanzhonglihexin1_3.webp",
       "category": "Others"
     },
     "small anti-gravity engine core - power": {
-      "icon": "../item-icons/Others/441/DaoJu_Item_fanzhonglihexin1_1.webp",
+      "icon": "../item-icons/Others/443/DaoJu_Item_fanzhonglihexin1_1.webp",
       "category": "Others"
     },
     "large anti-gravity engine core - load": {
-      "icon": "../item-icons/Others/442/DaoJu_Item_fanzhonglihexin3_2.webp",
+      "icon": "../item-icons/Others/444/DaoJu_Item_fanzhonglihexin3_2.webp",
       "category": "Others"
     },
     "large anti-gravity engine core - speed": {
-      "icon": "../item-icons/Others/443/DaoJu_Item_fanzhonglihexin3_3.webp",
+      "icon": "../item-icons/Others/445/DaoJu_Item_fanzhonglihexin3_3.webp",
       "category": "Others"
     },
     "large anti-gravity engine core - power": {
-      "icon": "../item-icons/Others/444/DaoJu_Item_fanzhonglihexin3_1.webp",
+      "icon": "../item-icons/Others/446/DaoJu_Item_fanzhonglihexin3_1.webp",
       "category": "Others"
     },
     "medium anti-gravity engine core - load": {
-      "icon": "../item-icons/Others/445/DaoJu_Item_fanzhonglihexin2_2.webp",
+      "icon": "../item-icons/Others/447/DaoJu_Item_fanzhonglihexin2_2.webp",
       "category": "Others"
     },
     "medium anti-gravity engine core - speed": {
-      "icon": "../item-icons/Others/446/DaoJu_Item_fanzhonglihexin2_3.webp",
+      "icon": "../item-icons/Others/448/DaoJu_Item_fanzhonglihexin2_3.webp",
       "category": "Others"
     },
     "medium anti-gravity engine core - power": {
-      "icon": "../item-icons/Others/447/DaoJu_Item_fanzhonglihexin2_1.webp",
+      "icon": "../item-icons/Others/449/DaoJu_Item_fanzhonglihexin2_1.webp",
       "category": "Others"
     },
     "holy scriptures - chapter i": {
-      "icon": "../item-icons/Others/448/DaoJu_Item_ShuJuKuMeiJie_1.webp",
-      "category": "Others"
-    },
-    "holy scriptures - chapter ii": {
-      "icon": "../item-icons/Others/449/DaoJu_Item_ShuJuKuMeiJie_1.webp",
-      "category": "Others"
-    },
-    "holy scriptures - chapter iii": {
       "icon": "../item-icons/Others/450/DaoJu_Item_ShuJuKuMeiJie_1.webp",
       "category": "Others"
     },
-    "holy scriptures - chapter iv": {
+    "holy scriptures - chapter ii": {
       "icon": "../item-icons/Others/451/DaoJu_Item_ShuJuKuMeiJie_1.webp",
       "category": "Others"
     },
-    "holy scriptures - chapter v": {
+    "holy scriptures - chapter iii": {
       "icon": "../item-icons/Others/452/DaoJu_Item_ShuJuKuMeiJie_1.webp",
       "category": "Others"
     },
+    "holy scriptures - chapter iv": {
+      "icon": "../item-icons/Others/453/DaoJu_Item_ShuJuKuMeiJie_1.webp",
+      "category": "Others"
+    },
+    "holy scriptures - chapter v": {
+      "icon": "../item-icons/Others/454/DaoJu_Item_ShuJuKuMeiJie_1.webp",
+      "category": "Others"
+    },
     "mishayoh's epitaph": {
-      "icon": "../item-icons/Others/453/DaoJu_Item_ShuJuKuMeiJie_2.webp",
-      "category": "Others"
-    },
-    "navali's epitaph": {
-      "icon": "../item-icons/Others/454/DaoJu_Item_ShuJuKuMeiJie_2.webp",
-      "category": "Others"
-    },
-    "sekmikon's epitaph": {
       "icon": "../item-icons/Others/455/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
-    "itztli's epitaph": {
+    "navali's epitaph": {
       "icon": "../item-icons/Others/456/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
-    "izkarial's epitaph": {
+    "sekmikon's epitaph": {
       "icon": "../item-icons/Others/457/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
-    "shuqimari's epitaph": {
+    "itztli's epitaph": {
       "icon": "../item-icons/Others/458/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
+    "izkarial's epitaph": {
+      "icon": "../item-icons/Others/459/DaoJu_Item_ShuJuKuMeiJie_2.webp",
+      "category": "Others"
+    },
+    "shuqimari's epitaph": {
+      "icon": "../item-icons/Others/460/DaoJu_Item_ShuJuKuMeiJie_2.webp",
+      "category": "Others"
+    },
     "system log 0000": {
-      "icon": "../item-icons/Others/459/DaoJu_Item_ShuJuKuMeiJie_3.webp",
-      "category": "Others"
-    },
-    "system log 0001": {
-      "icon": "../item-icons/Others/460/DaoJu_Item_ShuJuKuMeiJie_3.webp",
-      "category": "Others"
-    },
-    "system log 0002": {
       "icon": "../item-icons/Others/461/DaoJu_Item_ShuJuKuMeiJie_3.webp",
       "category": "Others"
     },
-    "system log 0003": {
+    "system log 0001": {
       "icon": "../item-icons/Others/462/DaoJu_Item_ShuJuKuMeiJie_3.webp",
       "category": "Others"
     },
-    "system log 0004": {
+    "system log 0002": {
       "icon": "../item-icons/Others/463/DaoJu_Item_ShuJuKuMeiJie_3.webp",
       "category": "Others"
     },
-    "backup data": {
+    "system log 0003": {
       "icon": "../item-icons/Others/464/DaoJu_Item_ShuJuKuMeiJie_3.webp",
       "category": "Others"
     },
-    "system log 00;b%": {
+    "system log 0004": {
       "icon": "../item-icons/Others/465/DaoJu_Item_ShuJuKuMeiJie_3.webp",
       "category": "Others"
     },
-    "core module": {
-      "icon": "../item-icons/Others/466/DaoJu_Item_ShenJing_2.webp",
+    "backup data": {
+      "icon": "../item-icons/Others/466/DaoJu_Item_ShuJuKuMeiJie_3.webp",
       "category": "Others"
     },
-    "core module maintenance protocol": {
+    "system log 00;b%": {
       "icon": "../item-icons/Others/467/DaoJu_Item_ShuJuKuMeiJie_3.webp",
       "category": "Others"
     },
+    "core module": {
+      "icon": "../item-icons/Others/468/DaoJu_Item_ShenJing_2.webp",
+      "category": "Others"
+    },
+    "core module maintenance protocol": {
+      "icon": "../item-icons/Others/469/DaoJu_Item_ShuJuKuMeiJie_3.webp",
+      "category": "Others"
+    },
     "golden lightbearer blueprint": {
-      "icon": "../item-icons/Others/468/DaoJu_peifang_wenming_5.webp",
+      "icon": "../item-icons/Others/470/DaoJu_peifang_wenming_5.webp",
       "category": "Others"
     },
     "marine feathered wing - decoration blueprint": {
-      "icon": "../item-icons/Others/469/DaoJu_PeiFang_Ship_Wing_SE01_1.webp",
+      "icon": "../item-icons/Others/471/DaoJu_PeiFang_Ship_Wing_SE01_1.webp",
       "category": "Others"
     },
     "shark-class airship decorative bow blueprint": {
-      "icon": "../item-icons/Others/470/DaoJu_peifang_Ship01_Head_b.webp",
+      "icon": "../item-icons/Others/472/DaoJu_peifang_Ship01_Head_b.webp",
       "category": "Others"
     },
     "shark-class airship decorative horn blueprint": {
-      "icon": "../item-icons/Others/471/DaoJu_peifang_Ship01_HornL.webp",
+      "icon": "../item-icons/Others/473/DaoJu_peifang_Ship01_HornL.webp",
       "category": "Others"
     },
     "shark-class airship decorative sail blueprint": {
-      "icon": "../item-icons/Others/472/DaoJu_peifang_Ship_SailDecoration.webp",
+      "icon": "../item-icons/Others/474/DaoJu_peifang_Ship_SailDecoration.webp",
+      "category": "Others"
+    },
+    "day of the dead jaguar saddle blueprint": {
+      "icon": "../item-icons/Others/475/BP_An_wanglingjie_lantu.webp",
       "category": "Others"
     },
     "data storage ring": {
-      "icon": "../item-icons/Others/473/DaoJu_USBFlashDrive.webp",
+      "icon": "../item-icons/Others/476/DaoJu_USBFlashDrive.webp",
       "category": "Others"
     },
     "the nameless one's stone tablet 001": {
-      "icon": "../item-icons/Others/474/DaoJu_Item_ShuJuKuMeiJie_2.webp",
+      "icon": "../item-icons/Others/477/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
     "the nameless one's stone tablet 002": {
-      "icon": "../item-icons/Others/475/DaoJu_Item_ShuJuKuMeiJie_2.webp",
+      "icon": "../item-icons/Others/478/DaoJu_Item_ShuJuKuMeiJie_2.webp",
       "category": "Others"
     },
     "transcript of bastet's epitaph": {
-      "icon": "../item-icons/Others/476/DaoJu_Item_ShuJuKuMeiJie_1.webp",
+      "icon": "../item-icons/Others/479/DaoJu_Item_ShuJuKuMeiJie_1.webp",
       "category": "Others"
     },
     "transcript of seti's epitaph": {
-      "icon": "../item-icons/Others/477/DaoJu_Item_ShuJuKuMeiJie_1.webp",
+      "icon": "../item-icons/Others/480/DaoJu_Item_ShuJuKuMeiJie_1.webp",
+      "category": "Others"
+    },
+    "bare bones fashion blueprint": {
+      "icon": "../item-icons/Others/481/DaoJu_Fashion_110011_lantu.webp",
+      "category": "Others"
+    },
+    "chieftain's secret blueprint": {
+      "icon": "../item-icons/Others/482/DaoJu_Fashion_110012_lantu.webp",
       "category": "Others"
     },
     "tree bark": {
@@ -4548,704 +4568,696 @@
       "icon": "../item-icons/Weapons/018/BP_DaoJu_NuPaoDanWan_4.webp",
       "category": "Weapons"
     },
-    "dye ball - green": {
-      "icon": "../item-icons/Weapons/019/DaoJu_TouZhiActor_Pigment_Green.webp",
-      "category": "Others"
-    },
-    "dye ball - red": {
-      "icon": "../item-icons/Weapons/020/DaoJu_TouZhiActor_Pigment_Red.webp",
-      "category": "Others"
-    },
     "bow": {
-      "icon": "../item-icons/Weapons/021/BP_WuQi_Gong_1.webp",
+      "icon": "../item-icons/Weapons/019/BP_WuQi_Gong_1.webp",
       "category": "Weapons"
     },
     "wooden hammer": {
-      "icon": "../item-icons/Weapons/022/BP_WuQi_Chui_1.webp",
+      "icon": "../item-icons/Weapons/020/BP_WuQi_Chui_1.webp",
       "category": "Weapons"
     },
     "stone hammer": {
-      "icon": "../item-icons/Weapons/023/BP_WuQi_Chui_2.webp",
+      "icon": "../item-icons/Weapons/021/BP_WuQi_Chui_2.webp",
       "category": "Weapons"
     },
     "beast bone hammer": {
-      "icon": "../item-icons/Weapons/024/BP_WuQi_Chui_3.webp",
+      "icon": "../item-icons/Weapons/022/BP_WuQi_Chui_3.webp",
       "category": "Weapons"
     },
     "bronze hammer": {
-      "icon": "../item-icons/Weapons/025/BP_WuQi_Chui_4.webp",
+      "icon": "../item-icons/Weapons/023/BP_WuQi_Chui_4.webp",
       "category": "Weapons"
     },
     "iron hammer": {
-      "icon": "../item-icons/Weapons/026/BP_WuQi_Chui_5.webp",
+      "icon": "../item-icons/Weapons/024/BP_WuQi_Chui_5.webp",
       "category": "Weapons"
     },
     "steel hammer": {
-      "icon": "../item-icons/Weapons/027/BP_WuQi_Chui_6.webp",
+      "icon": "../item-icons/Weapons/025/BP_WuQi_Chui_6.webp",
       "category": "Weapons"
     },
     "stone blade": {
-      "icon": "../item-icons/Weapons/028/BP_WuQi_Dao_1.webp",
+      "icon": "../item-icons/Weapons/026/BP_WuQi_Dao_1.webp",
       "category": "Weapons"
     },
     "beast bone blade": {
-      "icon": "../item-icons/Weapons/029/BP_WuQi_Dao_2.webp",
+      "icon": "../item-icons/Weapons/027/BP_WuQi_Dao_2.webp",
       "category": "Weapons"
     },
     "bronze blade": {
-      "icon": "../item-icons/Weapons/030/BP_WuQi_Dao_3.webp",
+      "icon": "../item-icons/Weapons/028/BP_WuQi_Dao_3.webp",
       "category": "Weapons"
     },
     "iron blade": {
-      "icon": "../item-icons/Weapons/031/BP_WuQi_Dao_4.webp",
+      "icon": "../item-icons/Weapons/029/BP_WuQi_Dao_4.webp",
       "category": "Weapons"
     },
     "steel blade": {
-      "icon": "../item-icons/Weapons/032/BP_WuQi_Dao_5.webp",
+      "icon": "../item-icons/Weapons/030/BP_WuQi_Dao_5.webp",
       "category": "Weapons"
     },
     "wooden shield": {
-      "icon": "../item-icons/Weapons/033/BP_WuQi_Dun_1.webp",
+      "icon": "../item-icons/Weapons/031/BP_WuQi_Dun_1.webp",
       "category": "Weapons"
     },
     "beast bone shield": {
-      "icon": "../item-icons/Weapons/034/BP_WuQi_Dun_2.webp",
+      "icon": "../item-icons/Weapons/032/BP_WuQi_Dun_2.webp",
       "category": "Weapons"
     },
     "bronze shield": {
-      "icon": "../item-icons/Weapons/035/BP_WuQi_Dun_3.webp",
+      "icon": "../item-icons/Weapons/033/BP_WuQi_Dun_3.webp",
       "category": "Weapons"
     },
     "iron shield": {
-      "icon": "../item-icons/Weapons/036/BP_WuQi_Dun_4.webp",
+      "icon": "../item-icons/Weapons/034/BP_WuQi_Dun_4.webp",
       "category": "Weapons"
     },
     "steel shield": {
-      "icon": "../item-icons/Weapons/037/BP_WuQi_Dun_5.webp",
+      "icon": "../item-icons/Weapons/035/BP_WuQi_Dun_5.webp",
       "category": "Weapons"
     },
     "wooden bow": {
-      "icon": "../item-icons/Weapons/038/BP_WuQi_Gong_1.webp",
+      "icon": "../item-icons/Weapons/036/BP_WuQi_Gong_1.webp",
       "category": "Weapons"
     },
     "beast bone bow": {
-      "icon": "../item-icons/Weapons/039/BP_WuQi_Gong_2.webp",
+      "icon": "../item-icons/Weapons/037/BP_WuQi_Gong_2.webp",
       "category": "Weapons"
     },
     "bronze bow": {
-      "icon": "../item-icons/Weapons/040/BP_WuQi_Gong_3.webp",
+      "icon": "../item-icons/Weapons/038/BP_WuQi_Gong_3.webp",
       "category": "Weapons"
     },
     "iron bow": {
-      "icon": "../item-icons/Weapons/041/BP_WuQi_Gong_4.webp",
+      "icon": "../item-icons/Weapons/039/BP_WuQi_Gong_4.webp",
       "category": "Weapons"
     },
     "steel bow": {
-      "icon": "../item-icons/Weapons/042/BP_WuQi_Gong_5.webp",
+      "icon": "../item-icons/Weapons/040/BP_WuQi_Gong_5.webp",
       "category": "Weapons"
     },
     "stone spear": {
-      "icon": "../item-icons/Weapons/043/BP_WuQi_Mao_2.webp",
+      "icon": "../item-icons/Weapons/041/BP_WuQi_Mao_2.webp",
       "category": "Weapons"
     },
     "beast bone spear": {
-      "icon": "../item-icons/Weapons/044/BP_WuQi_Mao_3.webp",
+      "icon": "../item-icons/Weapons/042/BP_WuQi_Mao_3.webp",
       "category": "Weapons"
     },
     "bronze spear": {
-      "icon": "../item-icons/Weapons/045/BP_WuQi_Mao_4.webp",
+      "icon": "../item-icons/Weapons/043/BP_WuQi_Mao_4.webp",
       "category": "Weapons"
     },
     "iron spear": {
-      "icon": "../item-icons/Weapons/046/BP_WuQi_Mao_5.webp",
+      "icon": "../item-icons/Weapons/044/BP_WuQi_Mao_5.webp",
       "category": "Weapons"
     },
     "steel spear": {
-      "icon": "../item-icons/Weapons/047/BP_WuQi_Mao_6.webp",
+      "icon": "../item-icons/Weapons/045/BP_WuQi_Mao_6.webp",
       "category": "Weapons"
     },
     "bronze gauntlets": {
-      "icon": "../item-icons/Weapons/048/BP_WuQi_QuanTao_2.webp",
+      "icon": "../item-icons/Weapons/046/BP_WuQi_QuanTao_2.webp",
       "category": "Weapons"
     },
     "iron gauntlets": {
-      "icon": "../item-icons/Weapons/049/BP_WuQi_QuanTao_3.webp",
+      "icon": "../item-icons/Weapons/047/BP_WuQi_QuanTao_3.webp",
       "category": "Weapons"
     },
     "steel gauntlets": {
-      "icon": "../item-icons/Weapons/050/BP_WuQi_QuanTao_4.webp",
+      "icon": "../item-icons/Weapons/048/BP_WuQi_QuanTao_4.webp",
       "category": "Weapons"
     },
     "stone lance": {
-      "icon": "../item-icons/Weapons/051/BP_DaoJu_WuQi_FeiMao.webp",
+      "icon": "../item-icons/Weapons/049/BP_DaoJu_WuQi_FeiMao.webp",
       "category": "Weapons"
     },
     "explosive can": {
-      "icon": "../item-icons/Weapons/052/BP_DaoJu_WuQi_ZhaDan.webp",
+      "icon": "../item-icons/Weapons/050/BP_DaoJu_WuQi_ZhaDan.webp",
       "category": "Weapons"
     },
     "stone dual-blade": {
-      "icon": "../item-icons/Weapons/053/BP_WuQi_ShuangDao_1.webp",
+      "icon": "../item-icons/Weapons/051/BP_WuQi_ShuangDao_1.webp",
       "category": "Weapons"
     },
     "beast bone dual-blade": {
-      "icon": "../item-icons/Weapons/054/BP_WuQi_ShuangDao_2.webp",
+      "icon": "../item-icons/Weapons/052/BP_WuQi_ShuangDao_2.webp",
       "category": "Weapons"
     },
     "bronze dual-blade": {
-      "icon": "../item-icons/Weapons/055/BP_WuQi_ShuangDao_3.webp",
+      "icon": "../item-icons/Weapons/053/BP_WuQi_ShuangDao_3.webp",
       "category": "Weapons"
     },
     "iron dual-blade": {
-      "icon": "../item-icons/Weapons/056/BP_WuQi_ShuangDao_4.webp",
+      "icon": "../item-icons/Weapons/054/BP_WuQi_ShuangDao_4.webp",
       "category": "Weapons"
     },
     "steel dual-blade": {
-      "icon": "../item-icons/Weapons/057/BP_WuQi_ShuangDao_5.webp",
+      "icon": "../item-icons/Weapons/055/BP_WuQi_ShuangDao_5.webp",
       "category": "Weapons"
     },
     "stone great sword": {
-      "icon": "../item-icons/Weapons/058/BP_WuQi_DaJian_1.webp",
+      "icon": "../item-icons/Weapons/056/BP_WuQi_DaJian_1.webp",
       "category": "Weapons"
     },
     "beast bone great sword": {
-      "icon": "../item-icons/Weapons/059/BP_WuQi_DaJian_2.webp",
+      "icon": "../item-icons/Weapons/057/BP_WuQi_DaJian_2.webp",
       "category": "Weapons"
     },
     "bronze great sword": {
-      "icon": "../item-icons/Weapons/060/BP_WuQi_DaJian_3.webp",
+      "icon": "../item-icons/Weapons/058/BP_WuQi_DaJian_3.webp",
       "category": "Weapons"
     },
     "iron great sword": {
-      "icon": "../item-icons/Weapons/061/BP_WuQi_DaJian_4.webp",
+      "icon": "../item-icons/Weapons/059/BP_WuQi_DaJian_4.webp",
       "category": "Weapons"
     },
     "steel great sword": {
-      "icon": "../item-icons/Weapons/062/BP_WuQi_DaJian_5.webp",
+      "icon": "../item-icons/Weapons/060/BP_WuQi_DaJian_5.webp",
       "category": "Weapons"
     },
     "iron longbow": {
-      "icon": "../item-icons/Weapons/063/BP_WuQi_Gong_4.webp",
+      "icon": "../item-icons/Weapons/061/BP_WuQi_Gong_4.webp",
       "category": "Weapons"
     },
     "steel longbow": {
-      "icon": "../item-icons/Weapons/064/BP_WuQi_Gong_5.webp",
+      "icon": "../item-icons/Weapons/062/BP_WuQi_Gong_5.webp",
       "category": "Weapons"
     },
     "bronze great bow": {
-      "icon": "../item-icons/Weapons/065/BP_WuQi_Gong_3.webp",
+      "icon": "../item-icons/Weapons/063/BP_WuQi_Gong_3.webp",
       "category": "Weapons"
     },
     "iron great bow": {
-      "icon": "../item-icons/Weapons/066/BP_WuQi_Gong_4.webp",
+      "icon": "../item-icons/Weapons/064/BP_WuQi_Gong_4.webp",
       "category": "Weapons"
     },
     "steel great bow": {
-      "icon": "../item-icons/Weapons/067/BP_WuQi_Gong_5.webp",
+      "icon": "../item-icons/Weapons/065/BP_WuQi_Gong_5.webp",
       "category": "Weapons"
     },
     "iron rapid bow": {
-      "icon": "../item-icons/Weapons/068/BP_WuQi_Gong_4.webp",
+      "icon": "../item-icons/Weapons/066/BP_WuQi_Gong_4.webp",
       "category": "Weapons"
     },
     "steel rapid bow": {
-      "icon": "../item-icons/Weapons/069/BP_WuQi_Gong_5.webp",
+      "icon": "../item-icons/Weapons/067/BP_WuQi_Gong_5.webp",
       "category": "Weapons"
     },
     "ancient bone hammer": {
-      "icon": "../item-icons/Weapons/070/BP_WuQi_Chui_YiJi_1.webp",
+      "icon": "../item-icons/Weapons/068/BP_WuQi_Chui_YiJi_1.webp",
       "category": "Weapons"
     },
     "ancient bone sword": {
-      "icon": "../item-icons/Weapons/071/BP_WuQi_DaJian_YiJi_1.webp",
+      "icon": "../item-icons/Weapons/069/BP_WuQi_DaJian_YiJi_1.webp",
       "category": "Weapons"
     },
     "ancient bone blade": {
-      "icon": "../item-icons/Weapons/072/BP_WuQi_Dao_YiJi_1.webp",
+      "icon": "../item-icons/Weapons/070/BP_WuQi_Dao_YiJi_1.webp",
       "category": "Weapons"
     },
     "ancient bone shield": {
-      "icon": "../item-icons/Weapons/073/BP_WuQi_Dun_YiJi_1.webp",
+      "icon": "../item-icons/Weapons/071/BP_WuQi_Dun_YiJi_1.webp",
       "category": "Weapons"
     },
     "ancient bone bow": {
-      "icon": "../item-icons/Weapons/074/BP_WuQi_Gong_YiJi_1.webp",
+      "icon": "../item-icons/Weapons/072/BP_WuQi_Gong_YiJi_1.webp",
       "category": "Weapons"
     },
     "ancient bone spear": {
-      "icon": "../item-icons/Weapons/075/BP_WuQi_Mao_YiJi_1.webp",
+      "icon": "../item-icons/Weapons/073/BP_WuQi_Mao_YiJi_1.webp",
       "category": "Weapons"
     },
     "ancient beast claw": {
-      "icon": "../item-icons/Weapons/076/BP_WuQi_QuanTao_YiJi_1.webp",
+      "icon": "../item-icons/Weapons/074/BP_WuQi_QuanTao_YiJi_1.webp",
       "category": "Weapons"
     },
     "ancient dual-blade": {
-      "icon": "../item-icons/Weapons/077/BP_WuQi_ShuangDao_YiJi_1.webp",
+      "icon": "../item-icons/Weapons/075/BP_WuQi_ShuangDao_YiJi_1.webp",
       "category": "Weapons"
     },
     "poisoned wooden arrow": {
-      "icon": "../item-icons/Weapons/078/BP_DaoJu_JianTou_1_1.webp",
+      "icon": "../item-icons/Weapons/076/BP_DaoJu_JianTou_1_1.webp",
       "category": "Weapons"
     },
     "strong poison wooden arrow": {
-      "icon": "../item-icons/Weapons/079/BP_DaoJu_JianTou_1_2.webp",
+      "icon": "../item-icons/Weapons/077/BP_DaoJu_JianTou_1_2.webp",
       "category": "Weapons"
     },
     "stone arrow": {
-      "icon": "../item-icons/Weapons/080/BP_DaoJu_JianTou_2.webp",
+      "icon": "../item-icons/Weapons/078/BP_DaoJu_JianTou_2.webp",
       "category": "Weapons"
     },
     "poisoned stone arrow": {
-      "icon": "../item-icons/Weapons/081/BP_DaoJu_JianTou_2_1.webp",
+      "icon": "../item-icons/Weapons/079/BP_DaoJu_JianTou_2_1.webp",
       "category": "Weapons"
     },
     "strong poison stone arrow": {
-      "icon": "../item-icons/Weapons/082/BP_DaoJu_JianTou_2_2.webp",
+      "icon": "../item-icons/Weapons/080/BP_DaoJu_JianTou_2_2.webp",
       "category": "Weapons"
     },
     "bone arrow": {
-      "icon": "../item-icons/Weapons/083/BP_DaoJu_JianTou_3.webp",
+      "icon": "../item-icons/Weapons/081/BP_DaoJu_JianTou_3.webp",
       "category": "Weapons"
     },
     "poisoned bone arrow": {
-      "icon": "../item-icons/Weapons/084/BP_DaoJu_JianTou_3_1.webp",
+      "icon": "../item-icons/Weapons/082/BP_DaoJu_JianTou_3_1.webp",
       "category": "Weapons"
     },
     "strong poison bone arrow": {
-      "icon": "../item-icons/Weapons/085/BP_DaoJu_JianTou_3_2.webp",
+      "icon": "../item-icons/Weapons/083/BP_DaoJu_JianTou_3_2.webp",
       "category": "Weapons"
     },
     "bronze arrow": {
-      "icon": "../item-icons/Weapons/086/BP_DaoJu_JianTou_4.webp",
+      "icon": "../item-icons/Weapons/084/BP_DaoJu_JianTou_4.webp",
       "category": "Weapons"
     },
     "poisoned bronze arrow": {
-      "icon": "../item-icons/Weapons/087/BP_DaoJu_JianTou_4_1.webp",
+      "icon": "../item-icons/Weapons/085/BP_DaoJu_JianTou_4_1.webp",
       "category": "Weapons"
     },
     "strong poison bronze arrow": {
-      "icon": "../item-icons/Weapons/088/BP_DaoJu_JianTou_4_2.webp",
+      "icon": "../item-icons/Weapons/086/BP_DaoJu_JianTou_4_2.webp",
       "category": "Weapons"
     },
     "iron arrow": {
-      "icon": "../item-icons/Weapons/089/BP_DaoJu_JianTou_5.webp",
+      "icon": "../item-icons/Weapons/087/BP_DaoJu_JianTou_5.webp",
       "category": "Weapons"
     },
     "poisoned iron arrow": {
-      "icon": "../item-icons/Weapons/090/BP_DaoJu_JianTou_5_1.webp",
+      "icon": "../item-icons/Weapons/088/BP_DaoJu_JianTou_5_1.webp",
       "category": "Weapons"
     },
     "strong poison iron arrow": {
-      "icon": "../item-icons/Weapons/091/BP_DaoJu_JianTou_5_2.webp",
+      "icon": "../item-icons/Weapons/089/BP_DaoJu_JianTou_5_2.webp",
       "category": "Weapons"
     },
     "steel arrow": {
-      "icon": "../item-icons/Weapons/092/BP_DaoJu_JianTou_6.webp",
+      "icon": "../item-icons/Weapons/090/BP_DaoJu_JianTou_6.webp",
       "category": "Weapons"
     },
     "poisoned steel arrow": {
-      "icon": "../item-icons/Weapons/093/BP_DaoJu_JianTou_6_1.webp",
+      "icon": "../item-icons/Weapons/091/BP_DaoJu_JianTou_6_1.webp",
       "category": "Weapons"
     },
     "strong poison steel arrow": {
-      "icon": "../item-icons/Weapons/094/BP_DaoJu_JianTou_6_2.webp",
+      "icon": "../item-icons/Weapons/092/BP_DaoJu_JianTou_6_2.webp",
       "category": "Weapons"
     },
     "big steel arrow": {
-      "icon": "../item-icons/Weapons/095/BP_DaoJu_JianTou_DuanGang_Big.webp",
+      "icon": "../item-icons/Weapons/093/BP_DaoJu_JianTou_DuanGang_Big.webp",
       "category": "Weapons"
     },
     "big iron arrow": {
-      "icon": "../item-icons/Weapons/096/BP_DaoJu_JianTou_HeiTie_Big.webp",
+      "icon": "../item-icons/Weapons/094/BP_DaoJu_JianTou_HeiTie_Big.webp",
       "category": "Weapons"
     },
     "big bronze arrow": {
-      "icon": "../item-icons/Weapons/097/BP_DaoJu_JianTou_QingTong_Big.webp",
+      "icon": "../item-icons/Weapons/095/BP_DaoJu_JianTou_QingTong_Big.webp",
       "category": "Weapons"
     },
     "damage mod 1": {
-      "icon": "../item-icons/Weapons/098/BP_GZ_ShangHai_1.webp",
+      "icon": "../item-icons/Weapons/096/BP_GZ_ShangHai_1.webp",
       "category": "Weapons"
     },
     "damage mod 2": {
-      "icon": "../item-icons/Weapons/099/BP_GZ_ShangHai_2.webp",
+      "icon": "../item-icons/Weapons/097/BP_GZ_ShangHai_2.webp",
       "category": "Weapons"
     },
     "damage mod 3": {
-      "icon": "../item-icons/Weapons/100/BP_GZ_ShangHai_3.webp",
+      "icon": "../item-icons/Weapons/098/BP_GZ_ShangHai_3.webp",
       "category": "Weapons"
     },
     "weapon & tool durability mod 1": {
-      "icon": "../item-icons/Weapons/101/BP_GZ_WuQiNaiJiu_1.webp",
+      "icon": "../item-icons/Weapons/099/BP_GZ_WuQiNaiJiu_1.webp",
       "category": "Weapons"
     },
     "weapon & tool durability mod 2": {
-      "icon": "../item-icons/Weapons/102/BP_GZ_WuQiNaiJiu_2.webp",
+      "icon": "../item-icons/Weapons/100/BP_GZ_WuQiNaiJiu_2.webp",
       "category": "Weapons"
     },
     "weapon & tool durability mod 3": {
-      "icon": "../item-icons/Weapons/103/BP_GZ_WuQiNaiJiu_3.webp",
+      "icon": "../item-icons/Weapons/101/BP_GZ_WuQiNaiJiu_3.webp",
       "category": "Weapons"
     },
     "stone throwing axe": {
-      "icon": "../item-icons/Weapons/104/BP_DaoJu_WuQi_FeiFu.webp",
+      "icon": "../item-icons/Weapons/102/BP_DaoJu_WuQi_FeiFu.webp",
       "category": "Weapons"
     },
     "bleeding mod 1": {
-      "icon": "../item-icons/Weapons/105/BP_GZ_LiuXue_1.webp",
+      "icon": "../item-icons/Weapons/103/BP_GZ_LiuXue_1.webp",
       "category": "Weapons"
     },
     "bleeding mod 2": {
-      "icon": "../item-icons/Weapons/106/BP_GZ_LiuXue_2.webp",
+      "icon": "../item-icons/Weapons/104/BP_GZ_LiuXue_2.webp",
       "category": "Weapons"
     },
     "coma mod 1": {
-      "icon": "../item-icons/Weapons/107/BP_GZ_ShuiMian_1.webp",
+      "icon": "../item-icons/Weapons/105/BP_GZ_ShuiMian_1.webp",
       "category": "Weapons"
     },
     "coma mod 2": {
-      "icon": "../item-icons/Weapons/108/BP_GZ_ShuiMian_2.webp",
+      "icon": "../item-icons/Weapons/106/BP_GZ_ShuiMian_2.webp",
       "category": "Weapons"
     },
     "paralysis mod 1": {
-      "icon": "../item-icons/Weapons/109/BP_GZ_MaBi_1.webp",
+      "icon": "../item-icons/Weapons/107/BP_GZ_MaBi_1.webp",
       "category": "Weapons"
     },
     "paralysis mod 2": {
-      "icon": "../item-icons/Weapons/110/BP_GZ_MaBi_2.webp",
+      "icon": "../item-icons/Weapons/108/BP_GZ_MaBi_2.webp",
       "category": "Weapons"
     },
     "enhanced longbow": {
-      "icon": "../item-icons/Weapons/111/BP_WuQi_Gong_6.webp",
+      "icon": "../item-icons/Weapons/109/BP_WuQi_Gong_6.webp",
       "category": "Weapons"
     },
     "enhanced hammer": {
-      "icon": "../item-icons/Weapons/112/BP_WuQi_Chui_7.webp",
+      "icon": "../item-icons/Weapons/110/BP_WuQi_Chui_7.webp",
       "category": "Weapons"
     },
     "enhanced great bow": {
-      "icon": "../item-icons/Weapons/113/BP_WuQi_Gong_6.webp",
+      "icon": "../item-icons/Weapons/111/BP_WuQi_Gong_6.webp",
       "category": "Weapons"
     },
     "enhanced great sword": {
-      "icon": "../item-icons/Weapons/114/BP_WuQi_DaJian_6.webp",
+      "icon": "../item-icons/Weapons/112/BP_WuQi_DaJian_6.webp",
       "category": "Weapons"
     },
     "enhanced broadsword": {
-      "icon": "../item-icons/Weapons/115/BP_WuQi_Dao_6.webp",
+      "icon": "../item-icons/Weapons/113/BP_WuQi_Dao_6.webp",
       "category": "Weapons"
     },
     "enhanced shield": {
-      "icon": "../item-icons/Weapons/116/BP_WuQi_Dun_6.webp",
+      "icon": "../item-icons/Weapons/114/BP_WuQi_Dun_6.webp",
       "category": "Weapons"
     },
     "enhanced bow": {
-      "icon": "../item-icons/Weapons/117/BP_WuQi_Gong_6.webp",
+      "icon": "../item-icons/Weapons/115/BP_WuQi_Gong_6.webp",
       "category": "Weapons"
     },
     "enhanced spear": {
-      "icon": "../item-icons/Weapons/118/BP_WuQi_Mao_7.webp",
+      "icon": "../item-icons/Weapons/116/BP_WuQi_Mao_7.webp",
       "category": "Weapons"
     },
     "enhanced gauntlets": {
-      "icon": "../item-icons/Weapons/119/BP_WuQi_QuanTao_5.webp",
+      "icon": "../item-icons/Weapons/117/BP_WuQi_QuanTao_5.webp",
       "category": "Weapons"
     },
     "enhanced dual-blade": {
-      "icon": "../item-icons/Weapons/120/BP_WuQi_ShuangDao_6.webp",
+      "icon": "../item-icons/Weapons/118/BP_WuQi_ShuangDao_6.webp",
       "category": "Weapons"
     },
     "enhanced rapid bow": {
-      "icon": "../item-icons/Weapons/121/BP_WuQi_Gong_6.webp",
+      "icon": "../item-icons/Weapons/119/BP_WuQi_Gong_6.webp",
       "category": "Weapons"
     },
     "archaic warhammer": {
-      "icon": "../item-icons/Weapons/122/BP_WuQi_Chui_YiJi_2.webp",
+      "icon": "../item-icons/Weapons/120/BP_WuQi_Chui_YiJi_2.webp",
       "category": "Weapons"
     },
     "mysterious warhammer": {
-      "icon": "../item-icons/Weapons/123/BP_WuQi_Chui_YiJi_3.webp",
+      "icon": "../item-icons/Weapons/121/BP_WuQi_Chui_YiJi_3.webp",
       "category": "Weapons"
     },
     "archaic giant sword": {
-      "icon": "../item-icons/Weapons/124/BP_WuQi_DaJian_YiJi_2.webp",
+      "icon": "../item-icons/Weapons/122/BP_WuQi_DaJian_YiJi_2.webp",
       "category": "Weapons"
     },
     "mysterious giant sword": {
-      "icon": "../item-icons/Weapons/125/BP_WuQi_DaJian_YiJi_3.webp",
+      "icon": "../item-icons/Weapons/123/BP_WuQi_DaJian_YiJi_3.webp",
       "category": "Weapons"
     },
     "archaic saber": {
-      "icon": "../item-icons/Weapons/126/BP_WuQi_Dao_YiJi_2.webp",
+      "icon": "../item-icons/Weapons/124/BP_WuQi_Dao_YiJi_2.webp",
       "category": "Weapons"
     },
     "mysterious saber": {
-      "icon": "../item-icons/Weapons/127/BP_WuQi_Dao_YiJi_3.webp",
+      "icon": "../item-icons/Weapons/125/BP_WuQi_Dao_YiJi_3.webp",
       "category": "Weapons"
     },
     "archaic shield": {
-      "icon": "../item-icons/Weapons/128/BP_WuQi_Dun_YiJi_2.webp",
+      "icon": "../item-icons/Weapons/126/BP_WuQi_Dun_YiJi_2.webp",
       "category": "Weapons"
     },
     "mysterious shield": {
-      "icon": "../item-icons/Weapons/129/BP_WuQi_Dun_YiJi_3.webp",
+      "icon": "../item-icons/Weapons/127/BP_WuQi_Dun_YiJi_3.webp",
       "category": "Weapons"
     },
     "archaic bow": {
-      "icon": "../item-icons/Weapons/130/BP_WuQi_Gong_YiJi_2.webp",
+      "icon": "../item-icons/Weapons/128/BP_WuQi_Gong_YiJi_2.webp",
       "category": "Weapons"
     },
     "mysterious bow": {
-      "icon": "../item-icons/Weapons/131/BP_WuQi_Gong_YiJi_3.webp",
+      "icon": "../item-icons/Weapons/129/BP_WuQi_Gong_YiJi_3.webp",
       "category": "Weapons"
     },
     "archaic spear": {
-      "icon": "../item-icons/Weapons/132/BP_WuQi_Mao_YiJi_2.webp",
+      "icon": "../item-icons/Weapons/130/BP_WuQi_Mao_YiJi_2.webp",
       "category": "Weapons"
     },
     "mysterious spear": {
-      "icon": "../item-icons/Weapons/133/BP_WuQi_Mao_YiJi_3.webp",
+      "icon": "../item-icons/Weapons/131/BP_WuQi_Mao_YiJi_3.webp",
       "category": "Weapons"
     },
     "archaic warfists": {
-      "icon": "../item-icons/Weapons/134/BP_WuQi_QuanTao_YiJi_2.webp",
+      "icon": "../item-icons/Weapons/132/BP_WuQi_QuanTao_YiJi_2.webp",
       "category": "Weapons"
     },
     "mysterious warfists": {
-      "icon": "../item-icons/Weapons/135/BP_WuQi_QuanTao_YiJi_3.webp",
+      "icon": "../item-icons/Weapons/133/BP_WuQi_QuanTao_YiJi_3.webp",
       "category": "Weapons"
     },
     "archaic dual-blade": {
-      "icon": "../item-icons/Weapons/136/BP_WuQi_ShuangDao_YiJi_2.webp",
+      "icon": "../item-icons/Weapons/134/BP_WuQi_ShuangDao_YiJi_2.webp",
       "category": "Weapons"
     },
     "mysterious dual-blade": {
-      "icon": "../item-icons/Weapons/137/BP_WuQi_ShuangDao_YiJi_3.webp",
+      "icon": "../item-icons/Weapons/135/BP_WuQi_ShuangDao_YiJi_3.webp",
       "category": "Weapons"
     },
     "bleeding mod 3": {
-      "icon": "../item-icons/Weapons/138/BP_GZ_LiuXue_3.webp",
+      "icon": "../item-icons/Weapons/136/BP_GZ_LiuXue_3.webp",
       "category": "Weapons"
     },
     "paralysis mod 3": {
-      "icon": "../item-icons/Weapons/139/BP_GZ_MaBi_3.webp",
+      "icon": "../item-icons/Weapons/137/BP_GZ_MaBi_3.webp",
       "category": "Weapons"
     },
     "coma mod 3": {
-      "icon": "../item-icons/Weapons/140/BP_GZ_ShuiMian_3.webp",
+      "icon": "../item-icons/Weapons/138/BP_GZ_ShuiMian_3.webp",
       "category": "Weapons"
     },
     "big bone arrow": {
-      "icon": "../item-icons/Weapons/141/BP_DaoJu_JianTou_GuZhi_Big.webp",
+      "icon": "../item-icons/Weapons/139/BP_DaoJu_JianTou_GuZhi_Big.webp",
       "category": "Weapons"
     },
     "big stone arrow": {
-      "icon": "../item-icons/Weapons/142/BP_DaoJu_JianTou_ShiZhi_Big.webp",
+      "icon": "../item-icons/Weapons/140/BP_DaoJu_JianTou_ShiZhi_Big.webp",
       "category": "Weapons"
     },
     "stone throwing knife": {
-      "icon": "../item-icons/Weapons/143/BP_DaoJu_WuQi_FeiDao.webp",
+      "icon": "../item-icons/Weapons/141/BP_DaoJu_WuQi_FeiDao.webp",
       "category": "Weapons"
     },
     "steel throwing knife": {
-      "icon": "../item-icons/Weapons/144/BP_DaoJu_WuQi_FeiDao_Gang.webp",
+      "icon": "../item-icons/Weapons/142/BP_DaoJu_WuQi_FeiDao_Gang.webp",
       "category": "Weapons"
     },
     "bone throwing knife": {
-      "icon": "../item-icons/Weapons/145/BP_DaoJu_WuQi_FeiDao_Gu.webp",
+      "icon": "../item-icons/Weapons/143/BP_DaoJu_WuQi_FeiDao_Gu.webp",
       "category": "Weapons"
     },
     "iron throwing knife": {
-      "icon": "../item-icons/Weapons/146/BP_DaoJu_WuQi_FeiDao_HeiTie.webp",
+      "icon": "../item-icons/Weapons/144/BP_DaoJu_WuQi_FeiDao_HeiTie.webp",
       "category": "Weapons"
     },
     "steel throwing axe": {
-      "icon": "../item-icons/Weapons/147/BP_DaoJu_WuQi_FeiFu_Gang.webp",
+      "icon": "../item-icons/Weapons/145/BP_DaoJu_WuQi_FeiFu_Gang.webp",
       "category": "Weapons"
     },
     "bone throwing axe": {
-      "icon": "../item-icons/Weapons/148/BP_DaoJu_WuQi_FeiFu_Gu.webp",
+      "icon": "../item-icons/Weapons/146/BP_DaoJu_WuQi_FeiFu_Gu.webp",
       "category": "Weapons"
     },
     "iron throwing axe": {
-      "icon": "../item-icons/Weapons/149/BP_DaoJu_WuQi_FeiFu_HeiTie.webp",
+      "icon": "../item-icons/Weapons/147/BP_DaoJu_WuQi_FeiFu_HeiTie.webp",
       "category": "Weapons"
     },
     "steel lance": {
-      "icon": "../item-icons/Weapons/150/BP_DaoJu_WuQi_FeiMao_Gang.webp",
+      "icon": "../item-icons/Weapons/148/BP_DaoJu_WuQi_FeiMao_Gang.webp",
       "category": "Weapons"
     },
     "bone lance": {
-      "icon": "../item-icons/Weapons/151/BP_DaoJu_WuQi_FeiMao_Gu.webp",
+      "icon": "../item-icons/Weapons/149/BP_DaoJu_WuQi_FeiMao_Gu.webp",
       "category": "Weapons"
     },
     "iron lance": {
-      "icon": "../item-icons/Weapons/152/BP_DaoJu_WuQi_FeiMao_HeiTie.webp",
+      "icon": "../item-icons/Weapons/150/BP_DaoJu_WuQi_FeiMao_HeiTie.webp",
       "category": "Weapons"
     },
     "small stone": {
-      "icon": "../item-icons/Weapons/153/BP_DaoJu_WuQi_ShiTou.webp",
+      "icon": "../item-icons/Weapons/151/BP_DaoJu_WuQi_ShiTou.webp",
       "category": "Weapons"
     },
     "corrosion tank": {
-      "icon": "../item-icons/Weapons/154/BP_DaoJu_WuQi_FuShiDan.webp",
+      "icon": "../item-icons/Weapons/152/BP_DaoJu_WuQi_FuShiDan.webp",
       "category": "Weapons"
     },
     "slime can": {
-      "icon": "../item-icons/Weapons/155/BP_DaoJu_WuQi_NianYeDan.webp",
+      "icon": "../item-icons/Weapons/153/BP_DaoJu_WuQi_NianYeDan.webp",
       "category": "Weapons"
     },
     "combustion can": {
-      "icon": "../item-icons/Weapons/156/BP_DaoJu_WuQi_RanShaoDan.webp",
+      "icon": "../item-icons/Weapons/154/BP_DaoJu_WuQi_RanShaoDan.webp",
       "category": "Weapons"
     },
     "fecal tank": {
-      "icon": "../item-icons/Weapons/157/BP_DaoJu_WuQi_FenBianDan.webp",
+      "icon": "../item-icons/Weapons/155/BP_DaoJu_WuQi_FenBianDan.webp",
       "category": "Weapons"
     },
     "grease tank": {
-      "icon": "../item-icons/Weapons/158/BP_DaoJu_WuQi_YouDan.webp",
+      "icon": "../item-icons/Weapons/156/BP_DaoJu_WuQi_YouDan.webp",
       "category": "Weapons"
     },
     "bronze throwing knife": {
-      "icon": "../item-icons/Weapons/159/BP_DaoJu_WuQi_FeiDao_QingTong.webp",
+      "icon": "../item-icons/Weapons/157/BP_DaoJu_WuQi_FeiDao_QingTong.webp",
       "category": "Weapons"
     },
     "bronze throwing axe": {
-      "icon": "../item-icons/Weapons/160/BP_DaoJu_WuQi_FeiFu_QingTong.webp",
+      "icon": "../item-icons/Weapons/158/BP_DaoJu_WuQi_FeiFu_QingTong.webp",
       "category": "Weapons"
     },
     "bronze lance": {
-      "icon": "../item-icons/Weapons/161/BP_DaoJu_WuQi_FeiMao_QingTong.webp",
+      "icon": "../item-icons/Weapons/159/BP_DaoJu_WuQi_FeiMao_QingTong.webp",
       "category": "Weapons"
     },
     "quaking star": {
-      "icon": "../item-icons/Weapons/162/BP_DaoJu_WuQi_Signpost.webp",
+      "icon": "../item-icons/Weapons/160/BP_DaoJu_WuQi_Signpost.webp",
       "category": "Weapons"
     },
     "wood & stone battering ram": {
-      "icon": "../item-icons/Weapons/163/BP_WuQi_Chui_GongCheng.webp",
+      "icon": "../item-icons/Weapons/161/BP_WuQi_Chui_GongCheng.webp",
       "category": "Weapons"
     },
     "mechanical steel hammer": {
-      "icon": "../item-icons/Weapons/164/BP_WuQi_Chui_sp.webp",
+      "icon": "../item-icons/Weapons/162/BP_WuQi_Chui_sp.webp",
       "category": "Weapons"
     },
     "mechanical great sword": {
-      "icon": "../item-icons/Weapons/165/BP_WuQi_DaJian_sp.webp",
+      "icon": "../item-icons/Weapons/163/BP_WuQi_DaJian_sp.webp",
       "category": "Weapons"
     },
     "mechanical steel blade": {
-      "icon": "../item-icons/Weapons/166/BP_WuQi_Dao_sp.webp",
+      "icon": "../item-icons/Weapons/164/BP_WuQi_Dao_sp.webp",
       "category": "Weapons"
     },
     "mechanical steel shield": {
-      "icon": "../item-icons/Weapons/167/BP_WuQi_Dun_sp.webp",
+      "icon": "../item-icons/Weapons/165/BP_WuQi_Dun_sp.webp",
       "category": "Weapons"
     },
     "mechanical steel spear": {
-      "icon": "../item-icons/Weapons/168/BP_WuQi_Mao_sp.webp",
+      "icon": "../item-icons/Weapons/166/BP_WuQi_Mao_sp.webp",
       "category": "Weapons"
     },
     "mechanical dual-blade": {
-      "icon": "../item-icons/Weapons/169/BP_WuQi_ShuangDao_sp.webp",
+      "icon": "../item-icons/Weapons/167/BP_WuQi_ShuangDao_sp.webp",
       "category": "Weapons"
     },
     "bronze battering ram": {
-      "icon": "../item-icons/Weapons/170/BP_WuQi_Chui_GongCheng_2.webp",
+      "icon": "../item-icons/Weapons/168/BP_WuQi_Chui_GongCheng_2.webp",
       "category": "Weapons"
     },
     "iron battering ram": {
-      "icon": "../item-icons/Weapons/171/BP_WuQi_Chui_GongCheng_3.webp",
+      "icon": "../item-icons/Weapons/169/BP_WuQi_Chui_GongCheng_3.webp",
       "category": "Weapons"
     },
     "steel battering ram": {
-      "icon": "../item-icons/Weapons/172/BP_WuQi_Chui_GongCheng_4.webp",
+      "icon": "../item-icons/Weapons/170/BP_WuQi_Chui_GongCheng_4.webp",
       "category": "Weapons"
     },
     "damaged bronze battering ram": {
-      "icon": "../item-icons/Weapons/173/BP_WuQi_Chui_GongCheng_2.webp",
+      "icon": "../item-icons/Weapons/171/BP_WuQi_Chui_GongCheng_2.webp",
       "category": "Weapons"
     },
     "damaged iron battering ram": {
-      "icon": "../item-icons/Weapons/174/BP_WuQi_Chui_GongCheng_3.webp",
+      "icon": "../item-icons/Weapons/172/BP_WuQi_Chui_GongCheng_3.webp",
       "category": "Weapons"
     },
     "advanced explosive can": {
-      "icon": "../item-icons/Weapons/176/BP_DaoJu_WuQi_ZhaDan_2.webp",
+      "icon": "../item-icons/Weapons/174/BP_DaoJu_WuQi_ZhaDan_2.webp",
       "category": "Weapons"
     },
     "toxic can": {
-      "icon": "../item-icons/Weapons/177/BP_DaoJu_WuQi_Poison.webp",
+      "icon": "../item-icons/Weapons/175/BP_DaoJu_WuQi_Poison.webp",
       "category": "Weapons"
     },
     "flammable alcohol": {
-      "icon": "../item-icons/Weapons/178/DaoJu_Item_ZhuRanJiu.webp",
+      "icon": "../item-icons/Weapons/176/DaoJu_Item_ZhuRanJiu.webp",
       "category": "Weapons"
     },
     "snowball": {
-      "icon": "../item-icons/Weapons/179/DaoJu_Item_SnowBall.webp",
+      "icon": "../item-icons/Weapons/177/DaoJu_Item_SnowBall.webp",
       "category": "Weapons"
     },
     "fortune ball": {
-      "icon": "../item-icons/Weapons/180/DaoJu_Item_ColorRibbon.webp",
+      "icon": "../item-icons/Weapons/178/DaoJu_Item_ColorRibbon.webp",
       "category": "Weapons"
     },
     "beastbone spiked whip": {
-      "icon": "../item-icons/Weapons/181/BP_Weapon_Whip_1.webp",
+      "icon": "../item-icons/Weapons/179/BP_Weapon_Whip_1.webp",
       "category": "Weapons"
     },
     "iron spiked whip": {
-      "icon": "../item-icons/Weapons/182/BP_Weapon_Whip_3.webp",
+      "icon": "../item-icons/Weapons/180/BP_Weapon_Whip_3.webp",
       "category": "Weapons"
     },
     "steel spiked whip": {
-      "icon": "../item-icons/Weapons/183/BP_Weapon_Whip_4.webp",
+      "icon": "../item-icons/Weapons/181/BP_Weapon_Whip_4.webp",
       "category": "Weapons"
     },
     "enhanced spiked whip": {
-      "icon": "../item-icons/Weapons/184/BP_Weapon_Whip_5.webp",
+      "icon": "../item-icons/Weapons/182/BP_Weapon_Whip_5.webp",
       "category": "Weapons"
     },
     "ancient spiked whip": {
-      "icon": "../item-icons/Weapons/185/BP_Weapon_Whip_6.webp",
+      "icon": "../item-icons/Weapons/183/BP_Weapon_Whip_6.webp",
       "category": "Weapons"
     },
     "archaic spiked whip": {
-      "icon": "../item-icons/Weapons/186/BP_Weapon_Whip_7.webp",
+      "icon": "../item-icons/Weapons/184/BP_Weapon_Whip_7.webp",
       "category": "Weapons"
     },
     "mysterious warwhip": {
-      "icon": "../item-icons/Weapons/187/BP_Weapon_Whip_8.webp",
+      "icon": "../item-icons/Weapons/185/BP_Weapon_Whip_8.webp",
       "category": "Weapons"
     },
     "explosive arrow": {
-      "icon": "../item-icons/Weapons/188/BP_DaoJu_JianTou_5.webp",
+      "icon": "../item-icons/Weapons/186/BP_DaoJu_JianTou_5.webp",
       "category": "Weapons"
     },
     "decoy totem": {
-      "icon": "../item-icons/Weapons/189/DaoJu_BuLuo_Totem_4.webp",
+      "icon": "../item-icons/Weapons/187/DaoJu_BuLuo_Totem_4.webp",
       "category": "Weapons"
     },
     "a small explosive arrow.": {
-      "icon": "../item-icons/Weapons/190/BP_DaoJu_JianTou_5.webp",
+      "icon": "../item-icons/Weapons/188/BP_DaoJu_JianTou_5.webp",
       "category": "Weapons"
     },
     "egyptian shield": {
-      "icon": "../item-icons/Weapons/191/SK_WuQi_DunPai_Egypt.webp",
+      "icon": "../item-icons/Weapons/189/SK_WuQi_DunPai_Egypt.webp",
       "category": "Weapons"
     },
     "bubble": {
-      "icon": "../item-icons/Weapons/192/DaoJu_WuQi_ShuiDan.webp",
+      "icon": "../item-icons/Weapons/190/DaoJu_WuQi_ShuiDan.webp",
       "category": "Weapons"
     },
     "corrosive arrow": {
-      "icon": "../item-icons/Weapons/193/BP_DaoJu_JianTou_Rot.webp",
+      "icon": "../item-icons/Weapons/191/BP_DaoJu_JianTou_Rot.webp",
       "category": "Weapons"
     },
     "vine whip": {
-      "icon": "../item-icons/Weapons/194/BP_Weapon_Whip_9.webp",
+      "icon": "../item-icons/Weapons/192/BP_Weapon_Whip_9.webp",
       "category": "Weapons"
     },
     "calaite ring": {
@@ -5420,7 +5432,7 @@
       "icon": "../item-icons/Armor/042/BP_ZB_YeMan_YuHan_Lv3_01.webp",
       "category": "Armor"
     },
-    "claw tribe winter gloves": {
+    "claw tribe's winter gloves": {
       "icon": "../item-icons/Armor/043/BP_ZB_YeMan_YuHan_Lv3_02.webp",
       "category": "Armor"
     },
@@ -5532,7 +5544,7 @@
       "icon": "../item-icons/Armor/070/BP_ZB_ZhiHui_YuHan_Lv3_01.webp",
       "category": "Armor"
     },
-    "flint tribe winter gloves": {
+    "flint tribe's winter gloves": {
       "icon": "../item-icons/Armor/071/BP_ZB_ZhiHui_YuHan_Lv3_02.webp",
       "category": "Armor"
     },
@@ -5644,7 +5656,7 @@
       "icon": "../item-icons/Armor/098/BP_ZB_ShenMi_YuHan_Lv3_01.webp",
       "category": "Armor"
     },
-    "fang tribe winter gloves": {
+    "fang tribe's winter gloves": {
       "icon": "../item-icons/Armor/099/BP_ZB_ShenMi_YuHan_Lv3_02.webp",
       "category": "Armor"
     },
@@ -5896,15 +5908,15 @@
       "icon": "../item-icons/Armor/161/BP_GZ_ShengYin_3.webp",
       "category": "Armor"
     },
-    "heat proof mod 1": {
+    "heat proof 1": {
       "icon": "../item-icons/Armor/162/BP_GZ_YanKang_1.webp",
       "category": "Armor"
     },
-    "heat proof mod 2": {
+    "heat proof 2": {
       "icon": "../item-icons/Armor/163/BP_GZ_YanKang_2.webp",
       "category": "Armor"
     },
-    "enhanced ring": {
+    "enahnced ring": {
       "icon": "../item-icons/Armor/164/BP_ZB_JieZhi_6.webp",
       "category": "Armor"
     },
@@ -5936,11 +5948,11 @@
       "icon": "../item-icons/Armor/171/BP_GZ_FangYu_2.webp",
       "category": "Armor"
     },
-    "defense mod 3": {
+    "defense mode 3": {
       "icon": "../item-icons/Armor/172/BP_GZ_FangYu_3.webp",
       "category": "Armor"
     },
-    "damage reduction mod 1": {
+    "damange reduction mod 1": {
       "icon": "../item-icons/Armor/173/BP_GZ_JianShang_1.webp",
       "category": "Armor"
     },
@@ -6124,7 +6136,7 @@
       "icon": "../item-icons/Armor/218/BP_ZB_XieZi_JianChiHu.webp",
       "category": "Armor"
     },
-    "advanced saber-toothed predator leather armor": {
+    "advanced saver-toothed predator leather armor": {
       "icon": "../item-icons/Armor/219/BP_ZB_YiFu_JianChiHu.webp",
       "category": "Armor"
     },
@@ -6548,27 +6560,27 @@
       "icon": "../item-icons/Armor/324/BP_ZB_JieZhi_DLCBoss_3.webp",
       "category": "Armor"
     },
-    "sobek crocodile legguards": {
+    "sobek crocodile legguard": {
       "icon": "../item-icons/Armor/325/BP_ZB_KuZi_DLCBoss_1.webp",
       "category": "Armor"
     },
-    "anubis hound legguards": {
+    "anubis crocodile legguard": {
       "icon": "../item-icons/Armor/326/BP_ZB_KuZi_DLCBoss_2.webp",
       "category": "Armor"
     },
-    "holy light legguards": {
+    "holy light legguard": {
       "icon": "../item-icons/Armor/327/BP_ZB_KuZi_DLCBoss_3.webp",
       "category": "Armor"
     },
-    "advanced sobek crocodile legguards": {
+    "advanced sobek crocodile legguard": {
       "icon": "../item-icons/Armor/328/BP_ZB_KuZi_DLCBoss_1.webp",
       "category": "Armor"
     },
-    "advanced anubis hound legguards": {
+    "advanced anubis crocodile legguard": {
       "icon": "../item-icons/Armor/329/BP_ZB_KuZi_DLCBoss_2.webp",
       "category": "Armor"
     },
-    "advanced holy light legguards": {
+    "advanced holy light legguard": {
       "icon": "../item-icons/Armor/330/BP_ZB_KuZi_DLCBoss_3.webp",
       "category": "Armor"
     },
@@ -7048,11 +7060,11 @@
       "icon": "../item-icons/Armor/450/BP_ZB_KuZi_YiJi_1_2.webp",
       "category": "Armor"
     },
-    "ancient relic legguards": {
+    "ancient relic legguard": {
       "icon": "../item-icons/Armor/451/BP_ZB_KuZi_YiJi_2_2.webp",
       "category": "Armor"
     },
-    "divine relic legguards": {
+    "divine relic legguard": {
       "icon": "../item-icons/Armor/452/BP_ZB_KuZi_YiJi_3_2.webp",
       "category": "Armor"
     },
@@ -8576,7 +8588,7 @@
       "icon": "../item-icons/Buildings/313/DaoJu_Festival_Firework_2.webp",
       "category": "Buildings"
     },
-    "节日礼花_v": {
+    "festival fireworks_v": {
       "icon": "../item-icons/Buildings/314/DaoJu_Festival_Firework_1.webp",
       "category": "Buildings"
     },
@@ -9336,32 +9348,192 @@
       "icon": "../item-icons/Buildings/503/DaoJu_Ship01_HornL.webp",
       "category": "Buildings"
     },
+    "carvestone gate": {
+      "icon": "../item-icons/Buildings/504/DaoJu_JianZhu_ChengMen_Aztec.webp",
+      "category": "Buildings"
+    },
+    "carvestone barrier": {
+      "icon": "../item-icons/Buildings/505/DaoJu_JianZhu_ChengQiang_FengHuoTai_Aztec.webp",
+      "category": "Buildings"
+    },
+    "carvestone gate frame": {
+      "icon": "../item-icons/Buildings/506/DaoJu_JianZhu_ChengQiangMenKuang_Aztec.webp",
+      "category": "Buildings"
+    },
+    "carvestone flooring": {
+      "icon": "../item-icons/Buildings/507/DaoJu_JianZhu_DiBan_Aztec.webp",
+      "category": "Buildings"
+    },
+    "carvestone foundation": {
+      "icon": "../item-icons/Buildings/508/DaoJu_JianZhu_DiJi_Aztec.webp",
+      "category": "Buildings"
+    },
+    "carvestone fence": {
+      "icon": "../item-icons/Buildings/509/DaoJu_JianZhu_LanGan_Aztec.webp",
+      "category": "Buildings"
+    },
+    "carvestone pillar": {
+      "icon": "../item-icons/Buildings/510/DaoJu_JianZhu_LiZhu_Aztec.webp",
+      "category": "Buildings"
+    },
+    "carvestone stairs": {
+      "icon": "../item-icons/Buildings/511/DaoJu_JianZhu_LouTi_Aztec.webp",
+      "category": "Buildings"
+    },
+    "carvestone door": {
+      "icon": "../item-icons/Buildings/512/DaoJu_JianZhu_DanMen_Aztec.webp",
+      "category": "Buildings"
+    },
+    "carvestone door frame": {
+      "icon": "../item-icons/Buildings/513/DaoJu_JianZhu_DankaimenQiang_Aztec.webp",
+      "category": "Buildings"
+    },
+    "carvestone wall": {
+      "icon": "../item-icons/Buildings/514/DaoJu_JianZhu_Qiang_a_Aztec.webp",
+      "category": "Buildings"
+    },
+    "carvestone roof": {
+      "icon": "../item-icons/Buildings/515/DaoJu_JianZhu_WuDing_b_Aztec.webp",
+      "category": "Buildings"
+    },
+    "carvestone bifold window": {
+      "icon": "../item-icons/Buildings/516/DaoJu_JianZhu_ShiZhi_ChuangHu.webp",
+      "category": "Buildings"
+    },
     "nightstone valve trap": {
-      "icon": "../item-icons/Buildings/504/DaoJu_JianZhu_HeiYaoShi_DiBan.webp",
+      "icon": "../item-icons/Buildings/517/DaoJu_JianZhu_HeiYaoShi_DiBan.webp",
       "category": "Buildings"
     },
     "sandstone valve trap": {
-      "icon": "../item-icons/Buildings/505/DaoJu_JianZhu_DiBan_Sand.webp",
+      "icon": "../item-icons/Buildings/518/DaoJu_JianZhu_DiBan_Sand.webp",
       "category": "Buildings"
     },
     "shark-class airship ground docking system": {
-      "icon": "../item-icons/Buildings/506/DaoJu_Ship02_Dock_1.webp",
+      "icon": "../item-icons/Buildings/519/DaoJu_Ship02_Dock_1.webp",
       "category": "Buildings"
     },
     "mist collector": {
-      "icon": "../item-icons/Buildings/507/DaoJu_JianZhu_WaterCollector.webp",
+      "icon": "../item-icons/Buildings/520/DaoJu_JianZhu_WaterCollector.webp",
       "category": "Buildings"
     },
     "floating foundation": {
-      "icon": "../item-icons/Buildings/508/DaoJu_JianZhu_FloatingFoundation.webp",
+      "icon": "../item-icons/Buildings/521/DaoJu_JianZhu_FloatingFoundation.webp",
+      "category": "Buildings"
+    },
+    "energy surger": {
+      "icon": "../item-icons/Buildings/522/DaoJu_JianZhu_FloatingFoundation.webp",
       "category": "Buildings"
     },
     "mechanical hatch": {
-      "icon": "../item-icons/Buildings/509/BP_Hatch_Horizontal_Lv1.webp",
+      "icon": "../item-icons/Buildings/523/BP_Hatch_Horizontal_Lv1.webp",
       "category": "Buildings"
     },
     "reinforced mechanical hatch": {
-      "icon": "../item-icons/Buildings/510/BP_Hatch_Horizontal_Lv2.webp",
+      "icon": "../item-icons/Buildings/524/BP_Hatch_Horizontal_Lv2.webp",
+      "category": "Buildings"
+    },
+    "marigolds altar": {
+      "icon": "../item-icons/Buildings/525/DaoJu_Festival_DOTD_Altar.webp",
+      "category": "Buildings"
+    },
+    "marigolds great arch": {
+      "icon": "../item-icons/Buildings/526/DaoJu_Festival_DOTD_Arch.webp",
+      "category": "Buildings"
+    },
+    "decorative food - bread of the dead": {
+      "icon": "../item-icons/Buildings/527/DaoJu_Festival_DOTD_Bread.webp",
+      "category": "Buildings"
+    },
+    "marigolds candle lamp": {
+      "icon": "../item-icons/Buildings/528/DaoJu_Festival_DOTD_CandleLamp.webp",
+      "category": "Buildings"
+    },
+    "marigolds decorative banner": {
+      "icon": "../item-icons/Buildings/529/DaoJu_Festival_DOTD_ColorfulFlag.webp",
+      "category": "Buildings"
+    },
+    "marigolds decorative base": {
+      "icon": "../item-icons/Buildings/530/DaoJu_Festival_DOTD_DecorativeBase.webp",
+      "category": "Buildings"
+    },
+    "marigolds flowers": {
+      "icon": "../item-icons/Buildings/531/DaoJu_Festival_DOTD_Flower_1.webp",
+      "category": "Buildings"
+    },
+    "marigolds ornament": {
+      "icon": "../item-icons/Buildings/532/DaoJu_Festival_DOTD_Hanging_1.webp",
+      "category": "Buildings"
+    },
+    "marigolds great pillar": {
+      "icon": "../item-icons/Buildings/533/DaoJu_Festival_DOTD_Pillar_1.webp",
+      "category": "Buildings"
+    },
+    "marigolds skeleton decoration": {
+      "icon": "../item-icons/Buildings/534/DaoJu_Festival_DOTD_Skull_1.webp",
+      "category": "Buildings"
+    },
+    "marigolds large skeleton decoration": {
+      "icon": "../item-icons/Buildings/535/DaoJu_Festival_DOTD_Skull_l.webp",
+      "category": "Buildings"
+    },
+    "marigolds candlestick": {
+      "icon": "../item-icons/Buildings/536/DaoJu_Festival_DOTD_SkullLamp.webp",
+      "category": "Buildings"
+    },
+    "decorative food - sugar skeleton": {
+      "icon": "../item-icons/Buildings/537/DaoJu_Festival_DOTD_SugarSkull.webp",
+      "category": "Buildings"
+    },
+    "marigolds dining table": {
+      "icon": "../item-icons/Buildings/538/DaoJu_Festival_DOTD_Table_1.webp",
+      "category": "Buildings"
+    },
+    "decorative food - tequila": {
+      "icon": "../item-icons/Buildings/539/DaoJu_Festival_DOTD_Tequila.webp",
+      "category": "Buildings"
+    },
+    "marigolds wall lamp": {
+      "icon": "../item-icons/Buildings/540/DaoJu_Festival_DOTD_WallLamp.webp",
+      "category": "Buildings"
+    },
+    "marigolds war drum": {
+      "icon": "../item-icons/Buildings/541/DaoJu_Festival_DOTD_Drum.webp",
+      "category": "Buildings"
+    },
+    "(ugc) marigolds furniture": {
+      "icon": "../item-icons/Buildings/542/DaoJu_Festival_DOTD_Bed_UGC.webp",
+      "category": "Buildings"
+    },
+    "(ugc) marigolds double bed": {
+      "icon": "../item-icons/Buildings/543/DaoJu_Festival_DOTD_Bed_UGC.webp",
+      "category": "Buildings"
+    },
+    "(ugc) marigolds chair": {
+      "icon": "../item-icons/Buildings/544/DaoJu_Festival_DOTD_Chair_2_UGC.webp",
+      "category": "Buildings"
+    },
+    "(ugc) marigolds hanging lamp": {
+      "icon": "../item-icons/Buildings/545/DaoJu_Festival_DOTD_Chandelier_1_UGC.webp",
+      "category": "Buildings"
+    },
+    "(ugc) marigolds fireplace": {
+      "icon": "../item-icons/Buildings/546/DaoJu_Festival_DOTD_FirePlace_UGC.webp",
+      "category": "Buildings"
+    },
+    "(ugc) marigolds banner": {
+      "icon": "../item-icons/Buildings/547/DaoJu_Festival_DOTD_Flag_1_UGC.webp",
+      "category": "Buildings"
+    },
+    "(ugc) marigolds grass mat": {
+      "icon": "../item-icons/Buildings/548/DaoJu_Festival_DOTD_Mat_1_UGC.webp",
+      "category": "Buildings"
+    },
+    "(ugc) marigolds decorative grass mat": {
+      "icon": "../item-icons/Buildings/549/DaoJu_Festival_DOTD_StrawMat_UGC.webp",
+      "category": "Buildings"
+    },
+    "(ugc) marigolds wall-mounted greenery": {
+      "icon": "../item-icons/Buildings/550/DaoJu_Festival_DOTD_WallPlant_UGC.webp",
       "category": "Buildings"
     },
     "locust": {
@@ -10482,6 +10654,14 @@
     },
     "restrictive module (ruler of the barren sands)": {
       "icon": "../item-icons/Intelli-mech Type/089/DaoJu_Item_Mask_BianShen.webp",
+      "category": "Intelli-mech Type"
+    },
+    "joyous return": {
+      "icon": "../item-icons/Intelli-mech Type/090/DaoJu_Mask_51.webp",
+      "category": "Intelli-mech Type"
+    },
+    "restrictive module (joyous return)": {
+      "icon": "../item-icons/Intelli-mech Type/091/DaoJu_Item_Mask_BianShen.webp",
       "category": "Intelli-mech Type"
     }
   },

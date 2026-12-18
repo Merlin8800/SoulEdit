@@ -108,6 +108,29 @@ class StorageCallbackTests(unittest.TestCase):
             self.ui.export()
             self.assertIn("Source INI field changed",self.errors[-1])
 
+    def test_full_setup_copy_paste_callback_name_and_confirmation(self):
+        class Button:
+            def __init__(self):self.state=None
+            def configure(self, **kwargs):self.state=kwargs.get('state')
+        self.ui.profile=None
+        self.ui.paste_profile_button=Button()
+        self.ui.copy_profile=MethodType(StorageEditor.copy_profile,self.ui)
+        self.ui.paste_profile=MethodType(StorageEditor.paste_profile,self.ui)
+        self.select('5')
+        self.ui.name_var.set('Copied Planks')
+        self.ui.copy_profile()
+        self.assertEqual(self.ui.profile.name,'Copied Planks')
+        self.assertEqual(self.ui.paste_profile_button.state,'normal')
+        self.select('45')
+        before=dict(self.ui.session.fields('45'))
+        with patch('storage_ui.messagebox.askyesno',return_value=False):
+            self.ui.paste_profile()
+        self.assertEqual(self.ui.session.fields('45'),before)
+        with patch('storage_ui.messagebox.askyesno',return_value=True):
+            self.ui.paste_profile()
+        self.assertEqual(self.ui.session.fields('45')['JianZhuDisplayName'],'Copied Planks')
+        self.assertEqual(self.ui.tree.rows['45'],'Copied Planks')
+
     def test_tooltip_two_second_schedule_and_cancel(self):
         owner = SimpleNamespace(after_cancel=lambda timer: setattr(owner, "cancelled", timer))
         widget = SimpleNamespace(after=lambda delay, callback: (setattr(widget, "delay", delay) or "tooltip-timer"))

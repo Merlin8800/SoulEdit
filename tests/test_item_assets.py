@@ -20,7 +20,7 @@ class ItemAssetTests(unittest.TestCase):
 
     def test_complete_position_mapping(self):
         expected = sum(len(self.storage.items(category)) for category in self.storage.categories)
-        self.assertEqual(expected, 2252)
+        self.assertEqual(expected, 2297)
         self.assertEqual(len(self.assets.records), expected)
 
     def test_original_filenames_and_decodable_webps(self):
@@ -35,15 +35,15 @@ class ItemAssetTests(unittest.TestCase):
         asset = self.assets.get(9, 314)
         self.assertEqual(asset.display_name, "Festival Fireworks_V")
         self.assertEqual(asset.native_name, "节日礼花_V")
-        self.assertEqual(asset.name, "节日礼花_V")
+        self.assertEqual(asset.name, "Festival Fireworks_V")
 
     def test_confirmed_new_asset_metadata(self):
         for category, position, expected in (
-                (9, 507, "Mist Collector"),
-                (9, 510, "Reinforced Mechanical Hatch"),
+                (9, 520, "Mist Collector"),
+                (9, 524, "Reinforced Mechanical Hatch"),
                 (11, 37, "Mastery Training Amnesia Potion"),
                 (14, 86, "Shadow Hunter"),
-                (0, 479, "Transcript of Seti's Epitaph")):
+                (0, 480, "Transcript of Seti's Epitaph")):
             asset = self.assets.get(category, position)
             self.assertEqual(asset.display_name, expected)
             self.assertTrue(asset.unreal_class.startswith("/Game/"))
@@ -53,7 +53,7 @@ class ItemAssetTests(unittest.TestCase):
         data = json.loads((ROOT / "item_assets.json").read_text(encoding="utf-8"))
         self.assertEqual(data["schema_version"], 1)
         self.assertEqual(data["game_version"], "1.1.0")
-        self.assertEqual(len(data["records"]), 2252)
+        self.assertEqual(len(data["records"]), 2297)
 
 
 if __name__ == "__main__":
